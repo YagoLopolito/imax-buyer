@@ -20,6 +20,8 @@ export interface Prefs {
   expiryWarnDays: number;
   /** Mostrar también (marcadas LLENA) las funciones donde no entramos. Por defecto se ocultan. */
   showFull: boolean;
+  /** Cartelera agrupada por película o por día. */
+  cartView: 'movies' | 'days';
 }
 
 export const DEFAULT_PREFS: Prefs = {
@@ -32,6 +34,7 @@ export const DEFAULT_PREFS: Prefs = {
   refreshSeconds: 60,
   expiryWarnDays: 7,
   showFull: false,
+  cartView: 'movies',
 };
 
 /** Cada código 2x1 cubre 2 entradas; si son impares, la que sobra va a precio General. */
