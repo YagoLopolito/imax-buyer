@@ -18,8 +18,8 @@ export interface Prefs {
   refreshSeconds: number;
   /** Días antes del vencimiento para avisar. */
   expiryWarnDays: number;
-  /** Ocultar (en vez de sólo marcar) las funciones llenas. */
-  hideFull: boolean;
+  /** Mostrar también (marcadas LLENA) las funciones donde no entramos. Por defecto se ocultan. */
+  showFull: boolean;
 }
 
 export const DEFAULT_PREFS: Prefs = {
@@ -31,7 +31,7 @@ export const DEFAULT_PREFS: Prefs = {
   browserNotify: true,
   refreshSeconds: 60,
   expiryWarnDays: 7,
-  hideFull: false,
+  showFull: false,
 };
 
 /** Cada código 2x1 cubre 2 entradas; si son impares, la que sobra va a precio General. */

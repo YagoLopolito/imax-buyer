@@ -278,7 +278,7 @@ function viewCartelera(): string {
     return loadError ? emptyBox('No se pudieron cargar los datos', loadError) : skeleton();
   const all = upcoming();
   const fullCount = all.filter(isFull).length;
-  const shows = prefs.hideFull ? all.filter((s) => !isFull(s)) : all;
+  const shows = prefs.showFull ? all : all.filter((s) => !isFull(s));
   const movies = Object.values(state.movies);
   const byMovie = new Map<number, StoredShowtime[]>();
   for (const s of shows) byMovie.set(s.movieId, [...(byMovie.get(s.movieId) ?? []), s]);
@@ -314,14 +314,14 @@ function viewCartelera(): string {
       ${
         fullCount
           ? `<button class="btn ghost small" data-action="toggle-full">${
-              prefs.hideFull ? `Mostrar ${fullCount} llena(s)` : `Ocultar ${fullCount} llena(s)`
+              prefs.showFull ? `Ocultar ${fullCount} llena(s)` : `Mostrar ${fullCount} llena(s)`
             }</button>`
           : ''
       }</div>
     </section>
     ${
       cards ||
-      (fullCount && prefs.hideFull
+      (fullCount && !prefs.showFull
         ? emptyBox(
             'Todas las funciones están llenas',
             'Te avisamos cuando salgan funciones con lugar.',
@@ -518,7 +518,7 @@ function viewAjustes(): string {
       <label>Personas <input type="number" name="seatCount" min="1" max="10" value="${prefs.seatCount}"></label>
       <label>Ubicación <input name="seatPosition" value="${h(prefs.seatPosition)}"></label>
       <label>Filas preferidas <input name="seatRows" value="${h(prefs.seatRows)}"></label>
-      <label class="switch"><input type="checkbox" name="hideFull" ${prefs.hideFull ? 'checked' : ''}><span>Ocultar funciones donde no entramos (si no, se marcan LLENA)</span></label>
+      <label class="switch"><input type="checkbox" name="showFull" ${prefs.showFull ? 'checked' : ''}><span>Mostrar también las funciones donde no entramos (marcadas LLENA)</span></label>
     </fieldset>
     <fieldset>
       <legend>Avisos en esta página</legend>
@@ -592,7 +592,7 @@ app.addEventListener('click', (ev) => {
       }
       break;
     case 'toggle-full':
-      prefs = { ...prefs, hideFull: !prefs.hideFull };
+      prefs = { ...prefs, showFull: !prefs.showFull };
       savePrefs(prefs);
       render();
       break;
@@ -688,7 +688,7 @@ app.addEventListener('submit', (ev) => {
       browserNotify: data.get('browserNotify') === 'on',
       refreshSeconds: Math.max(20, num('refreshSeconds', 60)),
       expiryWarnDays: num('expiryWarnDays', 7),
-      hideFull: data.get('hideFull') === 'on',
+      showFull: data.get('showFull') === 'on',
     };
     savePrefs(prefs);
     (document.activeElement as HTMLElement | null)?.blur();
