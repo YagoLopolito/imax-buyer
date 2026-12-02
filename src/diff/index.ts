@@ -44,6 +44,8 @@ export function computeEvents(state: State, snap: Snapshot, now: Date): MonitorE
 export interface ApplyOptions {
   /** Películas cuyo fetch falló: se conservan sus datos previos. */
   failedMovieIds?: number[];
+  /** Primera corrida: firstSeen queda vacío (no es "nuevo", ya estaba). */
+  initial?: boolean;
   /** Días hacia atrás que se recuerda un performanceId visto. */
   keepSeenDays?: number;
 }
@@ -55,7 +57,7 @@ export function applySnapshot(
   now: Date,
   opts: ApplyOptions = {},
 ): State {
-  const nowIso = now.toISOString();
+  const nowIso = opts.initial ? '' : now.toISOString();
   const failed = new Set(opts.failedMovieIds ?? []);
 
   const showtimes: Record<string, StoredShowtime> = {};
@@ -71,7 +73,11 @@ export function applySnapshot(
   const movies: Record<string, StoredMovie> = {};
   for (const m of snap.movies) {
     const prev = state.movies[String(m.movieId)];
-    movies[String(m.movieId)] = { ...m, firstSeen: prev?.firstSeen ?? nowIso, lastSeen: nowIso };
+    movies[String(m.movieId)] = {
+      ...m,
+      firstSeen: prev?.firstSeen ?? nowIso,
+      lastSeen: now.toISOString(),
+    };
   }
   for (const [key, m] of Object.entries(state.movies)) {
     if (activeIds.has(m.movieId) && !(key in movies)) movies[key] = m;

@@ -44,11 +44,15 @@ export async function runCheck(input: RunInput): Promise<RunOutput> {
     const snap = await fetchSnapshot(cfg, { log, now, ...input.fetchDeps });
     ok = true;
     newEvents = computeEvents(prev, snap, started);
-    if (isFirstRun(prev) && !cfg.monitor.notifyOnFirstRun) {
+    const initial = isFirstRun(prev) && !cfg.monitor.notifyOnFirstRun;
+    if (initial) {
       log(`Primera corrida: se registran ${snap.showtimes.length} funciones sin notificar.`);
       newEvents = [];
     }
-    next = applySnapshot(prev, snap, started, { failedMovieIds: snap.failedMovieIds });
+    next = applySnapshot(prev, snap, started, {
+      failedMovieIds: snap.failedMovieIds,
+      initial,
+    });
     changed = billboardChanged(prev, next);
     if (prev.monitor.broken) {
       monitorFlip = true;

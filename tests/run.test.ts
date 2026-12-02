@@ -50,6 +50,7 @@ describe('runCheck', () => {
     expect(n.sent).toEqual([]);
     expect(Object.keys(out.state.movies).sort()).toEqual(['6079', '6291', '6323', '6362', '6363']);
     expect(out.write).toBe(true);
+    expect(Object.values(out.state.showtimes).every((s) => s.firstSeen === '')).toBe(true);
   });
 
   it('hace 1 request a /films + 1 a la home + 1 por película', async () => {

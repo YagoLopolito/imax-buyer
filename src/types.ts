@@ -51,10 +51,12 @@ export interface MonitorEvent {
 }
 
 export interface StoredShowtime extends Showtime {
+  /** ISO de la primera vez que se vio. "" = ya estaba en la primera corrida. */
   firstSeen: string;
 }
 
 export interface StoredMovie extends Movie {
+  /** ISO de la primera vez que se vio. "" = ya estaba en la primera corrida. */
   firstSeen: string;
   lastSeen: string;
 }
