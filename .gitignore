@@ -1,0 +1,13 @@
+node_modules/
+dist/
+web/dist/
+web/public/data/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+coverage/
+# Nunca commitear códigos 2x1 ni secretos
+codes*.json
+secrets*
