@@ -1,4 +1,4 @@
-/** Función IMAX normalizada (ver CLAUDE.md → src/parser). */
+/** Función IMAX normalizada (ver src/parser). */
 export interface Showtime {
   movieId: number;
   title: string;

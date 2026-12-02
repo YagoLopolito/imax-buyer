@@ -4,8 +4,6 @@ Monitor de la cartelera **IMAX de Showcase Norcenter** (todoshowcase.com). Avisa
 
 > La app **no compra**: login, pago, aplicar el 2x1 y captchas se hacen siempre a mano.
 
-Reglas del proyecto: [CLAUDE.md](CLAUDE.md) · Cómo funciona el sitio: [docs/site-notes.md](docs/site-notes.md) · Decisiones: [docs/decisiones.md](docs/decisiones.md)
-
 ## Cómo funciona
 
 ```
@@ -87,7 +85,7 @@ Probalo con _Actions → check → Run workflow_ (podés tildar `dry_run`).
 
 | Campo                              | Qué hace                                                    |
 | ---------------------------------- | ----------------------------------------------------------- |
-| `cinema.houseId` / `cinemaId`      | IMAX Norcenter = house `3250`, cine `18` (ver site-notes)   |
+| `cinema.houseId` / `cinemaId`      | IMAX Norcenter = house `3250`, cine `18`                    |
 | `monitor.requestDelayMs`           | Pausa entre requests al sitio (default 300 ms)              |
 | `monitor.maxRetries`               | Reintentos con backoff ante 429/5xx                         |
 | `monitor.brokenAfterFailures`      | Corridas fallidas seguidas antes de `MONITOR_BROKEN`        |
@@ -99,7 +97,7 @@ Probalo con _Actions → check → Run workflow_ (podés tildar `dry_run`).
 
 ### 5. UI
 
-La UI se publica en **Vercel** (https://imax-buyer.vercel.app) con el workflow `deploy-ui.yml`: proyecto `imax-buyer` del team **Wasca Games**, que se crea solo en el primer deploy. Para activarlo, creá un token en https://vercel.com/account/tokens con acceso a Wasca Games y cargalo con `gh secret set VERCEL_TOKEN`. Team y proyecto se pueden cambiar con las variables de Actions `VERCEL_SCOPE` y `VERCEL_PROJECT`. Ver [docs/decisiones.md](docs/decisiones.md).
+La UI se publica en **Vercel** (https://imax-buyer.vercel.app) con el workflow `deploy-ui.yml`: proyecto `imax-buyer`, que se crea solo en el primer deploy. Para activarlo, creá un token en https://vercel.com/account/tokens con acceso a tu team de Vercel y cargalo con `gh secret set VERCEL_TOKEN`. El team de Vercel va en el secret `VERCEL_SCOPE` (secret y no variable, para que no aparezca en los logs públicos); el proyecto se puede cambiar con la variable `VERCEL_PROJECT`.
 
 La UI muestra: cartelera IMAX con pósters, badge **NUEVO**, funciones por día (cada horario es el link directo de compra), butacas sugeridas, historial de alertas, estado del monitor, **códigos 2x1** y preferencias.
 
@@ -119,6 +117,6 @@ El mapa de la sala **sólo se ve logueado** en Showcase, así que no se calcula 
 
 ## Trabajo en equipo
 
-`main` protegida, ramas `feat/...` con PR que revisa el otro, commits chicos en español (`feat:`, `fix:`, `test:`). Antes de tocar el scraping, actualizar `docs/site-notes.md`.
+`main` protegida, ramas `feat/...` con PR que revisa el otro, commits chicos en español (`feat:`, `fix:`, `test:`). Antes de tocar el scraping, actualizar las notas internas del sitio (no están en el repo).
 
 **Prohibido**: automatizar compra/login/pago, resolver captchas, commitear secretos o códigos.

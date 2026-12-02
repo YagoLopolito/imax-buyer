@@ -1,7 +1,7 @@
 name: deploy-ui
 
 # GitHub Pages no está disponible en un repo privado con el plan Free → deploy a Vercel.
-# Queda inactivo (sólo build) hasta cargar el secret VERCEL_TOKEN (token con acceso al team wasca-games).
+# Queda inactivo (sólo build) hasta cargar el secret VERCEL_TOKEN.
 on:
   workflow_dispatch:
   push:
@@ -40,11 +40,12 @@ jobs:
         if: env.VERCEL_TOKEN != ''
         working-directory: web/dist
         env:
-          VERCEL_SCOPE: ${{ vars.VERCEL_SCOPE || 'wasca-games' }}
+          # Secret (no variable) para que el team quede tapado en los logs públicos
+          VERCEL_SCOPE: ${{ secrets.VERCEL_SCOPE }}
           VERCEL_PROJECT: ${{ vars.VERCEL_PROJECT || 'imax-buyer' }}
         run: |
-          npx --yes vercel@latest link --yes --project "$VERCEL_PROJECT" --scope "$VERCEL_SCOPE" --token "$VERCEL_TOKEN"
-          npx --yes vercel@latest deploy --prod --yes --scope "$VERCEL_SCOPE" --token "$VERCEL_TOKEN"
+          npx --yes vercel@latest link --yes --project "$VERCEL_PROJECT" ${VERCEL_SCOPE:+--scope "$VERCEL_SCOPE"} --token "$VERCEL_TOKEN"
+          npx --yes vercel@latest deploy --prod --yes ${VERCEL_SCOPE:+--scope "$VERCEL_SCOPE"} --token "$VERCEL_TOKEN"
 
       - name: Sin Vercel configurado
         if: env.VERCEL_TOKEN == ''
