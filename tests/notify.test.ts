@@ -45,7 +45,11 @@ describe('formato', () => {
     const flat = m.buttons.flat();
     expect(flat).toHaveLength(MAX_TIME_BUTTONS + 2);
     expect(m.buttons[0]).toHaveLength(3);
-    expect(flat[1]).toEqual({ text: 'Mié 02 · 16:30', url: shows[1]!.url });
+    // Los horarios pasan por la app (#comprar=) para que el userscript cargue entradas y 2x1.
+    expect(flat[1]).toEqual({
+      text: 'Mié 02 · 16:30',
+      url: `https://app/#comprar=${encodeURIComponent(shows[1]!.url)}`,
+    });
     expect(flat.at(-2)).toEqual({ text: '🎬 Ver en Showcase', url: 'https://m' });
     expect(flat.at(-1)).toEqual({ text: '📱 Abrir la app', url: 'https://app' });
   });

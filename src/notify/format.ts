@@ -1,3 +1,4 @@
+import { buyLink } from '../buy-link.ts';
 import { formatBest, seatSuggestion, type SeatPreference } from '../seats/index.ts';
 import type { MonitorEvent, Showtime } from '../types.ts';
 
@@ -158,7 +159,8 @@ export function toTelegram(e: MonitorEvent, ctx: FormatContext): TelegramMessage
 
   const timeButtons = shows.slice(0, MAX_TIME_BUTTONS).map((s) => ({
     text: `${cap(formatDay(s.date)).replace(/\/\d+$/, '')} · ${s.time}`,
-    url: s.url,
+    // Por la app: así el userscript carga las entradas y los 2x1 solo.
+    url: ctx.uiUrl ? buyLink(s.url, ctx.uiUrl) : s.url,
   }));
   for (let i = 0; i < timeButtons.length; i += 3) buttons.push(timeButtons.slice(i, i + 3));
   if (tail.length) buttons.push(tail);

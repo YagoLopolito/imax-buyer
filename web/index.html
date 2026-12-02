@@ -10,6 +10,23 @@
       rel="icon"
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>"
     />
+    <script>
+      // Links "#comprar=<función>": ir directo a Showcase. Si el userscript está instalado, él
+      // anota personas/códigos y redirige; esto queda de respaldo por si no corrió.
+      (function () {
+        var m = /^#comprar=(.+)$/.exec(location.hash);
+        if (!m) return;
+        try {
+          var u = new URL(decodeURIComponent(m[1]));
+          if (u.protocol !== 'https:' || u.hostname !== 'entradas.todoshowcase.com') return;
+          var go = function () {
+            location.replace(u.href);
+          };
+          if (localStorage.getItem('imax.userscript')) setTimeout(go, 1500);
+          else go();
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="app"></div>

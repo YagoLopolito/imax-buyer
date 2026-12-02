@@ -15,4 +15,12 @@ export default tseslint.config(
     files: ['web/**/*.ts'],
     languageOptions: { globals: { ...globals.browser } },
   },
+  {
+    // Userscript (JS plano, corre en el navegador; `module` sólo existe en los tests)
+    files: ['web/public/*.user.js'],
+    languageOptions: {
+      sourceType: 'script',
+      globals: { ...globals.browser, ...globals.greasemonkey, module: 'readonly' },
+    },
+  },
 );
