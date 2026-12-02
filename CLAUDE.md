@@ -15,14 +15,15 @@ App de Yago y Herni que vigila la cartelera **IMAX de Showcase Norcenter** (todo
 - **Dedupe**: un mismo evento se notifica una sola vez.
 - Si el parser falla o el sitio cambia → evento `MONITOR_BROKEN` notificado (nunca fallar en silencio).
 
-## Arquitectura (GitHub, repo privado)
+## Arquitectura (GitHub, repo público)
+
+- El repo es **público** desde 2026-12-01 (minutos de Actions ilimitados para el cron cada 5 min; ver docs/decisiones.md). Todo lo que se commitea es público.
 
 - **Monitor = GitHub Actions** con `schedule` cada 5 min (el mínimo de GitHub; puede atrasarse unos minutos) + `workflow_dispatch` manual.
   - Corre `npm run check`: fetch → parse → diff → notify → commit del estado.
   - Estado en `data/state.json` versionado en el repo (el workflow lo commitea).
   - Si en algún momento 5 min no alcanza: plan B documentado (cron externo que dispare `workflow_dispatch`, o un VPS/PC con `npm run watch`).
-- **UI = GitHub Pages** (sitio estático, Vite + TypeScript). Lee `data/state.json` / `public/showtimes.json` generado por el monitor.
-  - Ojo: Pages en repo privado requiere plan pago (GitHub Pro/Team). Si no, alternativa: deploy del frontend en Vercel/Netlify.
+- **UI = Vercel** (sitio estático, Vite + TypeScript), proyecto `imax-buyer` del team Wasca Games → https://imax-buyer.vercel.app. Lee `data/state.json` y `data/history.json` generados por el monitor.
   - La página publicada **no puede contener secretos ni códigos 2x1**.
 
 ## Notificaciones (todo configurable en `config.json`)
@@ -40,7 +41,7 @@ App de Yago y Herni que vigila la cartelera **IMAX de Showcase Norcenter** (todo
 
 ## Códigos 2x1 (+Showcase)
 
-- Se gestionan en la UI y se guardan en **localStorage del navegador** de cada uno (nunca en el repo ni en Pages).
+- Se gestionan en la UI y se guardan en **localStorage del navegador** de cada uno (nunca en el repo ni en la UI publicada).
 - Campos: código, origen, vencimiento, usado sí/no, usado en qué función.
 - La UI copia el código al portapapeles con un clic y avisa de códigos por vencer.
 
@@ -63,11 +64,11 @@ src/parser/    normaliza a {movieId,title,format,cinema,date,time,url,onSale}
 src/diff/      eventos NEW_MOVIE / NEW_SHOWTIMES
 src/seats/     ocupación y sugerencia de butacas
 src/notify/    telegram.ts, email.ts
-web/           UI (Vite) → GitHub Pages
+web/           UI (Vite) → Vercel
 data/          state.json, history.json
 tests/         unitarios + fixtures reales
 docs/          site-notes.md, decisiones
-.github/workflows/  check.yml (cron), pages.yml
+.github/workflows/  check.yml (cron), deploy-ui.yml (Vercel), ci.yml (PRs)
 ```
 
 ## Cómo trabajamos (Yago + Herni, cada uno con Claude Code)
