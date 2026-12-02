@@ -4,6 +4,9 @@ import { sleep } from './monitor/http.ts';
 import { envNotifier } from './notify/index.ts';
 import { sendTest } from './notify/test.ts';
 import { runCheck } from './run.ts';
+import type { SeatMapFetcher } from './seats/check.ts';
+import { credentialsFromEnv, ShowcaseSession } from './seats/showcase.ts';
+import type { Config } from './config.ts';
 import { loadHistory, loadState, saveHistory, saveState } from './state.ts';
 
 /** Carga .env local si existe (en Actions los secretos llegan como variables de entorno). */
@@ -22,6 +25,23 @@ const ts = () =>
   });
 const log = (msg: string) => console.log(`[${ts()}] ${msg}`);
 
+/**
+ * Lector del mapa de butacas con la cuenta de Showcase (sólo lectura del mapa, ver CLAUDE.md).
+ * En modo watch se reutiliza entre corridas para no loguearse cada vez.
+ */
+let session: ShowcaseSession | null = null;
+function seatMapFetcher(cfg: Config): SeatMapFetcher | undefined {
+  const creds = credentialsFromEnv();
+  if (!creds || !cfg.seats.check.enabled) return undefined;
+  session ??= new ShowcaseSession(creds, {
+    userAgent: cfg.monitor.userAgent,
+    timeoutMs: cfg.monitor.timeoutMs,
+    delayMs: cfg.monitor.requestDelayMs,
+  });
+  const s = session;
+  return Object.assign((url: string) => s.seatMapHtml(url), { requests: () => s.requests });
+}
+
 async function once(dryRun: boolean): Promise<boolean> {
   const cfg = loadConfig();
   const out = await runCheck({
@@ -31,6 +51,7 @@ async function once(dryRun: boolean): Promise<boolean> {
     notifier: envNotifier(),
     dryRun,
     log,
+    seatMap: seatMapFetcher(cfg),
   });
   if (out.write) {
     saveState(out.state);

@@ -63,7 +63,12 @@ export function applySnapshot(
   const showtimes: Record<string, StoredShowtime> = {};
   for (const s of snap.showtimes) {
     const key = String(s.performanceId);
-    showtimes[key] = { ...s, firstSeen: state.showtimes[key]?.firstSeen ?? nowIso };
+    const prev = state.showtimes[key];
+    showtimes[key] = {
+      ...s,
+      firstSeen: prev?.firstSeen ?? nowIso,
+      ...(prev?.seats ? { seats: prev.seats } : {}),
+    };
   }
   for (const [key, s] of Object.entries(state.showtimes)) {
     if (failed.has(s.movieId) && !(key in showtimes)) showtimes[key] = s;

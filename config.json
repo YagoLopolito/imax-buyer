@@ -28,7 +28,13 @@
   "seats": {
     "count": 2,
     "position": "centro",
-    "preferredRows": "medio-atrás (en IMAX, entre la mitad y 2/3 de la sala)"
+    "preferredRows": "medio-atrás (en IMAX, entre la mitad y 2/3 de la sala)",
+    "skipFrontRows": 3,
+    "check": {
+      "enabled": true,
+      "maxPerRun": 6,
+      "refreshMinutes": 120
+    }
   },
   "ui": {
     "url": ""
