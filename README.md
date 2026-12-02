@@ -7,7 +7,7 @@ Monitor de la cartelera **IMAX de Showcase Norcenter** (todoshowcase.com). Avisa
 ## Cómo funciona
 
 ```
-GitHub Actions (cada 5 min)
+GitHub Actions (loop cada 5 min)
   └─ npm run check
        1. GET api.voyalcine.net/films                  → todas las películas activas
        2. GET www.todoshowcase.com                     → pósters + "ANTICIPADA" (chequeo cruzado)
@@ -123,9 +123,11 @@ El mapa de la sala **sólo se ve logueado** en Showcase. Con `SHOWCASE_USER` / `
 
 ## Limitaciones y plan B
 
-- El `schedule` de GitHub Actions es "cada 5 min como mínimo" y en horas pico se atrasa varios minutos.
-- El repo es **público** para tener minutos de Actions ilimitados (en privado, cada 5 min no entra en el plan Free). Nunca commitear secretos ni códigos.
-- Plan B si 5 min no alcanza o se acaban los minutos: `npm run watch` en una PC/VPS siempre prendida (con `.env`), o un cron externo que dispare `workflow_dispatch`.
+- El `schedule` de GitHub no es confiable (con `*/5` no llegó a dispararse nunca). Por eso `check.yml` corre en **modo loop**: una corrida chequea cada 5 min durante ~5h40m y al terminar se relanza sola (`workflow_dispatch` con `GITHUB_TOKEN`). El `schedule` horario sólo reinicia la cadena si se corta.
+- Para arrancar la cadena (o si se cortó): Actions → check → Run workflow (con "Quedarse corriendo" tildado), o `gh workflow run check.yml --ref main`. Para frenarla: cancelar la corrida en curso (no se relanza si se cancela a mano).
+- Mientras hay un loop corriendo, una corrida manual (dry-run / prueba de avisos) queda en espera hasta que termine: para probar ya, cancelar el loop y relanzarlo después.
+- El repo es **público** para tener minutos de Actions ilimitados. Nunca commitear secretos ni códigos.
+- Plan B: `npm run watch` en una PC/VPS siempre prendida (con `.env`), o un cron externo que dispare `workflow_dispatch`.
 - GitHub desactiva los `schedule` tras 60 días sin actividad en el repo; los commits de estado (latido horario) lo mantienen activo.
 
 ## Trabajo en equipo
