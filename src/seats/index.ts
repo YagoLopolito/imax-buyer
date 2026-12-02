@@ -1,7 +1,7 @@
 /**
  * Butacas.
  *
- * El mapa de la sala de todoshowcase.com sólo se ve con login (ver docs/site-notes.md),
+ * El mapa de la sala de todoshowcase.com sólo se ve con login,
  * así que NO se calcula ocupación ni butacas libres reales: se muestra la preferencia configurada.
  * `bestContiguousSeats` queda listo por si en el futuro aparece un mapa público.
  */

@@ -12,3 +12,9 @@ coverage/
 codes*.json
 secrets*
 .claude/settings.local.json
+
+# Notas y config internas: sólo locales (el repo es público)
+CLAUDE.md
+PROMPT_CLAUDE_CODE.md
+.claude/
+docs/
