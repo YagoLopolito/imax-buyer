@@ -1,21 +1,28 @@
 name: check
 
+# El cron de GitHub no es confiable (con */5 no se disparó nunca). Por eso una corrida "loop"
+# chequea cada 5 min durante ~5h40m y al terminar se vuelve a disparar sola (workflow_dispatch
+# con GITHUB_TOKEN sí dispara workflows). El schedule queda como red de seguridad para
+# reiniciar la cadena si se corta; si ya hay un loop corriendo, queda en espera (concurrency).
 on:
   schedule:
-    # Cada 5 min (mínimo de GitHub; puede atrasarse algunos minutos en horas pico)
-    - cron: '*/5 * * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
+      loop:
+        description: 'Quedarse corriendo (chequeo cada 5 min ~6 h y se relanza sola)'
+        type: boolean
+        default: true
       dry_run:
-        description: 'Sólo mostrar eventos, sin notificar ni guardar estado'
+        description: 'Sólo mostrar eventos, sin notificar ni guardar estado (una vez)'
         type: boolean
         default: false
       test_notify:
-        description: 'Sólo mandar un mensaje de prueba por Telegram/mail'
+        description: 'Sólo mandar un mensaje de prueba por Telegram/mail (una vez)'
         type: boolean
         default: false
 
-# Nunca dos corridas a la vez (evita notificar dos veces y conflictos al commitear el estado)
+# Nunca dos corridas a la vez (evita notificar dos veces y conflictos al commitear el estado).
 concurrency:
   group: check
   cancel-in-progress: false
@@ -27,7 +34,10 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 355
+    env:
+      # schedule → loop; dispatch → según el input (dry-run / test-notify siempre una sola vez)
+      LOOP: ${{ github.event_name == 'schedule' || (inputs.loop && !inputs.dry_run && !inputs.test_notify) }}
     steps:
       - uses: actions/checkout@v5
 
@@ -39,7 +49,6 @@ jobs:
       - run: npm ci --no-audit --no-fund
 
       - name: Chequear cartelera IMAX
-        id: check
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -52,29 +61,14 @@ jobs:
           SHOWCASE_USER: ${{ secrets.SHOWCASE_USER }}
           SHOWCASE_PASS: ${{ secrets.SHOWCASE_PASS }}
           UI_URL: ${{ vars.UI_URL }}
-        run: npm run check -- ${{ inputs.test_notify && '--test-notify' || (inputs.dry_run && '--dry-run' || '') }}
+          GH_TOKEN: ${{ github.token }}
+          CHECK_ARGS: ${{ inputs.test_notify && '--test-notify' || (inputs.dry_run && '--dry-run' || '') }}
+          ONCE: ${{ env.LOOP != 'true' }}
+        run: bash scripts/actions-loop.sh
 
-      - name: Commitear estado
-        id: commit
-        run: |
-          if git diff --quiet -- data/; then
-            echo "Sin cambios en data/"
-            echo "pushed=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          git config user.name "imax-buyer-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git commit -m "chore(estado): actualizar cartelera IMAX [skip ci]"
-          for i in 1 2 3; do
-            git pull --rebase --autostash && git push && break
-            sleep 5
-          done
-          echo "pushed=true" >> "$GITHUB_OUTPUT"
-
-      # Los push hechos con GITHUB_TOKEN no disparan otros workflows: se dispara el deploy de la UI a mano.
-      - name: Publicar UI
-        if: steps.commit.outputs.pushed == 'true'
+      # Relanzar la cadena (no si alguien canceló la corrida a mano).
+      - name: Relanzar
+        if: ${{ !cancelled() && env.LOOP == 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run deploy-ui.yml --ref "${{ github.ref_name }}" || echo "deploy-ui no disponible"
+        run: gh workflow run check.yml --ref "${{ github.ref_name }}" -f loop=true
