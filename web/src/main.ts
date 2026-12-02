@@ -1,4 +1,5 @@
 import './style.css';
+import { buyLink } from '../../src/buy-link.ts';
 import { describeFit, fitShowtime, type Fit } from '../../src/seats/fit.ts';
 import type { MonitorEvent, State, StoredMovie, StoredShowtime } from '../../src/types.ts';
 import {
@@ -207,10 +208,10 @@ function detectNew() {
       body: `${titles} — ${fresh.length} función(es)`,
       tag: 'imax-new',
     });
-    n.onclick = () => window.open(fresh[0]!.url, '_blank', 'noopener');
+    n.onclick = () => window.open(buyLink(fresh[0]!.url), '_blank', 'noopener');
   }
   if (prefs.autoOpen) {
-    const win = window.open(fresh[0]!.url, '_blank', 'noopener');
+    const win = window.open(buyLink(fresh[0]!.url), '_blank', 'noopener');
     if (!win) toast('El navegador bloqueó la apertura automática: tocá "Comprar"');
   }
 }
@@ -314,7 +315,7 @@ function sidePanel(next: StoredShowtime | undefined, fullCount: number): string 
             <small>${h(fitText(next))}</small>
           </div>
         </div>
-        <a class="btn primary block" href="${h(next.url)}" target="_blank" rel="noopener">Comprar entradas ↗</a>
+        <a class="btn primary block" href="${h(buyLink(next.url))}" target="_blank" rel="noopener">Comprar entradas ↗</a>
       </section>`
     : '';
   return `
@@ -363,7 +364,7 @@ function viewCartelera(): string {
         <div><strong>🆕 ${freshAlerts.length} función(es) nueva(s)</strong>
         <span>${h([...new Set(freshAlerts.map((s) => s.title))].join(', '))}</span></div>
         <div class="banner-actions">
-          <a class="btn primary" href="${h(freshAlerts[0]!.url)}" target="_blank" rel="noopener">Comprar</a>
+          <a class="btn primary" href="${h(buyLink(freshAlerts[0]!.url))}" target="_blank" rel="noopener">Comprar</a>
           <button class="btn ghost" data-action="dismiss-banner">OK</button>
         </div>
       </section>`
@@ -436,7 +437,7 @@ function timeChip(s: StoredShowtime): string {
     isRecent(s.firstSeen) ? 'fresh' : '',
     isFull(s) ? 'full' : '',
   ].join(' ');
-  return `<a class="${cls}" href="${h(s.url)}" target="_blank" rel="noopener" title="${h(seatTitle(s))}">
+  return `<a class="${cls}" href="${h(buyLink(s.url))}" target="_blank" rel="noopener" title="${h(seatTitle(s))}">
     <span class="t">${h(s.time)}${s.lateNight ? '<small>trasn.</small>' : ''}</span>
     ${status ? `<span class="st">${status}</span>` : ''}
     ${o !== undefined && fit.kind !== 'none' ? `<span class="bar ${lvl}"><i style="width:${Math.max(4, o)}%"></i></span>` : ''}
@@ -618,6 +619,35 @@ function viewCodigos(): string {
   </div>`;
 }
 
+/** El userscript deja `imax.userscript` en localStorage cada vez que corre en la app. */
+function userscriptInfo(): { version: string } | null {
+  try {
+    return JSON.parse(localStorage.getItem('imax.userscript') ?? 'null') as { version: string } | null;
+  } catch {
+    return null;
+  }
+}
+
+function viewUserscript(): string {
+  const us = userscriptInfo();
+  const n = prefs.seatCount;
+  const k = codesNeeded(n);
+  return `
+  <section class="card">
+    <h2>Compra rápida</h2>
+    <div class="status-box ${us ? 'ok' : 'warn'}"><span class="dot"></span><div>
+      <strong>${us ? `Userscript instalado (v${h(us.version)})` : 'Userscript no instalado'}</strong>
+      <small>Al tocar un horario carga ${n} entrada${n === 1 ? '' : 's'}: ${k ? `${k} × 2x1 de +Showcase` : 'sin 2x1'}${n - 2 * k ? ` + ${n - 2 * k} General` : ''} (si faltan códigos, más General), aplica los códigos y te deja en la elección de butacas.</small>
+    </div></div>
+    <p class="muted">Las butacas y el pago los hacés vos. Los códigos usados quedan marcados (podés desmarcarlos si no compraste).</p>
+    <ol class="muted">
+      <li>Instalá <b>Tampermonkey</b> (compu), <b>Firefox</b> + Tampermonkey (Android) o la app <b>Userscripts</b> (iPhone, Safari).</li>
+      <li>Abrí <a class="link" href="./imax-buyer.user.js" target="_blank" rel="noopener">imax-buyer.user.js</a> y aceptá instalar.</li>
+      <li>Volvé a esta página: arriba tiene que decir "instalado".</li>
+    </ol>
+  </section>`;
+}
+
 function viewAjustes(): string {
   const st = monitorStatus();
   const lr = state?.lastRun;
@@ -634,8 +664,9 @@ function viewAjustes(): string {
       ${lr?.error ? `<dt>Error</dt><dd class="err">${h(lr.error)}</dd>` : ''}
       ${lr?.warnings?.length ? `<dt>Avisos</dt><dd>${lr.warnings.map(h).join('<br>')}</dd>` : ''}
     </dl>
-    <p class="muted">El monitor corre cada ~5 min en GitHub Actions. Si no hay cambios, guarda un registro por hora.</p>
+    <p class="muted">El monitor chequea cada 5 min en GitHub Actions. Si no hay cambios, guarda un registro por hora.</p>
   </section>
+  ${viewUserscript()}
   <form id="prefs" class="card prefs">
     <h2>Preferencias</h2>
     <fieldset>

@@ -2,7 +2,7 @@
 
 Monitor de la cartelera **IMAX de Showcase Norcenter** (todoshowcase.com). Avisa por **Telegram** y **mail** apenas sale a la venta una función IMAX, con link directo a la función, butacas sugeridas y recordatorio del 2x1.
 
-> La app **no compra**: pago, aplicar el 2x1 y captchas se hacen siempre a mano. El único login automático es el del monitor para **leer** el mapa de butacas (ver [Butacas](#butacas)).
+> La app **no compra**: elegir butacas, pagar y los captchas se hacen siempre a mano. El único login automático es el del monitor para **leer** el mapa de butacas (ver [Butacas](#butacas)). Con el [userscript de compra rápida](#compra-rápida-userscript), tu navegador carga las entradas y aplica tus códigos 2x1 hasta la elección de butacas.
 
 ## Cómo funciona
 
@@ -111,6 +111,16 @@ La UI muestra: cartelera IMAX con pósters, badge **NUEVO**, funciones por día 
 - **Códigos 2x1**: se guardan **sólo en el localStorage** de tu navegador (nunca en el repo ni en el sitio publicado). Un toque copia el código; se marcan como usados (y en qué función) y avisa los que vencen pronto. Hay exportar/importar para pasarlos de un dispositivo a otro.
 - **Abrir la función nueva automáticamente**: opción en Ajustes. Funciona sólo con la página abierta y si el navegador permite ventanas emergentes para el sitio; si no, aparece un banner con botón "Comprar".
 
+## Compra rápida (userscript)
+
+`web/public/imax-buyer.user.js` se publica con la UI (`<app>/imax-buyer.user.js`). Se instala en Tampermonkey (compu), Firefox + Tampermonkey (Android) o la app Userscripts (iPhone/Safari). Instrucciones en la app → Ajustes → Compra rápida.
+
+- Los horarios de la app y los botones de Telegram apuntan a `<app>#comprar=<función>` (`src/buy-link.ts`). La app redirige enseguida a Showcase; si el userscript está, antes anota **cuántos van** (Personas de la app) y **qué códigos usar** (sin usar, sin vencer, primero los que vencen antes).
+- En "Selección de Precio" pone `floor(N/2)` × **+Showcase 2X1 IMAX** (cada uno = 2 entradas) y el resto en **General** (o la entrada común del día). Si faltan códigos, más General. Nunca otras promos ni prepagos.
+- En "Redención de promociones" completa los códigos y sigue. Si Showcase rechaza uno, frena y avisa.
+- **Se detiene en el mapa de butacas**: las butacas y el pago, siempre a mano. Sólo actúa si la compra empezó desde la app en los últimos 20 min; el cartel tiene "Cancelar".
+- Los códigos aplicados quedan marcados como usados en la app (desmarcalos si al final no compraste). Nunca salen del navegador.
+
 ## Butacas
 
 El mapa de la sala **sólo se ve logueado** en Showcase. Con `SHOWCASE_USER` / `SHOWCASE_PASS` el monitor inicia sesión, elige **"General" × 1**, lee `butacas.aspx` y se va: nunca elige butacas, nunca usa promos ni códigos 2x1 y nunca llega al pago.
@@ -134,4 +144,4 @@ El mapa de la sala **sólo se ve logueado** en Showcase. Con `SHOWCASE_USER` / `
 
 `main` protegida, ramas `feat/...` con PR que revisa el otro, commits chicos en español (`feat:`, `fix:`, `test:`). Antes de tocar el scraping, actualizar las notas internas del sitio (no están en el repo).
 
-**Prohibido**: automatizar compra/pago o el uso de códigos 2x1, login fuera de la lectura de butacas, resolver captchas, commitear secretos o códigos.
+**Prohibido**: automatizar la elección de butacas o el pago, guardar tarjetas, que el monitor (server) use promos o códigos 2x1, login fuera de la lectura de butacas, resolver captchas, commitear secretos o códigos. Aplicar los 2x1 sólo lo hace el userscript, en el navegador de cada uno y desde una compra empezada en la app.
