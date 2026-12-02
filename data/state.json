@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-02T22:08:23.480Z",
+    "at": "2026-12-02T22:34:07.598Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 100199,
-    "requests": 82
+    "durationMs": 19978,
+    "requests": 31
   },
-  "lastChangeAt": "2026-12-02T19:38:23.229Z",
+  "lastChangeAt": "2026-12-02T22:34:07.598Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T22:08:23.480Z"
+      "lastSeen": "2026-12-02T22:34:07.598Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T22:08:23.480Z"
+      "lastSeen": "2026-12-02T22:34:07.598Z"
     },
     "6323": {
       "movieId": 6323,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T22:08:23.480Z"
+      "lastSeen": "2026-12-02T22:34:07.598Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T22:08:23.480Z"
+      "lastSeen": "2026-12-02T22:34:07.598Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,142 +57,10 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T22:08:23.480Z"
+      "lastSeen": "2026-12-02T22:34:07.598Z"
     }
   },
   "showtimes": {
-    "574677": {
-      "movieId": 6323,
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-02",
-      "billboardDate": "2026-12-02",
-      "time": "19:30",
-      "lateNight": false,
-      "performanceId": 574677,
-      "showId": "87740A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6323&perf=574677&cinema=18&date=2026-12-02&show=87740A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-02T21:43:37.613Z",
-        "occupancy": 49,
-        "free": 181,
-        "total": 358,
-        "full": false,
-        "best": [
-          "H-30",
-          "H-29"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "G",
-            19,
-            19,
-            0.33
-          ],
-          [
-            "H",
-            26,
-            26,
-            0.49
-          ],
-          [
-            "G",
-            10,
-            10,
-            0.5
-          ],
-          [
-            "F",
-            19,
-            19,
-            0.56
-          ],
-          [
-            "H",
-            32,
-            29,
-            0.69
-          ],
-          [
-            "H",
-            4,
-            4,
-            0.71
-          ],
-          [
-            "G",
-            7,
-            4,
-            0.79
-          ],
-          [
-            "G",
-            30,
-            27,
-            0.83
-          ],
-          [
-            "I",
-            34,
-            31,
-            0.84
-          ],
-          [
-            "I",
-            5,
-            4,
-            0.84
-          ],
-          [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
-          ],
-          [
-            "J",
-            7,
-            4,
-            0.98
-          ],
-          [
-            "J",
-            34,
-            32,
-            1.05
-          ],
-          [
-            "K",
-            7,
-            4,
-            1.17
-          ],
-          [
-            "K",
-            34,
-            32,
-            1.23
-          ],
-          [
-            "M",
-            5,
-            5,
-            1.43
-          ]
-        ]
-      }
-    },
     "574720": {
       "movieId": 6323,
       "title": "Las nuevas desventuras de Cliff Booth",
