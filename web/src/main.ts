@@ -1,0 +1,607 @@
+import './style.css';
+import type { MonitorEvent, State, StoredMovie, StoredShowtime } from '../../src/types.ts';
+import {
+  codeStatus,
+  DEFAULT_PREFS,
+  loadCodes,
+  loadPrefs,
+  loadSeen,
+  newId,
+  saveCodes,
+  savePrefs,
+  saveSeen,
+  type Code,
+  type Prefs,
+} from './store.ts';
+
+interface HistoryEntry extends MonitorEvent {
+  channels: Record<string, 'ok' | 'error' | 'skipped'>;
+}
+
+type Tab = 'cartelera' | 'alertas' | 'codigos' | 'ajustes';
+const TABS: { id: Tab; label: string; icon: string }[] = [
+  { id: 'cartelera', label: 'Cartelera', icon: '🎬' },
+  { id: 'alertas', label: 'Alertas', icon: '🔔' },
+  { id: 'codigos', label: 'Códigos 2x1', icon: '🎟️' },
+  { id: 'ajustes', label: 'Ajustes', icon: '⚙️' },
+];
+
+const app = document.querySelector<HTMLDivElement>('#app')!;
+let state: State | null = null;
+let history: HistoryEntry[] = [];
+let loadError = '';
+let prefs: Prefs = loadPrefs();
+let codes: Code[] = loadCodes();
+let freshAlerts: StoredShowtime[] = [];
+let timer: number | undefined;
+
+// ---------- utilidades ----------
+const h = (s: unknown) =>
+  String(s ?? '').replace(
+    /[&<>"']/g,
+    (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!,
+  );
+
+const DAYS = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+function dayLabel(iso: string): string {
+  const [y, m, d] = iso.split('-').map(Number) as [number, number, number];
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  const today = baTodayIso();
+  const tomorrow = addDaysIso(today, 1);
+  const prefix = iso === today ? 'Hoy · ' : iso === tomorrow ? 'Mañana · ' : '';
+  return `${prefix}${DAYS[dt.getUTCDay()]} ${d} ${MONTHS[m - 1]}`;
+}
+function addDaysIso(iso: string, n: number): string {
+  const [y, m, d] = iso.split('-').map(Number) as [number, number, number];
+  return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
+}
+/** "Ahora" en Buenos Aires como YYYY-MM-DD y HH:MM. */
+function baNow(): { date: string; time: string } {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Argentina/Buenos_Aires',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).formatToParts(new Date());
+  const g = (t: string) => parts.find((p) => p.type === t)?.value ?? '00';
+  return { date: `${g('year')}-${g('month')}-${g('day')}`, time: `${g('hour')}:${g('minute')}` };
+}
+const baTodayIso = () => baNow().date;
+
+const rtf = new Intl.RelativeTimeFormat('es', { numeric: 'auto' });
+function ago(iso: string | null | undefined): string {
+  if (!iso) return 'nunca';
+  const s = (Date.parse(iso) - Date.now()) / 1000;
+  const abs = Math.abs(s);
+  if (abs < 60) return rtf.format(Math.round(s), 'second');
+  if (abs < 3600) return rtf.format(Math.round(s / 60), 'minute');
+  if (abs < 86400) return rtf.format(Math.round(s / 3600), 'hour');
+  return rtf.format(Math.round(s / 86400), 'day');
+}
+const isRecent = (iso: string | undefined) =>
+  !!iso && Date.now() - Date.parse(iso) < prefs.newHours * 3_600_000;
+
+function upcoming(): StoredShowtime[] {
+  if (!state) return [];
+  const now = baNow();
+  return Object.values(state.showtimes)
+    .filter((s) => s.date > now.date || (s.date === now.date && s.time >= now.time))
+    .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+}
+
+function toast(msg: string) {
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.textContent = msg;
+  document.body.append(el);
+  setTimeout(() => el.classList.add('show'));
+  setTimeout(() => {
+    el.classList.remove('show');
+    setTimeout(() => el.remove(), 300);
+  }, 2200);
+}
+
+async function copy(text: string) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.append(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+  }
+  toast(`Copiado: ${text}`);
+}
+
+// ---------- datos ----------
+/** Por defecto los JSON van junto a la página; VITE_DATA_URL permite leerlos de otro lado (ej. raw de GitHub). */
+const DATA_BASE = (import.meta.env.VITE_DATA_URL as string | undefined) ?? '';
+
+async function fetchJson<T>(path: string): Promise<T> {
+  const url = DATA_BASE ? DATA_BASE.replace(/\/?$/, '/') + path.replace(/^data\//, '') : path;
+  const res = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
+  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+  return (await res.json()) as T;
+}
+
+async function refresh() {
+  try {
+    const [s, hist] = await Promise.all([
+      fetchJson<State>('data/state.json'),
+      fetchJson<HistoryEntry[]>('data/history.json').catch(() => []),
+    ]);
+    state = s;
+    history = hist;
+    loadError = '';
+    detectNew();
+  } catch (err) {
+    loadError = (err as Error).message;
+  }
+  render();
+  clearTimeout(timer);
+  timer = window.setTimeout(refresh, Math.max(20, prefs.refreshSeconds) * 1000);
+}
+
+/** Funciones que este navegador no había visto: banner, notificación y (opcional) auto-abrir. */
+function detectNew() {
+  if (!state) return;
+  const all = Object.values(state.showtimes);
+  const seen = loadSeen();
+  if (!seen) {
+    saveSeen(new Set(all.map((s) => String(s.performanceId))));
+    return;
+  }
+  const fresh = all.filter((s) => !seen.has(String(s.performanceId)));
+  if (fresh.length === 0) return;
+  fresh.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+  freshAlerts = [...fresh, ...freshAlerts].slice(0, 30);
+  for (const s of fresh) seen.add(String(s.performanceId));
+  saveSeen(seen);
+
+  const titles = [...new Set(fresh.map((s) => s.title))].join(', ');
+  if (prefs.browserNotify && 'Notification' in window && Notification.permission === 'granted') {
+    const n = new Notification('🎬 Nueva función IMAX', {
+      body: `${titles} — ${fresh.length} función(es)`,
+      tag: 'imax-new',
+    });
+    n.onclick = () => window.open(fresh[0]!.url, '_blank', 'noopener');
+  }
+  if (prefs.autoOpen) {
+    const win = window.open(fresh[0]!.url, '_blank', 'noopener');
+    if (!win) toast('El navegador bloqueó la apertura automática: tocá "Comprar"');
+  }
+}
+
+// ---------- vistas ----------
+function monitorStatus(): { cls: string; label: string; detail: string } {
+  if (loadError) return { cls: 'bad', label: 'Sin datos', detail: loadError };
+  if (!state?.lastRun)
+    return { cls: 'warn', label: 'Esperando', detail: 'Todavía no corrió el monitor' };
+  if (state.monitor.broken)
+    return {
+      cls: 'bad',
+      label: 'Fallando',
+      detail: `Desde ${ago(state.monitor.brokenSince)}: ${state.lastRun.error ?? ''}`,
+    };
+  const age = Date.now() - Date.parse(state.lastRun.at);
+  if (age > 90 * 60_000)
+    return {
+      cls: 'warn',
+      label: 'Desactualizado',
+      detail: `Último registro ${ago(state.lastRun.at)}`,
+    };
+  return { cls: 'ok', label: 'Vigilando', detail: `Último registro ${ago(state.lastRun.at)}` };
+}
+
+function header(): string {
+  const st = monitorStatus();
+  return `
+  <header class="top">
+    <div class="brand">
+      <span class="logo">IMAX</span>
+      <div><strong>IMAX Buyer</strong><small>Showcase Norcenter</small></div>
+    </div>
+    <button class="status ${st.cls}" data-goto="ajustes" title="${h(st.detail)}">
+      <span class="dot"></span>${h(st.label)}
+    </button>
+  </header>`;
+}
+
+function nav(tab: Tab): string {
+  const warnCodes = codes.filter((c) => codeStatus(c, prefs.expiryWarnDays) === 'soon').length;
+  return `<nav class="tabs">${TABS.map(
+    (t) => `<a href="#${t.id}" class="${t.id === tab ? 'active' : ''}">
+      <span class="ico">${t.icon}${t.id === 'codigos' && warnCodes ? `<i class="pip">${warnCodes}</i>` : ''}</span>
+      <span>${t.label}</span></a>`,
+  ).join('')}</nav>`;
+}
+
+function seatHint(): string {
+  const n = prefs.seatCount === 1 ? '1 butaca' : `${prefs.seatCount} butacas juntas`;
+  return `${n} · ${prefs.seatPosition} · filas ${prefs.seatRows}`;
+}
+
+function viewCartelera(): string {
+  if (!state)
+    return loadError ? emptyBox('No se pudieron cargar los datos', loadError) : skeleton();
+  const shows = upcoming();
+  const movies = Object.values(state.movies);
+  const byMovie = new Map<number, StoredShowtime[]>();
+  for (const s of shows) byMovie.set(s.movieId, [...(byMovie.get(s.movieId) ?? []), s]);
+
+  const banner = freshAlerts.length
+    ? `<section class="banner">
+        <div><strong>🆕 ${freshAlerts.length} función(es) nueva(s)</strong>
+        <span>${h([...new Set(freshAlerts.map((s) => s.title))].join(', '))}</span></div>
+        <div class="banner-actions">
+          <a class="btn primary" href="${h(freshAlerts[0]!.url)}" target="_blank" rel="noopener">Comprar</a>
+          <button class="btn ghost" data-action="dismiss-banner">OK</button>
+        </div>
+      </section>`
+    : '';
+
+  const ordered = movies
+    .filter((m) => byMovie.has(m.movieId))
+    .sort(
+      (a, b) =>
+        Number(isRecent(b.firstSeen)) - Number(isRecent(a.firstSeen)) ||
+        (byMovie.get(a.movieId)![0]!.date + byMovie.get(a.movieId)![0]!.time).localeCompare(
+          byMovie.get(b.movieId)![0]!.date + byMovie.get(b.movieId)![0]!.time,
+        ),
+    );
+
+  const cards = ordered.map((m) => movieCard(m, byMovie.get(m.movieId)!)).join('');
+  return `
+    ${banner}
+    <section class="hint">
+      <span>💺</span>
+      <div><strong>Butacas sugeridas:</strong> ${h(seatHint())}
+      <small>El mapa de la sala sólo se ve logueado en Showcase, así que no mostramos ocupación.</small></div>
+    </section>
+    ${cards || emptyBox('No hay funciones IMAX a la venta', 'Te avisamos por Telegram apenas aparezca una.')}
+    <p class="foot">${shows.length} funciones · ${ordered.length} películas · actualizado ${ago(state.lastChangeAt)}</p>`;
+}
+
+function movieCard(m: StoredMovie, shows: StoredShowtime[]): string {
+  const days = new Map<string, StoredShowtime[]>();
+  for (const s of shows) days.set(s.date, [...(days.get(s.date) ?? []), s]);
+  const formats = [...new Set(shows.map((s) => s.format.replace(/^IMAX-?/i, '').trim() || 'IMAX'))];
+  const badges = [
+    isRecent(m.firstSeen) ? '<span class="badge new">NUEVO</span>' : '',
+    m.presale ? '<span class="badge pre">ANTICIPADA</span>' : '',
+  ].join('');
+  return `
+  <article class="movie">
+    <div class="poster">
+      <img src="${h(m.poster)}" alt="" loading="lazy" onerror="this.closest('.poster').classList.add('noimg');this.remove()">
+      <div class="badges">${badges}</div>
+    </div>
+    <div class="info">
+      <h2>${h(m.title)}</h2>
+      <p class="meta"><span class="fmt">IMAX</span> ${h(formats.join(' · '))} · ${shows.length} funciones</p>
+      <a class="link" href="${h(m.movieUrl)}" target="_blank" rel="noopener">Ver en Showcase ↗</a>
+    </div>
+    <div class="days">
+        ${[...days]
+          .map(
+            ([d, list]) => `
+          <div class="day">
+            <span class="dlabel">${h(dayLabel(d))}</span>
+            <div class="times">${list
+              .map(
+                (
+                  s,
+                ) => `<a class="time ${isRecent(s.firstSeen) ? 'fresh' : ''}" href="${h(s.url)}" target="_blank" rel="noopener"
+                  title="${h(s.format)} · abre la compra (pide login)">${h(s.time)}${s.lateNight ? '<small>trasn.</small>' : ''}</a>`,
+              )
+              .join('')}</div>
+          </div>`,
+          )
+          .join('')}
+    </div>
+  </article>`;
+}
+
+function viewAlertas(): string {
+  if (!history.length) return emptyBox('Sin alertas todavía', 'Acá vas a ver cada aviso enviado.');
+  const icon: Record<string, string> = {
+    NEW_MOVIE: '🎬',
+    NEW_SHOWTIMES: '🆕',
+    MONITOR_BROKEN: '⚠️',
+    MONITOR_RECOVERED: '✅',
+  };
+  const label: Record<string, string> = {
+    NEW_MOVIE: 'Película nueva',
+    NEW_SHOWTIMES: 'Funciones nuevas',
+    MONITOR_BROKEN: 'Monitor fallando',
+    MONITOR_RECOVERED: 'Monitor recuperado',
+  };
+  return `<ul class="alerts">${[...history]
+    .reverse()
+    .map((e) => {
+      const ch = Object.entries(e.channels)
+        .filter(([, v]) => v !== 'skipped')
+        .map(
+          ([k, v]) =>
+            `<span class="ch ${v}">${k === 'telegram' ? 'Telegram' : 'Mail'} ${v === 'ok' ? '✓' : '✗'}</span>`,
+        )
+        .join('');
+      const first = e.showtimes?.[0];
+      return `<li class="alert ${e.type.toLowerCase()}">
+        <span class="aicon">${icon[e.type] ?? '•'}</span>
+        <div>
+          <strong>${h(label[e.type] ?? e.type)}${e.movie ? `: ${h(e.movie.title)}` : ''}</strong>
+          <small>${h(ago(e.createdAt))} · ${new Date(e.createdAt).toLocaleString('es-AR')}</small>
+          ${e.showtimes?.length ? `<p>${e.showtimes.length} función(es) · desde ${h(dayLabel(first!.date))} ${h(first!.time)}</p>` : ''}
+          ${e.message ? `<p>${h(e.message)}</p>` : ''}
+          <div class="chs">${ch}</div>
+        </div>
+      </li>`;
+    })
+    .join('')}</ul>`;
+}
+
+function viewCodigos(): string {
+  const order: Record<string, number> = { soon: 0, ok: 1, expired: 2, used: 3 };
+  const list = [...codes].sort(
+    (a, b) =>
+      order[codeStatus(a, prefs.expiryWarnDays)]! - order[codeStatus(b, prefs.expiryWarnDays)]! ||
+      (a.expires || '9999').localeCompare(b.expires || '9999'),
+  );
+  const available = codes.filter((c) =>
+    ['ok', 'soon'].includes(codeStatus(c, prefs.expiryWarnDays)),
+  ).length;
+  const opts = upcoming()
+    .slice(0, 60)
+    .map((s) => `<option value="${h(`${s.title} · ${dayLabel(s.date)} ${s.time}`)}"></option>`)
+    .join('');
+  const statusLabel = { used: 'Usado', expired: 'Vencido', soon: 'Vence pronto', ok: 'Disponible' };
+  return `
+  <section class="card">
+    <h2>Códigos 2x1 <span class="count">${available} disponibles</span></h2>
+    <p class="muted">🔒 Se guardan solo en este navegador (localStorage). No se suben a ningún lado.</p>
+    <form id="code-form" class="code-form">
+      <input name="code" placeholder="Código" required autocomplete="off" autocapitalize="characters">
+      <input name="source" placeholder="Origen (ej. +Showcase)" value="+Showcase">
+      <label class="date"><span>Vence</span><input name="expires" type="date"></label>
+      <button class="btn primary">Agregar</button>
+    </form>
+  </section>
+  <datalist id="perf-options">${opts}</datalist>
+  <ul class="codes">
+    ${
+      list
+        .map((c) => {
+          const st = codeStatus(c, prefs.expiryWarnDays);
+          return `<li class="code ${st}" data-id="${h(c.id)}">
+        <button class="code-value" data-action="copy" title="Copiar">${h(c.code)}<span>📋</span></button>
+        <div class="code-meta">
+          <span class="pill ${st}">${statusLabel[st]}</span>
+          ${c.source ? `<span>${h(c.source)}</span>` : ''}
+          ${c.expires ? `<span>vence ${h(c.expires.split('-').reverse().join('/'))}</span>` : ''}
+        </div>
+        <div class="code-used">
+          <label><input type="checkbox" data-action="used" ${c.used ? 'checked' : ''}> Usado</label>
+          ${c.used ? `<input class="used-on" data-action="usedOn" list="perf-options" placeholder="¿En qué función?" value="${h(c.usedOn)}">` : ''}
+          <button class="icon-btn" data-action="delete" title="Borrar">🗑</button>
+        </div>
+      </li>`;
+        })
+        .join('') || '<li class="empty-small">Todavía no cargaste códigos.</li>'
+    }
+  </ul>
+  <div class="row-actions">
+    <button class="btn ghost" data-action="export">Exportar copia</button>
+    <label class="btn ghost">Importar<input type="file" accept="application/json" data-action="import" hidden></label>
+  </div>`;
+}
+
+function viewAjustes(): string {
+  const st = monitorStatus();
+  const lr = state?.lastRun;
+  const notifPerm = 'Notification' in window ? Notification.permission : 'unsupported';
+  return `
+  <section class="card">
+    <h2>Estado del monitor</h2>
+    <div class="status-box ${st.cls}"><span class="dot"></span><div><strong>${h(st.label)}</strong><small>${h(st.detail)}</small></div></div>
+    <dl class="kv">
+      <dt>Última corrida registrada</dt><dd>${lr ? `${h(ago(lr.at))} · ${lr.ok ? 'OK' : 'error'}` : '—'}</dd>
+      <dt>Último cambio en la cartelera</dt><dd>${h(ago(state?.lastChangeAt))}</dd>
+      <dt>Consultas al sitio</dt><dd>${lr ? `${lr.requests} en ${(lr.durationMs / 1000).toFixed(1)} s` : '—'}</dd>
+      ${lr?.error ? `<dt>Error</dt><dd class="err">${h(lr.error)}</dd>` : ''}
+      ${lr?.warnings?.length ? `<dt>Avisos</dt><dd>${lr.warnings.map(h).join('<br>')}</dd>` : ''}
+    </dl>
+    <p class="muted">El monitor corre cada ~5 min en GitHub Actions. Si no hay cambios, guarda un registro por hora.</p>
+  </section>
+  <form id="prefs" class="card prefs">
+    <h2>Preferencias</h2>
+    <fieldset>
+      <legend>Butacas</legend>
+      <label>Butacas juntas <input type="number" name="seatCount" min="1" max="10" value="${prefs.seatCount}"></label>
+      <label>Ubicación <input name="seatPosition" value="${h(prefs.seatPosition)}"></label>
+      <label>Filas preferidas <input name="seatRows" value="${h(prefs.seatRows)}"></label>
+    </fieldset>
+    <fieldset>
+      <legend>Avisos en esta página</legend>
+      <label class="switch"><input type="checkbox" name="autoOpen" ${prefs.autoOpen ? 'checked' : ''}><span>Abrir la función nueva automáticamente si la página está abierta</span></label>
+      <label class="switch"><input type="checkbox" name="browserNotify" ${prefs.browserNotify ? 'checked' : ''}><span>Notificación del navegador</span></label>
+      ${notifPerm === 'default' ? '<button type="button" class="btn ghost" data-action="ask-notif">Permitir notificaciones</button>' : ''}
+      ${notifPerm === 'denied' ? '<p class="muted">Las notificaciones están bloqueadas en el navegador.</p>' : ''}
+      <label>Marcar como NUEVO durante (horas) <input type="number" name="newHours" min="1" max="168" value="${prefs.newHours}"></label>
+      <label>Recargar datos cada (segundos) <input type="number" name="refreshSeconds" min="20" max="600" value="${prefs.refreshSeconds}"></label>
+      <label>Avisar códigos que vencen en (días) <input type="number" name="expiryWarnDays" min="1" max="60" value="${prefs.expiryWarnDays}"></label>
+    </fieldset>
+    <p class="muted">💡 Para que la apertura automática funcione, permití ventanas emergentes para este sitio.</p>
+    <div class="row-actions">
+      <button class="btn primary">Guardar</button>
+      <button type="button" class="btn ghost" data-action="reset-prefs">Restaurar</button>
+    </div>
+  </form>`;
+}
+
+const emptyBox = (title: string, sub: string) =>
+  `<section class="empty"><div class="empty-ico">🍿</div><strong>${h(title)}</strong><p>${h(sub)}</p></section>`;
+const skeleton = () => `<div class="skel"></div><div class="skel"></div><div class="skel"></div>`;
+
+// ---------- render y eventos ----------
+function currentTab(): Tab {
+  const t = location.hash.slice(1) as Tab;
+  return TABS.some((x) => x.id === t) ? t : 'cartelera';
+}
+
+function render() {
+  const tab = currentTab();
+  const views: Record<Tab, () => string> = {
+    cartelera: viewCartelera,
+    alertas: viewAlertas,
+    codigos: viewCodigos,
+    ajustes: viewAjustes,
+  };
+  const scroll = window.scrollY;
+  // No re-renderizar mientras se escribe en un formulario
+  const active = document.activeElement;
+  if (active instanceof HTMLInputElement && app.contains(active) && active.type !== 'checkbox')
+    return;
+  app.innerHTML = `${header()}<main class="view view-${tab}">${views[tab]()}</main>${nav(tab)}`;
+  window.scrollTo(0, scroll);
+}
+
+function updateCode(id: string, patch: Partial<Code>) {
+  codes = codes.map((c) => (c.id === id ? { ...c, ...patch } : c));
+  saveCodes(codes);
+}
+
+app.addEventListener('click', (ev) => {
+  const el = (ev.target as HTMLElement).closest<HTMLElement>('[data-action],[data-goto]');
+  if (!el) return;
+  if (el.dataset.goto) {
+    location.hash = el.dataset.goto;
+    return;
+  }
+  const id = el.closest<HTMLElement>('[data-id]')?.dataset.id ?? '';
+  switch (el.dataset.action) {
+    case 'copy': {
+      const c = codes.find((x) => x.id === id);
+      if (c) void copy(c.code);
+      break;
+    }
+    case 'delete':
+      if (confirm('¿Borrar este código?')) {
+        codes = codes.filter((c) => c.id !== id);
+        saveCodes(codes);
+        render();
+      }
+      break;
+    case 'dismiss-banner':
+      freshAlerts = [];
+      render();
+      break;
+    case 'export': {
+      const blob = new Blob([JSON.stringify(codes, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `codigos-2x1-${baTodayIso()}.json`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      break;
+    }
+    case 'ask-notif':
+      void Notification.requestPermission().then(render);
+      break;
+    case 'reset-prefs':
+      prefs = { ...DEFAULT_PREFS };
+      savePrefs(prefs);
+      render();
+      toast('Preferencias restauradas');
+      break;
+  }
+});
+
+app.addEventListener('change', (ev) => {
+  const el = ev.target as HTMLInputElement;
+  const id = el.closest<HTMLElement>('[data-id]')?.dataset.id ?? '';
+  if (el.dataset.action === 'used') {
+    updateCode(id, { used: el.checked, usedOn: el.checked ? '' : '' });
+    render();
+    if (el.checked)
+      app.querySelector<HTMLInputElement>(`[data-id="${CSS.escape(id)}"] .used-on`)?.focus();
+  } else if (el.dataset.action === 'usedOn') {
+    updateCode(id, { usedOn: el.value.trim() });
+    toast('Guardado');
+  } else if (el.dataset.action === 'import' && el.files?.[0]) {
+    void el.files[0].text().then((txt) => {
+      try {
+        const arr = JSON.parse(txt) as Code[];
+        if (!Array.isArray(arr)) throw new Error();
+        const known = new Set(codes.map((c) => c.code));
+        const added = arr
+          .filter((c) => c?.code && !known.has(c.code))
+          .map((c) => ({ ...c, id: newId() }));
+        codes = [...codes, ...added];
+        saveCodes(codes);
+        toast(`${added.length} código(s) importados`);
+        render();
+      } catch {
+        toast('Archivo inválido');
+      }
+    });
+  }
+});
+
+app.addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  const form = ev.target as HTMLFormElement;
+  const data = new FormData(form);
+  if (form.id === 'code-form') {
+    const code = String(data.get('code') ?? '').trim();
+    if (!code) return;
+    if (codes.some((c) => c.code === code)) return toast('Ese código ya está cargado');
+    codes.push({
+      id: newId(),
+      code,
+      source: String(data.get('source') ?? '').trim(),
+      expires: String(data.get('expires') ?? ''),
+      used: false,
+      usedOn: '',
+      createdAt: new Date().toISOString(),
+    });
+    saveCodes(codes);
+    (document.activeElement as HTMLElement | null)?.blur();
+    render();
+    toast('Código agregado');
+  } else if (form.id === 'prefs') {
+    const num = (k: string, d: number) => Number(data.get(k)) || d;
+    prefs = {
+      seatCount: num('seatCount', 2),
+      seatPosition: String(data.get('seatPosition') || DEFAULT_PREFS.seatPosition),
+      seatRows: String(data.get('seatRows') || DEFAULT_PREFS.seatRows),
+      newHours: num('newHours', 24),
+      autoOpen: data.get('autoOpen') === 'on',
+      browserNotify: data.get('browserNotify') === 'on',
+      refreshSeconds: Math.max(20, num('refreshSeconds', 60)),
+      expiryWarnDays: num('expiryWarnDays', 7),
+    };
+    savePrefs(prefs);
+    (document.activeElement as HTMLElement | null)?.blur();
+    render();
+    toast('Preferencias guardadas');
+  }
+});
+
+window.addEventListener('hashchange', () => {
+  (document.activeElement as HTMLElement | null)?.blur();
+  window.scrollTo(0, 0);
+  render();
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') void refresh();
+});
+
+render();
+void refresh();
