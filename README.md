@@ -95,7 +95,7 @@ Probalo con _Actions → check → Run workflow_ (podés tildar `dry_run`).
 | `monitor.heartbeatMinutes`         | Cada cuánto se commitea el estado aunque no cambie nada     |
 | `notify.telegram` / `notify.email` | `enabled` y `events` (qué tipos de evento manda cada canal) |
 | `seats.count`                      | Butacas juntas que necesitamos (default 2)                  |
-| `seats.skipFrontRows`              | Filas de adelante que no sirven (default 3)                 |
+| `seats.skipFrontRows`              | Filas de adelante que no sirven (default 5 = A–E)           |
 | `seats.check.enabled`              | Leer el mapa de butacas (necesita `SHOWCASE_USER/PASS`)     |
 | `seats.check.maxPerRun`            | Tope de mapas por corrida (~4 requests c/u, default 6)      |
 | `seats.check.refreshMinutes`       | Cada cuánto se vuelve a mirar una función (default 120)     |
@@ -114,7 +114,7 @@ La UI muestra: cartelera IMAX con pósters, badge **NUEVO**, funciones por día 
 
 El mapa de la sala **sólo se ve logueado** en Showcase. Con `SHOWCASE_USER` / `SHOWCASE_PASS` el monitor inicia sesión, elige **"General" × 1**, lee `butacas.aspx` y se va: nunca elige butacas, nunca usa promos ni códigos 2x1 y nunca llega al pago.
 
-- **Función llena** = no quedan `seats.count` (2) butacas libres juntas fuera de las primeras `seats.skipFrontRows` (3) filas. Un pasillo corta la contigüidad.
+- **Función llena** = no quedan `seats.count` (2) butacas libres juntas fuera de las primeras `seats.skipFrontRows` (5) filas, o sea desde la F (la A no se vende). Un pasillo corta la contigüidad.
 - Las llenas **no se notifican** (el aviso dice cuántas se omitieron) y en la UI se marcan **LLENA** u ocultan (Ajustes / botón en la cartelera).
 - Los avisos y la UI muestran el % de ocupación de cada función y las mejores butacas libres juntas (centro, entre la mitad y 2/3 de la sala).
 - Cada corrida mira primero las funciones nuevas y después refresca las demás, con tope (`seats.check`). Si el login falla o no se puede leer el mapa, **se avisa igual** marcado "sin ver butacas" y queda el aviso en el estado del monitor.

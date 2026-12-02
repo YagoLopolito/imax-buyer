@@ -36,7 +36,17 @@ export interface SeatInfo {
   full?: boolean;
   /** Mejores butacas libres juntas, ej. ["H-18", "H-17"]. */
   best?: string[];
+  /** Primera fila que cuenta (las anteriores no sirven), ej. "F". */
+  fromRow?: string;
+  /**
+   * Bloques de butacas libres contiguas en las filas que cuentan, mejores primero:
+   * [fila, primer número, último número, puntaje (menor = más cerca del centro ideal)].
+   * La UI los usa para decir si entran N personas juntas o separadas.
+   */
+  runs?: SeatRun[];
 }
+
+export type SeatRun = [row: string, first: number, last: number, score: number];
 
 export interface Movie {
   movieId: number;

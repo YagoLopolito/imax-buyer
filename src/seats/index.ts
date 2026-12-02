@@ -6,7 +6,7 @@
  * la función está "llena" para nosotros.
  */
 import * as cheerio from 'cheerio';
-import type { SeatInfo } from '../types.ts';
+import type { SeatInfo, SeatRun } from '../types.ts';
 import { SEAT_MAP_SELECTOR } from './showcase.ts';
 
 export interface SeatPreference {
@@ -162,7 +162,37 @@ export function analyzeSeatMap(
     total,
     full: !pick,
     best,
+    fromRow: rows[opts.skipFrontRows]?.label ?? '',
+    runs: freeRuns(rows, usable),
   };
+}
+
+/** Máximo de bloques guardados por función (los mejores). */
+export const MAX_RUNS = 40;
+
+/** Bloques de libres contiguas (en filas que cuentan), ordenados por cercanía al centro ideal. */
+function freeRuns(rows: ParsedRow[], usable: SeatMap, idealRowRatio = 0.6): SeatRun[] {
+  const runs: SeatRun[] = [];
+  const idealRow = (usable.length - 1) * idealRowRatio;
+  usable.forEach((row, r) => {
+    const center = (row.length - 1) / 2;
+    let start = -1;
+    for (let c = 0; c <= row.length; c++) {
+      if (c < row.length && row[c] === true) {
+        if (start < 0) start = c;
+        continue;
+      }
+      if (start < 0) continue;
+      const end = c - 1;
+      const num = (col: number) => Number(rows[r]!.cells[col]!.id.split('-')[1]);
+      const mid = (start + end) / 2;
+      const dx = Math.abs(mid - center) / Math.max(1, row.length / 2);
+      const dy = Math.abs(r - idealRow) / Math.max(1, usable.length / 2);
+      runs.push([rows[r]!.label, num(start), num(end), Math.round((dx + dy * 1.2) * 100) / 100]);
+      start = -1;
+    }
+  });
+  return runs.sort((a, b) => a[3] - b[3]).slice(0, MAX_RUNS);
 }
 
 /** "Fila H · 17-18" a partir de ["H-18", "H-17"]. */
