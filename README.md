@@ -98,7 +98,7 @@ Probalo con _Actions → check → Run workflow_ (podés tildar `dry_run`).
 
 ### 5. UI
 
-GitHub Pages **no está disponible** en repos privados con el plan Free, así que la UI se publica en **Vercel** con el workflow `deploy-ui.yml` (se activa al cargar `VERCEL_TOKEN`, `VERCEL_ORG_ID` y `VERCEL_PROJECT_ID` como secrets). Ver [docs/decisiones.md](docs/decisiones.md).
+GitHub Pages **no está disponible** en repos privados con el plan Free, así que la UI se publica en **Vercel** con el workflow `deploy-ui.yml`: proyecto `imax-buyer` del team **Wasca Games**, que se crea solo en el primer deploy. Para activarlo, creá un token en https://vercel.com/account/tokens con acceso a Wasca Games y cargalo con `gh secret set VERCEL_TOKEN`. Team y proyecto se pueden cambiar con las variables de Actions `VERCEL_SCOPE` y `VERCEL_PROJECT`. Ver [docs/decisiones.md](docs/decisiones.md).
 
 La UI muestra: cartelera IMAX con pósters, badge **NUEVO**, funciones por día (cada horario es el link directo de compra), butacas sugeridas, historial de alertas, estado del monitor, **códigos 2x1** y preferencias.
 
