@@ -17,6 +17,10 @@ export interface Prefs {
   refreshSeconds: number;
   /** Días antes del vencimiento para avisar. */
   expiryWarnDays: number;
+  /** Ocultar (en vez de sólo marcar) las funciones llenas. */
+  hideFull: boolean;
+  /** Entradas que pensamos comprar (para calcular cuántos códigos 2x1 hacen falta). */
+  tickets: number;
 }
 
 export const DEFAULT_PREFS: Prefs = {
@@ -28,7 +32,12 @@ export const DEFAULT_PREFS: Prefs = {
   browserNotify: true,
   refreshSeconds: 60,
   expiryWarnDays: 7,
+  hideFull: false,
+  tickets: 2,
 };
+
+/** Cada código 2x1 cubre 2 entradas; si son impares, la que sobra va a precio General. */
+export const codesNeeded = (tickets: number) => Math.floor(Math.max(0, tickets) / 2);
 
 export interface Code {
   id: string;

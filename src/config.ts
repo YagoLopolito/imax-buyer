@@ -20,7 +20,21 @@ export interface Config {
     notifyOnFirstRun: boolean;
   };
   notify: { telegram: ChannelConfig; email: ChannelConfig };
-  seats: { count: number; position: string; preferredRows: string };
+  seats: {
+    count: number;
+    position: string;
+    preferredRows: string;
+    /** Filas de adelante que no cuentan como "lugar donde podamos ir". */
+    skipFrontRows: number;
+    check: {
+      /** Leer el mapa de butacas (requiere SHOWCASE_USER/SHOWCASE_PASS). */
+      enabled: boolean;
+      /** Tope de mapas leídos por corrida (cada uno son ~3-4 requests). */
+      maxPerRun: number;
+      /** Cada cuánto se vuelve a mirar una función ya chequeada. */
+      refreshMinutes: number;
+    };
+  };
   ui: { url: string };
 }
 
@@ -48,6 +62,11 @@ export function validateConfig(raw: unknown): Config {
     for (const e of cfg.events ?? []) if (!EVENT_TYPES.includes(e)) fail(`evento desconocido ${e}`);
   }
   if (!(c.seats?.count >= 1)) fail('seats.count');
+  if (!(c.seats.skipFrontRows >= 0)) fail('seats.skipFrontRows');
+  if (typeof c.seats.check?.enabled !== 'boolean') fail('seats.check.enabled');
+  if (!(c.seats.check.maxPerRun >= 0 && c.seats.check.maxPerRun <= 30))
+    fail('seats.check.maxPerRun debe estar entre 0 y 30');
+  if (!(c.seats.check.refreshMinutes >= 15)) fail('seats.check.refreshMinutes debe ser >= 15');
   return c;
 }
 

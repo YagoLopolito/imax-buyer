@@ -771,3 +771,67 @@ input[type='checkbox'] {
   opacity: 1;
   transform: translate(-50%, 0);
 }
+
+/* ---------- butacas / ocupación ---------- */
+.time .occ {
+  font-weight: 700;
+}
+.time .occ.low {
+  color: var(--ok);
+}
+.time .occ.mid {
+  color: var(--warn);
+}
+.time .occ.high,
+.time .occ.full {
+  color: #ff6b6b;
+}
+.time.full {
+  opacity: 0.5;
+  text-decoration: line-through;
+  text-decoration-color: #ff6b6b;
+}
+.time.full .occ {
+  text-decoration: none;
+}
+.full-tag {
+  color: #ff6b6b;
+  font-size: 0.7rem;
+}
+.btn.small {
+  margin-top: 8px;
+  min-height: 32px;
+  padding: 4px 12px;
+  font-size: 0.8rem;
+}
+.need {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 6px 12px;
+  align-items: center;
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--card-2);
+  border: 1px solid var(--line);
+  font-size: 0.88rem;
+}
+.need label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 600;
+}
+.need select {
+  width: auto;
+  min-width: 56px;
+}
+.need strong {
+  grid-column: 1 / -1;
+}
+.need.ok strong {
+  color: var(--ok);
+}
+.need.short strong {
+  color: var(--warn);
+}

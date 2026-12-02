@@ -2,6 +2,12 @@ import type { Config } from './config.ts';
 import { applySnapshot, billboardChanged, computeEvents } from './diff/index.ts';
 import { fetchSnapshot, type FetchDeps } from './monitor/api.ts';
 import { dispatch, type Notifier } from './notify/index.ts';
+import {
+  applySeatsToEvents,
+  checkSeats,
+  pickShowtimesToCheck,
+  type SeatMapFetcher,
+} from './seats/check.ts';
 import { isFirstRun, type HistoryEntry } from './state.ts';
 import type { MonitorEvent, State } from './types.ts';
 
@@ -16,6 +22,8 @@ export interface RunInput {
   now?: () => Date;
   fetchDeps?: FetchDeps;
   log?: (msg: string) => void;
+  /** Lector del mapa de butacas (sesión de Showcase). Sin él no se miran butacas. */
+  seatMap?: SeatMapFetcher;
 }
 
 export interface RunOutput {
@@ -39,6 +47,7 @@ export async function runCheck(input: RunInput): Promise<RunOutput> {
   let ok: boolean;
   let monitorFlip = false;
   let changed = false;
+  let seatsChecked = 0;
 
   try {
     const snap = await fetchSnapshot(cfg, { log, now, ...input.fetchDeps });
@@ -64,12 +73,28 @@ export async function runCheck(input: RunInput): Promise<RunOutput> {
       });
     }
     next.monitor = { broken: false, brokenSince: null, consecutiveFailures: 0 };
+    const seatWarnings: string[] = [];
+    let seatRequests = 0;
+    if (cfg.seats.check.enabled) {
+      if (!input.seatMap) {
+        seatWarnings.push('Butacas: faltan SHOWCASE_USER / SHOWCASE_PASS, no se miran butacas');
+      } else {
+        const keys = pickShowtimesToCheck(next, newEvents, cfg, started);
+        const before = input.seatMap.requests?.() ?? 0;
+        const res = await checkSeats(next, keys, input.seatMap, cfg, now, log);
+        seatRequests = (input.seatMap.requests?.() ?? 0) - before;
+        seatsChecked = res.checked;
+        seatWarnings.push(...res.warnings);
+      }
+      newEvents = applySeatsToEvents(newEvents, next);
+    }
+    snap.warnings.push(...seatWarnings);
     next.lastRun = {
       at: started.toISOString(),
       ok: true,
       warnings: snap.warnings,
       durationMs: 0,
-      requests: snap.requests,
+      requests: snap.requests + seatRequests,
     };
     for (const w of snap.warnings) log(`aviso: ${w}`);
   } catch (err) {
@@ -137,7 +162,13 @@ export async function runCheck(input: RunInput): Promise<RunOutput> {
   const lastWritten = prev.lastRun ? Date.parse(prev.lastRun.at) : 0;
   const heartbeatDue = started.getTime() - lastWritten >= cfg.monitor.heartbeatMinutes * 60_000;
   const pendingChanged = JSON.stringify(prev.pending) !== JSON.stringify(next.pending);
-  const write = changed || monitorFlip || queue.length > 0 || pendingChanged || heartbeatDue;
+  const write =
+    changed ||
+    monitorFlip ||
+    queue.length > 0 ||
+    pendingChanged ||
+    heartbeatDue ||
+    seatsChecked > 0;
 
   return { state: next, history, events: queue, write, ok };
 }

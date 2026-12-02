@@ -1,4 +1,4 @@
-import { seatSuggestion, type SeatPreference } from '../seats/index.ts';
+import { formatBest, seatSuggestion, type SeatPreference } from '../seats/index.ts';
 import type { MonitorEvent, Showtime } from '../types.ts';
 
 const DAYS = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
@@ -14,6 +14,38 @@ export function groupByDay(showtimes: Showtime[]): [string, Showtime[]][] {
   for (const s of [...showtimes].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time)))
     map.set(s.date, [...(map.get(s.date) ?? []), s]);
   return [...map];
+}
+
+/** "19:40 (12%)", "00:30 (trasnoche · 5%)". Sin dato de butacas, sólo la hora. */
+export function timeLabel(s: Showtime): string {
+  const extra = [
+    s.lateNight ? 'trasnoche' : '',
+    s.seats && !s.seats.error && s.seats.occupancy !== undefined ? `${s.seats.occupancy}%` : '',
+  ].filter(Boolean);
+  return extra.length ? `${s.time} (${extra.join(' · ')})` : s.time;
+}
+
+/** Líneas sobre butacas para el pie del aviso. */
+export function seatLines(e: MonitorEvent, pref: SeatPreference): string[] {
+  const shows = e.showtimes ?? [];
+  const known = shows.filter((s) => s.seats && !s.seats.error);
+  const unknown = shows.length - known.length;
+  const lines: string[] = [];
+  const best = [...known].sort((a, b) => a.seats!.occupancy! - b.seats!.occupancy!)[0];
+  if (best?.seats?.best?.length)
+    lines.push(
+      `💺 Libres juntas: ${formatBest(best.seats.best)} (${formatDay(best.date)} ${best.time})`,
+    );
+  else lines.push(`💺 ${seatSuggestion(pref)}`);
+  if (known.length) lines.push('📊 % = ocupación de la sala');
+  if (e.hiddenFull)
+    lines.push(
+      `🚫 ${e.hiddenFull} función${e.hiddenFull === 1 ? '' : 'es'} llena${e.hiddenFull === 1 ? '' : 's'} no incluida${e.hiddenFull === 1 ? '' : 's'}`,
+    );
+  if (unknown && known.length + (e.hiddenFull ?? 0) > 0)
+    lines.push(`❓ Sin ver butacas: ${unknown} función${unknown === 1 ? '' : 'es'}`);
+  else if (unknown) lines.push('❓ No pude ver las butacas');
+  return lines;
 }
 
 export interface FormatContext {
@@ -106,10 +138,10 @@ export function toTelegram(e: MonitorEvent, ctx: FormatContext): TelegramMessage
   const head = [header(e)];
   if (e.message) head.push(`<i>${esc(e.message)}</i>`);
   head.push('', `<b>${esc(e.movie?.title ?? shows[0]!.title)}</b>`, `<i>${esc(meta)}</i>`, '');
-  const foot = ['', `💺 ${esc(seatSuggestion(ctx.seats))}`, '🎁 Acordate del 2x1 de +Showcase'];
+  const foot = ['', ...seatLines(e, ctx.seats).map(esc), '🎁 Acordate del 2x1 de +Showcase'];
 
   const days = groupByDay(shows).map(([day, list]) => {
-    const times = list.map((s) => (s.lateNight ? `${s.time} (trasnoche)` : s.time)).join(' · ');
+    const times = list.map(timeLabel).join(' · ');
     return `📅 <b>${cap(formatDay(day))}</b>  ${times}`;
   });
   const body: string[] = [];
@@ -154,7 +186,7 @@ export function toEmail(
       rows.push(`<img src="${esc(e.movie.poster)}" alt="" width="160" style="border-radius:8px">`);
     rows.push('<ul>');
     for (const [day, list] of groupByDay(e.showtimes)) {
-      const links = list.map((s) => `<a href="${esc(s.url)}">${s.time}</a>`).join(' · ');
+      const links = list.map((s) => `<a href="${esc(s.url)}">${esc(timeLabel(s))}</a>`).join(' · ');
       rows.push(`<li><b>${formatDay(day)}</b> (${esc(list[0]!.format)}): ${links}</li>`);
       text.push(`${formatDay(day)}: ${list.map((s) => `${s.time} ${s.url}`).join(' | ')}`);
     }
@@ -163,9 +195,11 @@ export function toEmail(
       rows.push(`<p><a href="${esc(e.movie.movieUrl)}">Ver película en Showcase</a></p>`);
       text.push(`Película: ${e.movie.movieUrl}`);
     }
-    const seats = `Butacas sugeridas: ${seatSuggestion(ctx.seats)}`;
-    rows.push(`<p>💺 ${esc(seats)}<br>🎁 Acordate de aplicar el 2x1 de +Showcase.</p>`);
-    text.push(seats, 'Acordate de aplicar el 2x1 de +Showcase.');
+    const seats = seatLines(e, ctx.seats);
+    rows.push(
+      `<p>${seats.map(esc).join('<br>')}<br>🎁 Acordate de aplicar el 2x1 de +Showcase.</p>`,
+    );
+    text.push(...seats, 'Acordate de aplicar el 2x1 de +Showcase.');
   }
   if (ctx.uiUrl) {
     rows.push(`<p><a href="${esc(ctx.uiUrl)}">Abrir la app</a></p>`);

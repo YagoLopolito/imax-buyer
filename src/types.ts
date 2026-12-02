@@ -19,6 +19,23 @@ export interface Showtime {
   /** Link a la película filtrada a IMAX Norcenter (no pide login). */
   movieUrl: string;
   onSale: boolean;
+  /** Último chequeo del mapa de butacas (si se pudo hacer). */
+  seats?: SeatInfo;
+}
+
+/** Resultado de leer el mapa de butacas de una función (ver src/seats). */
+export interface SeatInfo {
+  checkedAt: string;
+  /** Si no se pudo leer el mapa: motivo. El resto de los campos no está. */
+  error?: string;
+  /** % de butacas vendidas sobre las vendibles (libres + vendidas). */
+  occupancy?: number;
+  free?: number;
+  total?: number;
+  /** No hay `count` butacas libres juntas fuera de las primeras filas. */
+  full?: boolean;
+  /** Mejores butacas libres juntas, ej. ["H-18", "H-17"]. */
+  best?: string[];
 }
 
 export interface Movie {
@@ -48,6 +65,8 @@ export interface MonitorEvent {
   movie?: Movie;
   showtimes?: Showtime[];
   message?: string;
+  /** Funciones nuevas que se sacaron del aviso por estar llenas. */
+  hiddenFull?: number;
   /** Mensaje de prueba (`--test-notify`): no es un evento real. */
   test?: boolean;
 }

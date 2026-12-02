@@ -1,6 +1,7 @@
 import './style.css';
 import type { MonitorEvent, State, StoredMovie, StoredShowtime } from '../../src/types.ts';
 import {
+  codesNeeded,
   codeStatus,
   DEFAULT_PREFS,
   loadCodes,
@@ -85,6 +86,27 @@ function ago(iso: string | null | undefined): string {
 const isRecent = (iso: string | undefined) =>
   !!iso && Date.now() - Date.parse(iso) < prefs.newHours * 3_600_000;
 
+/** Llena para nosotros: el monitor leyó el mapa y no hay butacas juntas fuera de las primeras filas. */
+const isFull = (s: StoredShowtime) => !!s.seats && !s.seats.error && !!s.seats.full;
+
+function seatTitle(s: StoredShowtime): string {
+  const base = `${s.format} · abre la compra (pide login)`;
+  if (!s.seats) return `${base}\nButacas: todavía sin mirar`;
+  if (s.seats.error && s.seats.occupancy === undefined)
+    return `${base}\nButacas: no se pudieron ver (${s.seats.error})`;
+  const parts = [`Ocupación ${s.seats.occupancy}%`, `${s.seats.free} libres`];
+  if (s.seats.full) parts.push('sin 2 juntas fuera de las primeras filas');
+  else if (s.seats.best?.length) parts.push(`mejores: ${formatBest(s.seats.best)}`);
+  return `${base}\n${parts.join(' · ')} · visto ${ago(s.seats.checkedAt)}`;
+}
+
+/** "Fila H · 17-18" (copia de src/seats para no importar cheerio en la UI). */
+function formatBest(best: string[]): string {
+  const row = best[0]!.split('-')[0];
+  const nums = best.map((b) => Number(b.split('-')[1])).sort((a, b) => a - b);
+  return `Fila ${row} · ${nums.length > 1 ? `${nums[0]}-${nums[nums.length - 1]}` : nums[0]}`;
+}
+
 function upcoming(): StoredShowtime[] {
   if (!state) return [];
   const now = baNow();
@@ -157,12 +179,15 @@ function detectNew() {
     saveSeen(new Set(all.map((s) => String(s.performanceId))));
     return;
   }
-  const fresh = all.filter((s) => !seen.has(String(s.performanceId)));
+  const unseen = all.filter((s) => !seen.has(String(s.performanceId)));
+  if (unseen.length === 0) return;
+  for (const s of unseen) seen.add(String(s.performanceId));
+  saveSeen(seen);
+  // Las llenas no son "donde podamos ir": ni banner, ni notificación, ni auto-abrir.
+  const fresh = unseen.filter((s) => !isFull(s));
   if (fresh.length === 0) return;
   fresh.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
   freshAlerts = [...fresh, ...freshAlerts].slice(0, 30);
-  for (const s of fresh) seen.add(String(s.performanceId));
-  saveSeen(seen);
 
   const titles = [...new Set(fresh.map((s) => s.title))].join(', ');
   if (prefs.browserNotify && 'Notification' in window && Notification.permission === 'granted') {
@@ -230,7 +255,9 @@ function seatHint(): string {
 function viewCartelera(): string {
   if (!state)
     return loadError ? emptyBox('No se pudieron cargar los datos', loadError) : skeleton();
-  const shows = upcoming();
+  const all = upcoming();
+  const fullCount = all.filter(isFull).length;
+  const shows = prefs.hideFull ? all.filter((s) => !isFull(s)) : all;
   const movies = Object.values(state.movies);
   const byMovie = new Map<number, StoredShowtime[]>();
   for (const s of shows) byMovie.set(s.movieId, [...(byMovie.get(s.movieId) ?? []), s]);
@@ -261,11 +288,37 @@ function viewCartelera(): string {
     ${banner}
     <section class="hint">
       <span>💺</span>
-      <div><strong>Butacas sugeridas:</strong> ${h(seatHint())}
-      <small>El mapa de la sala sólo se ve logueado en Showcase, así que no mostramos ocupación.</small></div>
+      <div><strong>Butacas:</strong> ${h(seatHint())}
+      <small>% = ocupación de la sala · <b class="full-tag">LLENA</b> = no quedan 2 juntas fuera de las primeras 3 filas.</small>
+      ${
+        fullCount
+          ? `<button class="btn ghost small" data-action="toggle-full">${
+              prefs.hideFull ? `Mostrar ${fullCount} llena(s)` : `Ocultar ${fullCount} llena(s)`
+            }</button>`
+          : ''
+      }</div>
     </section>
-    ${cards || emptyBox('No hay funciones IMAX a la venta', 'Te avisamos por Telegram apenas aparezca una.')}
+    ${
+      cards ||
+      (fullCount && prefs.hideFull
+        ? emptyBox(
+            'Todas las funciones están llenas',
+            'Te avisamos cuando salgan funciones con lugar.',
+          )
+        : emptyBox(
+            'No hay funciones IMAX a la venta',
+            'Te avisamos por Telegram apenas aparezca una.',
+          ))
+    }
     <p class="foot">${shows.length} funciones · ${ordered.length} películas · actualizado ${ago(state.lastChangeAt)}</p>`;
+}
+
+function occLabel(s: StoredShowtime): string {
+  if (isFull(s)) return '<small class="occ full">LLENA</small>';
+  const o = s.seats?.occupancy;
+  if (o === undefined) return '';
+  const cls = o >= 70 ? 'high' : o >= 40 ? 'mid' : 'low';
+  return `<small class="occ ${cls}">${o}%</small>`;
 }
 
 function movieCard(m: StoredMovie, shows: StoredShowtime[]): string {
@@ -297,8 +350,8 @@ function movieCard(m: StoredMovie, shows: StoredShowtime[]): string {
               .map(
                 (
                   s,
-                ) => `<a class="time ${isRecent(s.firstSeen) ? 'fresh' : ''}" href="${h(s.url)}" target="_blank" rel="noopener"
-                  title="${h(s.format)} · abre la compra (pide login)">${h(s.time)}${s.lateNight ? '<small>trasn.</small>' : ''}</a>`,
+                ) => `<a class="time ${isRecent(s.firstSeen) ? 'fresh' : ''} ${isFull(s) ? 'full' : ''}" href="${h(s.url)}" target="_blank" rel="noopener"
+                  title="${h(seatTitle(s))}">${h(s.time)}${s.lateNight ? '<small>trasn.</small>' : ''}${occLabel(s)}</a>`,
               )
               .join('')}</div>
           </div>`,
@@ -347,6 +400,18 @@ function viewAlertas(): string {
     .join('')}</ul>`;
 }
 
+function needBox(available: number): string {
+  const need = codesNeeded(prefs.tickets);
+  const ok = available >= need;
+  return `<div class="need ${ok ? 'ok' : 'short'}">
+    <label>Entradas <select data-action="tickets">${Array.from({ length: 10 }, (_, i) => i + 1)
+      .map((n) => `<option value="${n}" ${n === prefs.tickets ? 'selected' : ''}>${n}</option>`)
+      .join('')}</select></label>
+    <span>${need} código${need === 1 ? '' : 's'} 2x1 (cada uno cubre 2 entradas${prefs.tickets % 2 ? '; la impar va a precio General' : ''})</span>
+    <strong>${ok ? `✅ Tenés ${available}` : `⚠️ Te falta${need - available === 1 ? '' : 'n'} ${need - available}`}</strong>
+  </div>`;
+}
+
 function viewCodigos(): string {
   const order: Record<string, number> = { soon: 0, ok: 1, expired: 2, used: 3 };
   const list = [...codes].sort(
@@ -366,6 +431,7 @@ function viewCodigos(): string {
   <section class="card">
     <h2>Códigos 2x1 <span class="count">${available} disponibles</span></h2>
     <p class="muted">🔒 Se guardan solo en este navegador (localStorage). No se suben a ningún lado.</p>
+    ${needBox(available)}
     <form id="code-form" class="code-form">
       <input name="code" placeholder="Código" required autocomplete="off" autocapitalize="characters">
       <input name="source" placeholder="Origen (ej. +Showcase)" value="+Showcase">
@@ -426,6 +492,7 @@ function viewAjustes(): string {
       <label>Butacas juntas <input type="number" name="seatCount" min="1" max="10" value="${prefs.seatCount}"></label>
       <label>Ubicación <input name="seatPosition" value="${h(prefs.seatPosition)}"></label>
       <label>Filas preferidas <input name="seatRows" value="${h(prefs.seatRows)}"></label>
+      <label class="switch"><input type="checkbox" name="hideFull" ${prefs.hideFull ? 'checked' : ''}><span>Ocultar funciones llenas (si no, se marcan LLENA)</span></label>
     </fieldset>
     <fieldset>
       <legend>Avisos en esta página</legend>
@@ -498,6 +565,11 @@ app.addEventListener('click', (ev) => {
         render();
       }
       break;
+    case 'toggle-full':
+      prefs = { ...prefs, hideFull: !prefs.hideFull };
+      savePrefs(prefs);
+      render();
+      break;
     case 'dismiss-banner':
       freshAlerts = [];
       render();
@@ -526,7 +598,11 @@ app.addEventListener('click', (ev) => {
 app.addEventListener('change', (ev) => {
   const el = ev.target as HTMLInputElement;
   const id = el.closest<HTMLElement>('[data-id]')?.dataset.id ?? '';
-  if (el.dataset.action === 'used') {
+  if (el.dataset.action === 'tickets') {
+    prefs = { ...prefs, tickets: Number(el.value) || 2 };
+    savePrefs(prefs);
+    render();
+  } else if (el.dataset.action === 'used') {
     updateCode(id, { used: el.checked, usedOn: el.checked ? '' : '' });
     render();
     if (el.checked)
@@ -586,6 +662,8 @@ app.addEventListener('submit', (ev) => {
       browserNotify: data.get('browserNotify') === 'on',
       refreshSeconds: Math.max(20, num('refreshSeconds', 60)),
       expiryWarnDays: num('expiryWarnDays', 7),
+      hideFull: data.get('hideFull') === 'on',
+      tickets: prefs.tickets,
     };
     savePrefs(prefs);
     (document.activeElement as HTMLElement | null)?.blur();

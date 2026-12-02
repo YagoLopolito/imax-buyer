@@ -2,7 +2,7 @@
 
 Monitor de la cartelera **IMAX de Showcase Norcenter** (todoshowcase.com). Avisa por **Telegram** y **mail** apenas sale a la venta una función IMAX, con link directo a la función, butacas sugeridas y recordatorio del 2x1.
 
-> La app **no compra**: login, pago, aplicar el 2x1 y captchas se hacen siempre a mano.
+> La app **no compra**: pago, aplicar el 2x1 y captchas se hacen siempre a mano. El único login automático es el del monitor para **leer** el mapa de butacas (ver [Butacas](#butacas)).
 
 ## Cómo funciona
 
@@ -75,6 +75,8 @@ gh secret set TELEGRAM_CHAT_ID
 # mail (opcional)
 gh secret set SMTP_HOST; gh secret set SMTP_PORT; gh secret set SMTP_USER
 gh secret set SMTP_PASS; gh secret set MAIL_FROM; gh secret set MAIL_TO
+# butacas: cuenta de Showcase sólo para leer el mapa de la sala
+gh secret set SHOWCASE_USER; gh secret set SHOWCASE_PASS
 # UI (opcional): link que va en los avisos
 gh variable set UI_URL --body "https://..."
 ```
@@ -92,7 +94,11 @@ Probalo con _Actions → check → Run workflow_ (podés tildar `dry_run`).
 | `monitor.watchIntervalMinutes`     | Intervalo de `npm run watch`                                |
 | `monitor.heartbeatMinutes`         | Cada cuánto se commitea el estado aunque no cambie nada     |
 | `notify.telegram` / `notify.email` | `enabled` y `events` (qué tipos de evento manda cada canal) |
-| `seats`                            | Preferencia de butacas que va en los avisos                 |
+| `seats.count`                      | Butacas juntas que necesitamos (default 2)                  |
+| `seats.skipFrontRows`              | Filas de adelante que no sirven (default 3)                 |
+| `seats.check.enabled`              | Leer el mapa de butacas (necesita `SHOWCASE_USER/PASS`)     |
+| `seats.check.maxPerRun`            | Tope de mapas por corrida (~4 requests c/u, default 6)      |
+| `seats.check.refreshMinutes`       | Cada cuánto se vuelve a mirar una función (default 120)     |
 | `ui.url`                           | Link a la UI en los avisos (o variable `UI_URL`)            |
 
 ### 5. UI
@@ -106,7 +112,13 @@ La UI muestra: cartelera IMAX con pósters, badge **NUEVO**, funciones por día 
 
 ## Butacas
 
-El mapa de la sala **sólo se ve logueado** en Showcase, así que no se calcula ocupación ni butacas libres reales: los avisos y la UI muestran la preferencia configurada (por defecto 2 juntas, centro). `src/seats` ya tiene el algoritmo de "mejores N contiguas cerca del centro" por si en el futuro hay un mapa público.
+El mapa de la sala **sólo se ve logueado** en Showcase. Con `SHOWCASE_USER` / `SHOWCASE_PASS` el monitor inicia sesión, elige **"General" × 1**, lee `butacas.aspx` y se va: nunca elige butacas, nunca usa promos ni códigos 2x1 y nunca llega al pago.
+
+- **Función llena** = no quedan `seats.count` (2) butacas libres juntas fuera de las primeras `seats.skipFrontRows` (3) filas. Un pasillo corta la contigüidad.
+- Las llenas **no se notifican** (el aviso dice cuántas se omitieron) y en la UI se marcan **LLENA** u ocultan (Ajustes / botón en la cartelera).
+- Los avisos y la UI muestran el % de ocupación de cada función y las mejores butacas libres juntas (centro, entre la mitad y 2/3 de la sala).
+- Cada corrida mira primero las funciones nuevas y después refresca las demás, con tope (`seats.check`). Si el login falla o no se puede leer el mapa, **se avisa igual** marcado "sin ver butacas" y queda el aviso en el estado del monitor.
+- Usar una cuenta propia: Showcase podría bloquearla si ve muchos logins.
 
 ## Limitaciones y plan B
 
@@ -119,4 +131,4 @@ El mapa de la sala **sólo se ve logueado** en Showcase, así que no se calcula 
 
 `main` protegida, ramas `feat/...` con PR que revisa el otro, commits chicos en español (`feat:`, `fix:`, `test:`). Antes de tocar el scraping, actualizar las notas internas del sitio (no están en el repo).
 
-**Prohibido**: automatizar compra/login/pago, resolver captchas, commitear secretos o códigos.
+**Prohibido**: automatizar compra/pago o el uso de códigos 2x1, login fuera de la lectura de butacas, resolver captchas, commitear secretos o códigos.
