@@ -1,0 +1,46 @@
+name: deploy-ui
+
+# GitHub Pages no está disponible en un repo privado con el plan Free → deploy a Vercel.
+# Queda inactivo (sólo build) hasta cargar los secrets VERCEL_TOKEN, VERCEL_ORG_ID y VERCEL_PROJECT_ID.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['web/**', 'data/**', 'src/types.ts', 'package-lock.json']
+
+concurrency:
+  group: deploy-ui
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - run: npm run web:build
+        env:
+          VITE_DATA_URL: ${{ vars.VITE_DATA_URL }}
+
+      - name: Deploy a Vercel
+        if: env.VERCEL_TOKEN != ''
+        run: npx --yes vercel@latest deploy web/dist --prod --yes --token "$VERCEL_TOKEN"
+
+      - name: Sin Vercel configurado
+        if: env.VERCEL_TOKEN == ''
+        run: echo "::warning::Faltan los secrets de Vercel; la UI se buildeó pero no se publicó."
