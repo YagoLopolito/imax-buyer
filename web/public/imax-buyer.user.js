@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         IMAX Buyer · compra rápida
 // @namespace    https://imax-buyer.vercel.app/
-// @version      1.0.0
+// @version      1.1.0
 // @description  Desde la app IMAX Buyer: carga las entradas (2x1 de +Showcase + General) según la cantidad de personas, aplica los códigos y te deja en la elección de butacas. Las butacas y el pago los hacés vos.
 // @match        https://imax-buyer.vercel.app/*
 // @match        https://entradas.todoshowcase.com/showcase/*
@@ -30,7 +30,7 @@
 (function () {
   'use strict';
 
-  const VERSION = '1.0.0';
+  const VERSION = '1.1.0';
   const INTENT_TTL_MS = 20 * 60 * 1000;
   const MAX_TICKETS = 10; // tope del sitio por transacción
   const MAX_ACTIONS = 25; // freno ante loops (cada cambio de cantidad recarga la página)
@@ -152,11 +152,38 @@
   }
 
   // ---------- en Showcase ----------
+  /*
+   * El sitio usa UpdatePanel (ASP.NET AJAX): cambiar una cantidad, y a veces CONTINUAR, hace un
+   * postback parcial que reemplaza el bloque SIN recargar la página. Por eso se sigue en la misma
+   * página: después de cada acción se espera a que el control se reemplace y se vuelve a mirar.
+   */
   async function ticketSite() {
     if (document.readyState === 'loading')
       await new Promise((r) => document.addEventListener('DOMContentLoaded', r, { once: true }));
+    for (let i = 0; i < MAX_ACTIONS; i++) {
+      const acted = await step();
+      if (!acted) return;
+      await waitReplaced(acted.el, acted.timeoutMs);
+    }
+  }
+
+  /** Espera a que el elemento salga del DOM (postback parcial) o se cumpla el tiempo. */
+  function waitReplaced(el, timeoutMs) {
+    return new Promise((resolve) => {
+      const t0 = Date.now();
+      const iv = setInterval(() => {
+        if (!el.isConnected || Date.now() - t0 > timeoutMs) {
+          clearInterval(iv);
+          setTimeout(resolve, 400); // que termine de pintar el bloque nuevo
+        }
+      }, 150);
+    });
+  }
+
+  /** Un paso sobre la página actual. Devuelve el control a vigilar si hizo algo en esta página. */
+  async function step() {
     const intent = await store.get(K.intent);
-    if (!intent) return;
+    if (!intent) return null;
     if (Date.now() - intent.at > INTENT_TTL_MS) return store.del(K.intent);
 
     const stop = async (msg, kind) => {
@@ -204,12 +231,15 @@
       intent.step = 'codes-sent';
       await save();
       banner('Cargando los códigos 2x1…', 'info');
-      if (continueBtn) continueBtn.click();
-      return;
+      if (!continueBtn) return stop('No encontré CONTINUAR.');
+      continueBtn.click();
+      // Si el sitio rechaza el código, vuelve a esta página (o la actualiza) y se avisa.
+      return { el: voucherInputs[0], timeoutMs: 15000 };
     }
 
     if (priceSelects.length && document.querySelector('select[name$="cboTickQuantity"]')) {
-      if (intent.step !== 'price') return stop('Volví al paso de precio: seguí a mano.');
+      if (intent.step !== 'price')
+        return stop('No avanzó del paso de precio: revisá y tocá CONTINUAR vos.');
       const rows = priceSelects.map((s) => ({
         el: s,
         name: s.name,
@@ -226,12 +256,12 @@
       intent.plan = { promos: plan.promos, general: plan.general };
       const next = rows.find((r) => Number(r.el.value) !== plan.values[r.name]);
       if (next) {
-        // Cada cambio hace un postback (recarga); en la próxima carga se sigue con la otra fila.
+        // Cada cambio hace un postback parcial; después se sigue con la próxima fila.
         await save();
         banner(`Cargando ${describe(plan.promos, plan.general)}…`, 'info');
         next.el.value = String(plan.values[next.name]);
         next.el.dispatchEvent(new Event('change', { bubbles: true }));
-        return;
+        return { el: next.el, timeoutMs: 8000 };
       }
       intent.codes = intent.codes.slice(0, plan.promos);
       intent.step = plan.promos ? 'codes' : 'seats';
@@ -239,15 +269,17 @@
       banner(`Cargando ${describe(plan.promos, plan.general)}…`, 'info');
       if (!continueBtn) return stop('No encontré CONTINUAR.');
       continueBtn.click();
-      return;
+      return { el: continueBtn, timeoutMs: 15000 };
     }
 
     if (document.querySelector('input[name$="txtpass"]')) {
       intent.actions--; // el login no cuenta
       await save();
-      return banner('Iniciá sesión y sigo yo hasta las butacas.', 'info', false);
+      banner('Iniciá sesión y sigo yo hasta las butacas.', 'info', false);
+      return null;
     }
     await save();
+    return null;
   }
 
   function describe(promos, general) {
