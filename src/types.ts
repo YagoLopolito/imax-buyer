@@ -1,0 +1,88 @@
+/** Función IMAX normalizada (ver CLAUDE.md → src/parser). */
+export interface Showtime {
+  movieId: number;
+  title: string;
+  /** Ej. "IMAX-Subtitulado" */
+  format: string;
+  cinema: string;
+  /** Fecha real de la función (YYYY-MM-DD). En trasnoches es el día siguiente al de cartelera. */
+  date: string;
+  /** Día de cartelera tal como lo usa el sitio (YYYY-MM-DD). Se usa para armar el link. */
+  billboardDate: string;
+  /** HH:MM */
+  time: string;
+  lateNight: boolean;
+  performanceId: number;
+  showId: string;
+  /** Link directo a la función (pide login en el sitio). */
+  url: string;
+  /** Link a la película filtrada a IMAX Norcenter (no pide login). */
+  movieUrl: string;
+  onSale: boolean;
+}
+
+export interface Movie {
+  movieId: number;
+  title: string;
+  poster: string;
+  /** Marcada como ANTICIPADA (preventa) en la home. */
+  presale: boolean;
+  movieUrl: string;
+}
+
+export interface Snapshot {
+  fetchedAt: string;
+  movies: Movie[];
+  showtimes: Showtime[];
+  warnings: string[];
+  requests: number;
+}
+
+export type EventType = 'NEW_MOVIE' | 'NEW_SHOWTIMES' | 'MONITOR_BROKEN' | 'MONITOR_RECOVERED';
+
+export interface MonitorEvent {
+  /** Clave de dedupe: el mismo id nunca se notifica dos veces. */
+  id: string;
+  type: EventType;
+  createdAt: string;
+  movie?: Movie;
+  showtimes?: Showtime[];
+  message?: string;
+}
+
+export interface StoredShowtime extends Showtime {
+  firstSeen: string;
+}
+
+export interface StoredMovie extends Movie {
+  firstSeen: string;
+  lastSeen: string;
+}
+
+export interface State {
+  version: 1;
+  lastRun: {
+    at: string;
+    ok: boolean;
+    error?: string;
+    warnings: string[];
+    durationMs: number;
+    requests: number;
+  } | null;
+  /** Última vez que cambió algo relevante (películas/funciones/estado del monitor). */
+  lastChangeAt: string | null;
+  monitor: {
+    broken: boolean;
+    brokenSince: string | null;
+    consecutiveFailures: number;
+  };
+  movies: Record<string, StoredMovie>;
+  /** Funciones vigentes (clave = performanceId). */
+  showtimes: Record<string, StoredShowtime>;
+  /** performanceIds ya vistos alguna vez (aunque hayan desaparecido) → dedupe. */
+  seenPerformances: Record<string, string>;
+  /** ids de eventos ya notificados (últimos N). */
+  notified: string[];
+  /** Eventos que no se pudieron notificar por ningún canal; se reintentan. */
+  pending: MonitorEvent[];
+}

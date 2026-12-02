@@ -1,0 +1,74 @@
+name: check
+
+on:
+  schedule:
+    # Cada 5 min (mínimo de GitHub; puede atrasarse algunos minutos en horas pico)
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Sólo mostrar eventos, sin notificar ni guardar estado'
+        type: boolean
+        default: false
+
+# Nunca dos corridas a la vez (evita notificar dos veces y conflictos al commitear el estado)
+concurrency:
+  group: check
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Chequear cartelera IMAX
+        id: check
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          UI_URL: ${{ vars.UI_URL }}
+        run: npm run check -- ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Commitear estado
+        id: commit
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Sin cambios en data/"
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "imax-buyer-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "chore(estado): actualizar cartelera IMAX [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && break
+            sleep 5
+          done
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # Los push hechos con GITHUB_TOKEN no disparan otros workflows: se dispara el deploy de la UI a mano.
+      - name: Publicar UI
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-ui.yml --ref "${{ github.ref_name }}" || echo "deploy-ui no disponible"

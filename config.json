@@ -1,0 +1,36 @@
+{
+  "cinema": {
+    "houseId": 3250,
+    "cinemaId": 18,
+    "name": "IMAX Theatre (Norcenter)"
+  },
+  "monitor": {
+    "userAgent": "imax-buyer/0.1 (monitor personal no comercial de la cartelera IMAX Norcenter; un barrido cada 5 min)",
+    "requestDelayMs": 300,
+    "timeoutMs": 15000,
+    "maxRetries": 3,
+    "maxFailedTreeRatio": 0.2,
+    "brokenAfterFailures": 2,
+    "watchIntervalMinutes": 2,
+    "heartbeatMinutes": 60,
+    "notifyOnFirstRun": false
+  },
+  "notify": {
+    "telegram": {
+      "enabled": true,
+      "events": ["NEW_MOVIE", "NEW_SHOWTIMES", "MONITOR_BROKEN", "MONITOR_RECOVERED"]
+    },
+    "email": {
+      "enabled": false,
+      "events": ["NEW_MOVIE", "NEW_SHOWTIMES", "MONITOR_BROKEN", "MONITOR_RECOVERED"]
+    }
+  },
+  "seats": {
+    "count": 2,
+    "position": "centro",
+    "preferredRows": "medio-atrás (en IMAX, entre la mitad y 2/3 de la sala)"
+  },
+  "ui": {
+    "url": ""
+  }
+}
