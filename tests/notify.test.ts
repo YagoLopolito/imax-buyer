@@ -87,3 +87,31 @@ describe('dispatch', () => {
     expect(r).toEqual({ channels: { telegram: 'error', email: 'ok' }, delivered: true });
   });
 });
+
+describe('aviso de prueba', () => {
+  it('usa funciones reales del estado y se manda aunque el canal filtre el tipo', async () => {
+    const { sendTest, buildTestEvent } = await import('../src/notify/test.ts');
+    const { applySnapshot } = await import('../src/diff/index.ts');
+    const { emptyState } = await import('../src/state.ts');
+    const state = applySnapshot(
+      emptyState(),
+      {
+        fetchedAt: '',
+        movies: [event.movie!],
+        showtimes: shows,
+        warnings: [],
+        requests: 0,
+      },
+      new Date('2026-12-01T00:00:00Z'),
+    );
+    const ev = buildTestEvent(state);
+    expect(ev.test).toBe(true);
+    expect(ev.showtimes).toHaveLength(3);
+    const c = testConfig();
+    c.notify.telegram.events = ['MONITOR_BROKEN'];
+    const sent: string[] = [];
+    const r = await sendTest(c, state, { telegram: async (h) => void sent.push(h) }, () => {});
+    expect(r.channels.telegram).toBe('ok');
+    expect(sent[0]).toContain('🧪 PRUEBA');
+  });
+});
