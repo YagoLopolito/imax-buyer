@@ -1,0 +1,51 @@
+name: deploy-ui
+
+# GitHub Pages no está disponible en un repo privado con el plan Free → deploy a Vercel.
+# Queda inactivo (sólo build) hasta cargar el secret VERCEL_TOKEN (token con acceso al team wasca-games).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['web/**', 'data/**', 'src/types.ts', 'package-lock.json']
+
+concurrency:
+  group: deploy-ui
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - run: npm run web:build
+        env:
+          VITE_DATA_URL: ${{ vars.VITE_DATA_URL }}
+
+      # "vercel link --yes --project" usa el proyecto si existe y lo crea si no.
+      - name: Deploy a Vercel
+        if: env.VERCEL_TOKEN != ''
+        working-directory: web/dist
+        env:
+          VERCEL_SCOPE: ${{ vars.VERCEL_SCOPE || 'wasca-games' }}
+          VERCEL_PROJECT: ${{ vars.VERCEL_PROJECT || 'imax-buyer' }}
+        run: |
+          npx --yes vercel@latest link --yes --project "$VERCEL_PROJECT" --scope "$VERCEL_SCOPE" --token "$VERCEL_TOKEN"
+          npx --yes vercel@latest deploy --prod --yes --scope "$VERCEL_SCOPE" --token "$VERCEL_TOKEN"
+
+      - name: Sin Vercel configurado
+        if: env.VERCEL_TOKEN == ''
+        run: echo "::warning::Faltan los secrets de Vercel; la UI se buildeó pero no se publicó."

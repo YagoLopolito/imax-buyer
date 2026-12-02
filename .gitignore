@@ -11,3 +11,4 @@ coverage/
 # Nunca commitear códigos 2x1 ni secretos
 codes*.json
 secrets*
+.claude/settings.local.json

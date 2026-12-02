@@ -1,0 +1,72 @@
+import { appendFileSync, existsSync, readFileSync } from 'node:fs';
+import { loadConfig } from './config.ts';
+import { sleep } from './monitor/http.ts';
+import { envNotifier } from './notify/index.ts';
+import { runCheck } from './run.ts';
+import { loadHistory, loadState, saveHistory, saveState } from './state.ts';
+
+/** Carga .env local si existe (en Actions los secretos llegan como variables de entorno). */
+function loadDotEnv(path = '.env'): void {
+  if (!existsSync(path)) return;
+  for (const line of readFileSync(path, 'utf8').split(/\r?\n/)) {
+    const m = /^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/.exec(line);
+    if (m && !(m[1]! in process.env)) process.env[m[1]!] = m[2]!.replace(/^["']|["']$/g, '');
+  }
+}
+
+const ts = () =>
+  new Date().toLocaleString('es-AR', {
+    timeZone: 'America/Argentina/Buenos_Aires',
+    hour12: false,
+  });
+const log = (msg: string) => console.log(`[${ts()}] ${msg}`);
+
+async function once(dryRun: boolean): Promise<boolean> {
+  const cfg = loadConfig();
+  const out = await runCheck({
+    cfg,
+    state: loadState(),
+    history: loadHistory(),
+    notifier: envNotifier(),
+    dryRun,
+    log,
+  });
+  if (out.write) {
+    saveState(out.state);
+    saveHistory(out.history);
+  }
+  log(
+    `${out.ok ? 'OK' : 'ERROR'} · ${out.events.length} evento(s) · ` +
+      `${Object.keys(out.state.showtimes).length} funciones IMAX vigentes · ` +
+      (dryRun ? 'dry-run (no se escribió nada)' : out.write ? 'estado guardado' : 'sin cambios'),
+  );
+  if (process.env.GITHUB_OUTPUT) {
+    appendFileSync(process.env.GITHUB_OUTPUT, `changed=${out.write}\nok=${out.ok}\n`);
+  }
+  return out.ok;
+}
+
+async function main() {
+  loadDotEnv();
+  const args = process.argv.slice(2);
+  const dryRun = args.includes('--dry-run');
+  if (args.includes('--watch')) {
+    const minutes = loadConfig().monitor.watchIntervalMinutes;
+    log(`Modo watch: cada ${minutes} min (Ctrl+C para cortar)`);
+    for (;;) {
+      try {
+        await once(dryRun);
+      } catch (err) {
+        log(`ERROR inesperado: ${(err as Error).stack ?? err}`);
+      }
+      await sleep(minutes * 60_000);
+    }
+  }
+  // En Actions, que un fallo del sitio no marque el workflow en rojo: el aviso lo da MONITOR_BROKEN.
+  await once(dryRun);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
