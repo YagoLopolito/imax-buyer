@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   credentialsFromEnv,
-  priceFormForOneGeneral,
+  priceFormForOneTicket,
   SeatsError,
   ShowcaseSession,
 } from '../src/seats/showcase.ts';
@@ -64,6 +64,8 @@ function fakeTicketSite(opts: { password?: string; dropSessionAtPrice?: boolean 
       return logged ? html(fixture('showcase-entradas.html')) : redirect('ingresar.aspx');
     if (page === 'entradas.aspx' && call.method === 'POST') {
       if (!logged || opts.dropSessionAtPrice) return redirect('ingresar.aspx');
+      if (call.body.get('__EVENTTARGET') !== 'ctl00$Contenido$btnContinue')
+        return html(fixture('showcase-entradas.html'));
       return redirect('butacas.aspx');
     }
     if (page === 'butacas.aspx')
@@ -98,7 +100,7 @@ describe('ShowcaseSession', () => {
     ]);
     // nunca promos ni códigos 2x1
     expect([...price.body].some(([k, v]) => /Prom|Super/.test(k) && v !== '0')).toBe(false);
-    expect(price.body.get('ctl00$Contenido$btnContinue')).toBe('CONTINUAR');
+    expect(price.body.get('__EVENTTARGET')).toBe('ctl00$Contenido$btnContinue');
     expect(price.cookie).toContain('ASP.NET_SessionId=logueado');
   });
 
@@ -139,20 +141,41 @@ describe('ShowcaseSession', () => {
   });
 });
 
-describe('priceFormForOneGeneral', () => {
+describe('priceFormForOneTicket', () => {
   it('busca "General" por texto aunque cambie el orden de la grilla', () => {
     const swapped = fixture('showcase-entradas.html')
       .replace('>Jub/Men<', '>TMP<')
       .replace('>General<', '>Jub/Men<')
       .replace('>TMP<', '>General<');
-    const { fields } = priceFormForOneGeneral(swapped);
+    const { fields } = priceFormForOneTicket(swapped);
     expect(fields['ctl00$Contenido$gridPrices$ctl02$cboTickQuantity']).toBe('1');
     expect(fields['ctl00$Contenido$gridPrices$ctl03$cboTickQuantity']).toBe('0');
   });
 
-  it('sin "General" → error de flujo', () => {
-    const html = fixture('showcase-entradas.html').replace('>General<', '>Otra<');
-    expect(() => priceFormForOneGeneral(html)).toThrow(/General/);
+  it('miércoles: sin "General" usa "Descuento Miércoles" (nunca Jub/Men ni promos)', () => {
+    const html = fixture('showcase-entradas.html').replace('>General<', '>Descuento Miércoles<');
+    const { fields, ticket } = priceFormForOneTicket(html);
+    expect(ticket).toBe('Descuento Miércoles');
+    expect(fields['ctl00$Contenido$gridPrices$ctl03$cboTickQuantity']).toBe('1');
+    expect(fields['ctl00$Contenido$gridPrices$ctl02$cboTickQuantity']).toBe('0');
+    expect(
+      Object.entries(fields).filter(([k, v]) => /Quantity$/.test(k) && v !== '0'),
+    ).toHaveLength(1);
+  });
+
+  it('sólo Jub/Men → error de flujo', () => {
+    const html = fixture('showcase-entradas.html').replace('>General<', '>Menores<');
+    expect(() => priceFormForOneTicket(html)).toThrow(/General/);
+  });
+
+  it('CONTINUAR como submit (por si cambia) → manda name/value', () => {
+    const html = fixture('showcase-entradas.html').replace(
+      'type="button" name="ctl00$Contenido$btnContinue"',
+      'type="submit" name="ctl00$Contenido$btnContinue"',
+    );
+    const { fields } = priceFormForOneTicket(html);
+    expect(fields['ctl00$Contenido$btnContinue']).toBe('CONTINUAR');
+    expect(fields.__EVENTTARGET).toBeUndefined();
   });
 });
 

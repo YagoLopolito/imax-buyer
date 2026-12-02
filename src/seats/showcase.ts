@@ -3,7 +3,7 @@
  *
  * Flujo (ver docs/site-notes.md):
  *   URL de la función → (si no hay sesión) ingresar.aspx → login → vuelve a la función
- *   → entradas.aspx ("Selección de Precio") → General × 1 → CONTINUAR → butacas.aspx (mapa).
+ *   → entradas.aspx ("Selección de Precio") → 1 entrada común (General) → CONTINUAR → butacas.aspx (mapa).
  *
  * Nunca elige butacas, nunca usa promos ni códigos 2x1 y nunca avanza al pago.
  */
@@ -79,31 +79,45 @@ export function formFields(html: string): { action: string; fields: Record<strin
 }
 
 /**
- * Del paso "Selección de Precio": deja todo en 0 salvo "General" = 1.
- * Los nombres `ctl0N` dependen del orden de la grilla, por eso se busca la fila por texto.
+ * Del paso "Selección de Precio": deja todo en 0 salvo 1 entrada común.
+ * - Se usa "General"; si no existe (ej. los miércoles es "Descuento Miércoles"), la primera
+ *   entrada de la grilla de precios que no sea Jub/Men. Nunca promos (2x1) ni prepagos.
+ * - Los nombres `ctl0N` dependen del orden de la grilla, por eso se busca la fila por texto.
+ * - CONTINUAR es un `__doPostBack` (type="button"); si fuera submit, se manda su name/value.
  */
-export function priceFormForOneGeneral(html: string): {
+export function priceFormForOneTicket(html: string): {
   action: string;
   fields: Record<string, string>;
+  ticket: string;
 } {
   const $ = cheerio.load(html);
   const { action, fields } = formFields(html);
-  let general: string | undefined;
+  const tickets: { name: string; label: string }[] = [];
   $('select[name]').each((_, el) => {
     const name = $(el).attr('name')!;
     if (!/Quantity$/.test(name)) return;
     fields[name] = '0';
-    const rowText = $(el).closest('tr').text().replace(/\s+/g, ' ');
-    if (/cboTickQuantity$/.test(name) && /\bGeneral\b/i.test(rowText)) general = name;
+    if (/cboTickQuantity$/.test(name))
+      tickets.push({ name, label: $(el).closest('tr').find('td').first().text().trim() });
   });
-  if (!general)
-    throw new SeatsError('No encontré la entrada "General" en el paso de precio', 'flow');
-  fields[general] = '1';
-  const btn = $('input[type=submit][name$="btnContinue"]').first();
+  const pick =
+    tickets.find((t) => /\bGeneral\b/i.test(t.label)) ??
+    tickets.find((t) => !/jub|men|niñ/i.test(t.label));
+  if (!pick)
+    throw new SeatsError('No encontré una entrada común (General) en el paso de precio', 'flow');
+  fields[pick.name] = '1';
+
+  const btn = $('input[name$="btnContinue"]').first();
   if (!btn.length)
     throw new SeatsError('No encontré el botón CONTINUAR en el paso de precio', 'flow');
-  fields[btn.attr('name')!] = btn.attr('value') ?? 'CONTINUAR';
-  return { action, fields };
+  const btnName = btn.attr('name')!;
+  if ((btn.attr('type') ?? '').toLowerCase() === 'submit') {
+    fields[btnName] = btn.attr('value') ?? 'CONTINUAR';
+  } else {
+    fields.__EVENTTARGET = btnName;
+    fields.__EVENTARGUMENT = '';
+  }
+  return { action, fields, ticket: pick.label };
 }
 
 export class ShowcaseSession {
@@ -130,7 +144,7 @@ export class ShowcaseSession {
     if (!isPricePage(page.html))
       throw new SeatsError(`Página inesperada antes del precio: ${pathOf(page.url)}`, 'flow');
 
-    const { action, fields } = priceFormForOneGeneral(page.html);
+    const { action, fields } = priceFormForOneTicket(page.html);
     const seats = await this.request(new URL(action, page.url).href, fields);
     if (isLoginPage(seats)) {
       this.loggedIn = false;
