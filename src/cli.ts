@@ -2,6 +2,7 @@ import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { loadConfig } from './config.ts';
 import { sleep } from './monitor/http.ts';
 import { envNotifier } from './notify/index.ts';
+import { sendTest } from './notify/test.ts';
 import { runCheck } from './run.ts';
 import { loadHistory, loadState, saveHistory, saveState } from './state.ts';
 
@@ -50,6 +51,17 @@ async function main() {
   loadDotEnv();
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
+  if (args.includes('--test-notify')) {
+    const res = await sendTest(loadConfig(), loadState(), envNotifier(), log);
+    log(`Prueba de avisos: ${JSON.stringify(res.channels)}`);
+    const failed = Object.values(res.channels).includes('error');
+    const none = !Object.values(res.channels).includes('ok');
+    if (failed || none) {
+      log(none && !failed ? 'Ningún canal habilitado.' : 'Falló al menos un canal.');
+      process.exitCode = 1;
+    }
+    return;
+  }
   if (args.includes('--watch')) {
     const minutes = loadConfig().monitor.watchIntervalMinutes;
     log(`Modo watch: cada ${minutes} min (Ctrl+C para cortar)`);

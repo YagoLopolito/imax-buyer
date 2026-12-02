@@ -37,6 +37,7 @@ GitHub Actions (cada 5 min)
 npm install
 npm run check              # una corrida real (notifica y guarda estado)
 npm run check -- --dry-run # muestra los eventos sin notificar ni guardar nada
+npm run check -- --test-notify # manda un aviso de prueba por los canales habilitados
 npm run watch              # loop local cada monitor.watchIntervalMinutes (plan B a Actions)
 npm test                   # tests sobre fixtures reales (no le pegan al sitio)
 npm run lint && npm run typecheck

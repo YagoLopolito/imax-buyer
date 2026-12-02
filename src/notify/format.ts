@@ -24,6 +24,10 @@ export interface FormatContext {
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 export function eventTitle(e: MonitorEvent): string {
+  return (e.test ? '🧪 PRUEBA · ' : '') + baseTitle(e);
+}
+
+function baseTitle(e: MonitorEvent): string {
   switch (e.type) {
     case 'NEW_MOVIE':
       return `🎬 NUEVA en IMAX: ${e.movie?.title ?? ''}`;

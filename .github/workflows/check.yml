@@ -10,6 +10,10 @@ on:
         description: 'Sólo mostrar eventos, sin notificar ni guardar estado'
         type: boolean
         default: false
+      test_notify:
+        description: 'Sólo mandar un mensaje de prueba por Telegram/mail'
+        type: boolean
+        default: false
 
 # Nunca dos corridas a la vez (evita notificar dos veces y conflictos al commitear el estado)
 concurrency:
@@ -46,7 +50,7 @@ jobs:
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
           UI_URL: ${{ vars.UI_URL }}
-        run: npm run check -- ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: npm run check -- ${{ inputs.test_notify && '--test-notify' || (inputs.dry_run && '--dry-run' || '') }}
 
       - name: Commitear estado
         id: commit

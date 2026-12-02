@@ -48,6 +48,8 @@ export interface MonitorEvent {
   movie?: Movie;
   showtimes?: Showtime[];
   message?: string;
+  /** Mensaje de prueba (`--test-notify`): no es un evento real. */
+  test?: boolean;
 }
 
 export interface StoredShowtime extends Showtime {
