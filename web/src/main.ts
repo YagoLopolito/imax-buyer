@@ -236,23 +236,26 @@ function monitorStatus(): { cls: string; label: string; detail: string } {
   return { cls: 'ok', label: 'Vigilando', detail: `Último registro ${ago(state.lastRun.at)}` };
 }
 
-function header(): string {
+function header(tab: Tab): string {
   const st = monitorStatus();
   return `
   <header class="top">
-    <div class="brand">
-      <span class="logo">IMAX</span>
-      <div><strong>IMAX Buyer</strong><small>Showcase Norcenter</small></div>
+    <div class="top-inner">
+      <div class="brand">
+        <span class="logo">IMAX</span>
+        <div><strong>IMAX Buyer</strong><small>Showcase Norcenter</small></div>
+      </div>
+      ${nav(tab, 'top')}
+      <button class="status ${st.cls}" data-goto="ajustes" title="${h(st.detail)}">
+        <span class="dot"></span><span class="status-txt"><b>${h(st.label)}</b><small>${h(st.detail)}</small></span>
+      </button>
     </div>
-    <button class="status ${st.cls}" data-goto="ajustes" title="${h(st.detail)}">
-      <span class="dot"></span>${h(st.label)}
-    </button>
   </header>`;
 }
 
-function nav(tab: Tab): string {
+function nav(tab: Tab, where: 'top' | 'bottom'): string {
   const warnCodes = codes.filter((c) => codeStatus(c, prefs.expiryWarnDays) === 'soon').length;
-  return `<nav class="tabs">${TABS.map(
+  return `<nav class="tabs tabs-${where}">${TABS.map(
     (t) => `<a href="#${t.id}" class="${t.id === tab ? 'active' : ''}">
       <span class="ico">${t.icon}${t.id === 'codigos' && warnCodes ? `<i class="pip">${warnCodes}</i>` : ''}</span>
       <span>${t.label}</span></a>`,
@@ -271,6 +274,78 @@ function peopleSelect(): string {
 /** Primera fila que cuenta según el último dato del monitor (ej. "F"). */
 function fromRow(): string {
   return Object.values(state?.showtimes ?? {}).find((s) => s.seats?.fromRow)?.seats?.fromRow ?? '';
+}
+
+const relDay = (iso: string) => {
+  const today = baTodayIso();
+  return iso === today ? 'Hoy' : iso === addDaysIso(today, 1) ? 'Mañana' : '';
+};
+const shortDay = (iso: string) => {
+  const [y, m, d] = iso.split('-').map(Number) as [number, number, number];
+  return { wd: DAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]!, d, mon: MONTHS[m - 1]! };
+};
+
+/** Resumen en palabras de si entramos en la función. */
+function fitText(s: StoredShowtime): string {
+  const fit = fitOf(s);
+  const occ = s.seats?.occupancy;
+  const occTxt = occ !== undefined ? ` · ${occ}% ocupada` : '';
+  if (fit.kind === 'together') return `✔ Entramos juntos${occTxt}`;
+  if (fit.kind === 'split') return `⇆ Entramos separados${occTxt}`;
+  if (fit.kind === 'none') return 'Llena para nosotros';
+  if (s.seats?.error) return 'No se pudieron ver las butacas';
+  return 'Butacas todavía sin mirar';
+}
+
+function posterOf(movieId: number): string {
+  return state?.movies[String(movieId)]?.poster ?? '';
+}
+
+function sidePanel(next: StoredShowtime | undefined, fullCount: number): string {
+  const need = codesNeeded(prefs.seatCount);
+  const nextBox = next
+    ? `<section class="panel next">
+        <span class="eyebrow">Próxima función con lugar</span>
+        <div class="next-body">
+          <img src="${h(posterOf(next.movieId))}" alt="" onerror="this.remove()">
+          <div>
+            <strong>${h(next.title)}</strong>
+            <span class="next-when">${h(dayLabel(next.date))} · <b>${h(next.time)}</b></span>
+            <small>${h(fitText(next))}</small>
+          </div>
+        </div>
+        <a class="btn primary block" href="${h(next.url)}" target="_blank" rel="noopener">Comprar entradas ↗</a>
+      </section>`
+    : '';
+  return `
+  <aside class="side">
+    ${nextBox}
+    <section class="panel">
+      <span class="eyebrow">¿Cuántos vamos?</span>
+      <div class="stepper">
+        <button class="step" data-action="people-dec" aria-label="Uno menos" ${prefs.seatCount <= 1 ? 'disabled' : ''}>−</button>
+        <output><b>${prefs.seatCount}</b><small>persona${prefs.seatCount === 1 ? '' : 's'}</small></output>
+        <button class="step" data-action="people-inc" aria-label="Uno más" ${prefs.seatCount >= 10 ? 'disabled' : ''}>+</button>
+      </div>
+      <p class="side-note">Necesitás <b>${need} código${need === 1 ? '' : 's'} 2x1</b>${prefs.seatCount % 2 ? ' + 1 entrada General' : ''}.</p>
+      ${
+        fullCount
+          ? `<label class="switch-row"><span>Mostrar funciones llenas <small>(${fullCount})</small></span>
+              <input type="checkbox" class="toggle" data-action="toggle-full" ${prefs.hideFull ? '' : 'checked'}></label>`
+          : ''
+      }
+    </section>
+    <section class="panel legend">
+      <span class="eyebrow">Cómo leer los horarios</span>
+      <ul>
+        <li><span class="mini together">✔</span> Entramos juntos</li>
+        <li><span class="mini split">⇆</span> Entramos, pero separados (grupos de 2+)</li>
+        <li><span class="mini full">LLENA</span> No entramos${fromRow() ? ` (desde fila ${h(fromRow())})` : ''}</li>
+        <li><span class="mini bar"><i style="width:30%;background:var(--ok)"></i><i style="width:30%;background:var(--warn)"></i><i style="width:40%;background:var(--bad)"></i></span> Ocupación de la sala</li>
+        <li><span class="mini fresh">19:40</span> Función nueva</li>
+      </ul>
+    </section>
+  </aside>`;
 }
 
 function viewCartelera(): string {
@@ -304,49 +379,68 @@ function viewCartelera(): string {
         ),
     );
 
-  const cards = ordered.map((m) => movieCard(m, byMovie.get(m.movieId)!)).join('');
+  const body = ordered.length
+    ? prefs.cartView === 'days'
+      ? daysView(shows)
+      : `<div class="movies">${ordered.map((m) => movieCard(m, byMovie.get(m.movieId)!)).join('')}</div>`
+    : fullCount && prefs.hideFull
+      ? emptyBox(
+          'Todas las funciones están llenas',
+          'Te avisamos cuando salgan funciones con lugar.',
+        )
+      : emptyBox(
+          'No hay funciones IMAX a la venta',
+          'Te avisamos por Telegram apenas aparezca una.',
+        );
+
+  const seg = (v: Prefs['cartView'], label: string) =>
+    `<button class="${prefs.cartView === v ? 'on' : ''}" data-action="view" data-view="${v}">${label}</button>`;
+
   return `
-    ${banner}
-    <section class="hint">
-      <span>💺</span>
-      <div><label class="people"><strong>Somos</strong> ${peopleSelect()} <strong>persona(s)</strong></label>
-      <small><b class="fit-tag together">✔</b> entramos juntos · <b class="fit-tag split">⇆</b> separados en grupos de 2+ · <b class="full-tag">LLENA</b> no entramos${fromRow() ? ` (contando desde la fila ${h(fromRow())})` : ''} · % = ocupación</small>
-      ${
-        fullCount
-          ? `<button class="btn ghost small" data-action="toggle-full">${
-              prefs.hideFull ? `Mostrar ${fullCount} llena(s)` : `Ocultar ${fullCount} llena(s)`
-            }</button>`
-          : ''
-      }</div>
-    </section>
-    ${
-      cards ||
-      (fullCount && prefs.hideFull
-        ? emptyBox(
-            'Todas las funciones están llenas',
-            'Te avisamos cuando salgan funciones con lugar.',
-          )
-        : emptyBox(
-            'No hay funciones IMAX a la venta',
-            'Te avisamos por Telegram apenas aparezca una.',
-          ))
-    }
-    <p class="foot">${shows.length} funciones · ${ordered.length} películas · actualizado ${ago(state.lastChangeAt)}</p>`;
+  <div class="layout">
+    ${sidePanel(
+      shows.find((s) => !isFull(s)),
+      fullCount,
+    )}
+    <div class="main-col">
+      ${banner}
+      <div class="toolbar">
+        <div>
+          <h1>Cartelera IMAX</h1>
+          <p class="sub">${ordered.length} películas · ${shows.length} funciones · actualizado ${h(ago(state.lastChangeAt))}</p>
+        </div>
+        <div class="seg" role="group" aria-label="Agrupar">${seg('movies', '🎬 Por película')}${seg('days', '📅 Por día')}</div>
+      </div>
+      ${body}
+    </div>
+  </div>`;
 }
 
-function occLabel(s: StoredShowtime): string {
+function timeChip(s: StoredShowtime): string {
   const fit = fitOf(s);
-  if (fit.kind === 'none') return '<small class="occ full">LLENA</small>';
   const o = s.seats?.occupancy;
-  const mark =
-    fit.kind === 'together'
-      ? '<i class="fit together">✔</i>'
-      : fit.kind === 'split'
-        ? '<i class="fit split">⇆</i>'
-        : '';
-  if (o === undefined) return mark;
-  const cls = o >= 70 ? 'high' : o >= 40 ? 'mid' : 'low';
-  return `<small class="occ ${cls}">${o}%</small>${mark}`;
+  const lvl = o === undefined ? '' : o >= 70 ? 'high' : o >= 40 ? 'mid' : 'low';
+  const status =
+    fit.kind === 'none'
+      ? 'LLENA'
+      : fit.kind === 'together'
+        ? `✔${o !== undefined ? ` ${o}%` : ''}`
+        : fit.kind === 'split'
+          ? `⇆${o !== undefined ? ` ${o}%` : ''}`
+          : o !== undefined
+            ? `${o}%`
+            : '';
+  const cls = [
+    'time',
+    `fit-${fit.kind}`,
+    isRecent(s.firstSeen) ? 'fresh' : '',
+    isFull(s) ? 'full' : '',
+  ].join(' ');
+  return `<a class="${cls}" href="${h(s.url)}" target="_blank" rel="noopener" title="${h(seatTitle(s))}">
+    <span class="t">${h(s.time)}${s.lateNight ? '<small>trasn.</small>' : ''}</span>
+    ${status ? `<span class="st">${status}</span>` : ''}
+    ${o !== undefined && fit.kind !== 'none' ? `<span class="bar ${lvl}"><i style="width:${Math.max(4, o)}%"></i></span>` : ''}
+  </a>`;
 }
 
 function movieCard(m: StoredMovie, shows: StoredShowtime[]): string {
@@ -355,38 +449,64 @@ function movieCard(m: StoredMovie, shows: StoredShowtime[]): string {
   const formats = [...new Set(shows.map((s) => s.format.replace(/^IMAX-?/i, '').trim() || 'IMAX'))];
   const badges = [
     isRecent(m.firstSeen) ? '<span class="badge new">NUEVO</span>' : '',
-    m.presale ? '<span class="badge pre">ANTICIPADA</span>' : '',
+    m.presale ? '<span class="badge pre">PREVENTA</span>' : '',
   ].join('');
+  const next = shows.find((s) => !isFull(s));
   return `
   <article class="movie">
-    <div class="poster">
-      <img src="${h(m.poster)}" alt="" loading="lazy" onerror="this.closest('.poster').classList.add('noimg');this.remove()">
-      <div class="badges">${badges}</div>
-    </div>
-    <div class="info">
-      <h2>${h(m.title)}</h2>
-      <p class="meta"><span class="fmt">IMAX</span> ${h(formats.join(' · '))} · ${shows.length} funciones</p>
-      <a class="link" href="${h(m.movieUrl)}" target="_blank" rel="noopener">Ver en Showcase ↗</a>
-    </div>
+    <header class="movie-head">
+      <div class="poster">
+        <img src="${h(m.poster)}" alt="" loading="lazy" onerror="this.closest('.poster').classList.add('noimg');this.remove()">
+      </div>
+      <div class="info">
+        ${badges ? `<div class="badges">${badges}</div>` : ''}
+        <h2>${h(m.title)}</h2>
+        <p class="meta"><span class="fmt">IMAX</span> ${h(formats.join(' · '))}</p>
+        <p class="stats"><span><b>${shows.length}</b> funciones</span><span><b>${days.size}</b> días</span></p>
+        ${next ? `<p class="next-line">Próxima: <b>${h(dayLabel(next.date))} · ${h(next.time)}</b></p>` : ''}
+        <a class="link" href="${h(m.movieUrl)}" target="_blank" rel="noopener">Ver en Showcase ↗</a>
+      </div>
+    </header>
     <div class="days">
-        ${[...days]
-          .map(
-            ([d, list]) => `
-          <div class="day">
-            <span class="dlabel">${h(dayLabel(d))}</span>
-            <div class="times">${list
-              .map(
-                (
-                  s,
-                ) => `<a class="time ${isRecent(s.firstSeen) ? 'fresh' : ''} ${isFull(s) ? 'full' : ''}" href="${h(s.url)}" target="_blank" rel="noopener"
-                  title="${h(seatTitle(s))}">${h(s.time)}${s.lateNight ? '<small>trasn.</small>' : ''}${occLabel(s)}</a>`,
-              )
-              .join('')}</div>
-          </div>`,
-          )
-          .join('')}
+      ${[...days]
+        .map(([d, list]) => {
+          const p = shortDay(d);
+          const rel = relDay(d);
+          return `<div class="day ${rel ? 'soon' : ''}">
+            <div class="dhead"><span class="wd">${rel || p.wd}</span><span class="dn">${rel ? `${p.wd} ` : ''}${p.d} ${p.mon}</span></div>
+            <div class="times">${list.map(timeChip).join('')}</div>
+          </div>`;
+        })
+        .join('')}
     </div>
   </article>`;
+}
+
+function daysView(shows: StoredShowtime[]): string {
+  const byDate = new Map<string, StoredShowtime[]>();
+  for (const s of shows) byDate.set(s.date, [...(byDate.get(s.date) ?? []), s]);
+  return `<div class="daygrid">${[...byDate]
+    .map(([d, list]) => {
+      const byMovie = new Map<number, StoredShowtime[]>();
+      for (const s of list) byMovie.set(s.movieId, [...(byMovie.get(s.movieId) ?? []), s]);
+      const rel = relDay(d);
+      const p = shortDay(d);
+      return `<section class="daycard ${rel ? 'soon' : ''}">
+        <h3>${rel ? `<em>${rel}</em>` : ''}<span>${p.wd} ${p.d} ${p.mon}</span><small>${list.length} funciones</small></h3>
+        ${[...byMovie]
+          .map(
+            ([id, ss]) => `<div class="drow">
+              <img class="thumb" src="${h(posterOf(id))}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+              <div class="drow-main">
+                <strong>${h(ss[0]!.title)}</strong>
+                <div class="times">${ss.map(timeChip).join('')}</div>
+              </div>
+            </div>`,
+          )
+          .join('')}
+      </section>`;
+    })
+    .join('')}</div>`;
 }
 
 function viewAlertas(): string {
@@ -454,6 +574,8 @@ function viewCodigos(): string {
     .join('');
   const statusLabel = { used: 'Usado', expired: 'Vencido', soon: 'Vence pronto', ok: 'Disponible' };
   return `
+  <div class="cols cols-codes">
+  <div class="col">
   <section class="card">
     <h2>Códigos 2x1 <span class="count">${available} disponibles</span></h2>
     <p class="muted">🔒 Se guardan solo en este navegador (localStorage). No se suben a ningún lado.</p>
@@ -465,8 +587,13 @@ function viewCodigos(): string {
       <button class="btn primary">Agregar</button>
     </form>
   </section>
+  <div class="row-actions">
+    <button class="btn ghost" data-action="export">Exportar copia</button>
+    <label class="btn ghost">Importar<input type="file" accept="application/json" data-action="import" hidden></label>
+  </div>
+  </div>
   <datalist id="perf-options">${opts}</datalist>
-  <ul class="codes">
+  <ul class="codes col">
     ${
       list
         .map((c) => {
@@ -488,9 +615,6 @@ function viewCodigos(): string {
         .join('') || '<li class="empty-small">Todavía no cargaste códigos.</li>'
     }
   </ul>
-  <div class="row-actions">
-    <button class="btn ghost" data-action="export">Exportar copia</button>
-    <label class="btn ghost">Importar<input type="file" accept="application/json" data-action="import" hidden></label>
   </div>`;
 }
 
@@ -499,6 +623,7 @@ function viewAjustes(): string {
   const lr = state?.lastRun;
   const notifPerm = 'Notification' in window ? Notification.permission : 'unsupported';
   return `
+  <div class="cols">
   <section class="card">
     <h2>Estado del monitor</h2>
     <div class="status-box ${st.cls}"><span class="dot"></span><div><strong>${h(st.label)}</strong><small>${h(st.detail)}</small></div></div>
@@ -535,12 +660,14 @@ function viewAjustes(): string {
       <button class="btn primary">Guardar</button>
       <button type="button" class="btn ghost" data-action="reset-prefs">Restaurar</button>
     </div>
-  </form>`;
+  </form>
+  </div>`;
 }
 
 const emptyBox = (title: string, sub: string) =>
   `<section class="empty"><div class="empty-ico">🍿</div><strong>${h(title)}</strong><p>${h(sub)}</p></section>`;
-const skeleton = () => `<div class="skel"></div><div class="skel"></div><div class="skel"></div>`;
+const skeleton = () =>
+  `<div class="movies"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>`;
 
 // ---------- render y eventos ----------
 function currentTab(): Tab {
@@ -561,7 +688,7 @@ function render() {
   const active = document.activeElement;
   if (active instanceof HTMLInputElement && app.contains(active) && active.type !== 'checkbox')
     return;
-  app.innerHTML = `${header()}<main class="view view-${tab}">${views[tab]()}</main>${nav(tab)}`;
+  app.innerHTML = `${header(tab)}<main class="view view-${tab}">${views[tab]()}</main>${nav(tab, 'bottom')}`;
   window.scrollTo(0, scroll);
 }
 
@@ -593,6 +720,19 @@ app.addEventListener('click', (ev) => {
       break;
     case 'toggle-full':
       prefs = { ...prefs, hideFull: !prefs.hideFull };
+      savePrefs(prefs);
+      render();
+      break;
+    case 'people-inc':
+    case 'people-dec': {
+      const n = prefs.seatCount + (el.dataset.action === 'people-inc' ? 1 : -1);
+      prefs = { ...prefs, seatCount: Math.min(10, Math.max(1, n)) };
+      savePrefs(prefs);
+      render();
+      break;
+    }
+    case 'view':
+      prefs = { ...prefs, cartView: el.dataset.view === 'days' ? 'days' : 'movies' };
       savePrefs(prefs);
       render();
       break;
@@ -680,6 +820,7 @@ app.addEventListener('submit', (ev) => {
   } else if (form.id === 'prefs') {
     const num = (k: string, d: number) => Number(data.get(k)) || d;
     prefs = {
+      ...prefs,
       seatCount: num('seatCount', 2),
       seatPosition: String(data.get('seatPosition') || DEFAULT_PREFS.seatPosition),
       seatRows: String(data.get('seatRows') || DEFAULT_PREFS.seatRows),
