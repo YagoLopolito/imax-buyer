@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-02T18:58:23.617Z",
+    "at": "2026-12-02T19:38:23.229Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 23636,
-    "requests": 31
+    "durationMs": 31506,
+    "requests": 38
   },
-  "lastChangeAt": "2026-12-02T05:13:54.802Z",
+  "lastChangeAt": "2026-12-02T19:38:23.229Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T18:58:23.617Z"
+      "lastSeen": "2026-12-02T19:38:23.229Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T18:58:23.617Z"
+      "lastSeen": "2026-12-02T19:38:23.229Z"
     },
     "6323": {
       "movieId": 6323,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T18:58:23.617Z"
+      "lastSeen": "2026-12-02T19:38:23.229Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T18:58:23.617Z"
+      "lastSeen": "2026-12-02T19:38:23.229Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T18:58:23.617Z"
+      "lastSeen": "2026-12-02T19:38:23.229Z"
     }
   },
   "showtimes": {
@@ -77,14 +77,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-02T17:33:54.089Z",
-        "occupancy": 47,
-        "free": 188,
+        "checkedAt": "2026-12-02T19:38:47.342Z",
+        "occupancy": 49,
+        "free": 182,
         "total": 358,
         "full": false,
         "best": [
-          "H-8",
-          "H-7"
+          "H-30",
+          "H-29"
         ],
         "fromRow": "F",
         "runs": [
@@ -120,15 +120,15 @@
           ],
           [
             "H",
-            8,
-            4,
-            0.62
-          ],
-          [
-            "H",
             32,
             29,
             0.69
+          ],
+          [
+            "H",
+            4,
+            4,
+            0.71
           ],
           [
             "G",
@@ -195,252 +195,6 @@
             5,
             5,
             1.43
-          ],
-          [
-            "M",
-            30,
-            29,
-            1.54
-          ]
-        ]
-      }
-    },
-    "574719": {
-      "movieId": 6323,
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-02",
-      "billboardDate": "2026-12-02",
-      "time": "16:30",
-      "lateNight": false,
-      "performanceId": 574719,
-      "showId": "87740A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6323&perf=574719&cinema=18&date=2026-12-02&show=87740A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-02T17:33:46.333Z",
-        "occupancy": 5,
-        "free": 340,
-        "total": 358,
-        "full": false,
-        "best": [
-          "H-16",
-          "H-15"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            19,
-            19,
-            0.1
-          ],
-          [
-            "I",
-            21,
-            17,
-            0.17
-          ],
-          [
-            "H",
-            16,
-            11,
-            0.21
-          ],
-          [
-            "H",
-            25,
-            21,
-            0.28
-          ],
-          [
-            "J",
-            18,
-            18,
-            0.35
-          ],
-          [
-            "G",
-            16,
-            10,
-            0.37
-          ],
-          [
-            "I",
-            15,
-            12,
-            0.37
-          ],
-          [
-            "J",
-            20,
-            20,
-            0.4
-          ],
-          [
-            "I",
-            26,
-            23,
-            0.41
-          ],
-          [
-            "G",
-            24,
-            19,
-            0.44
-          ],
-          [
-            "J",
-            16,
-            12,
-            0.53
-          ],
-          [
-            "F",
-            23,
-            16,
-            0.58
-          ],
-          [
-            "F",
-            14,
-            9,
-            0.58
-          ],
-          [
-            "H",
-            10,
-            4,
-            0.58
-          ],
-          [
-            "J",
-            26,
-            23,
-            0.59
-          ],
-          [
-            "H",
-            32,
-            26,
-            0.62
-          ],
-          [
-            "K",
-            17,
-            15,
-            0.63
-          ],
-          [
-            "I",
-            11,
-            4,
-            0.71
-          ],
-          [
-            "K",
-            26,
-            21,
-            0.73
-          ],
-          [
-            "G",
-            9,
-            4,
-            0.74
-          ],
-          [
-            "I",
-            34,
-            27,
-            0.76
-          ],
-          [
-            "K",
-            13,
-            12,
-            0.78
-          ],
-          [
-            "G",
-            30,
-            25,
-            0.79
-          ],
-          [
-            "L",
-            14,
-            8,
-            0.85
-          ],
-          [
-            "J",
-            11,
-            4,
-            0.9
-          ],
-          [
-            "L",
-            22,
-            16,
-            0.9
-          ],
-          [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
-            "J",
-            34,
-            27,
-            0.94
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
-          ],
-          [
-            "M",
-            20,
-            17,
-            1.02
-          ],
-          [
-            "M",
-            15,
-            9,
-            1.04
-          ],
-          [
-            "K",
-            11,
-            4,
-            1.08
-          ],
-          [
-            "K",
-            34,
-            27,
-            1.13
-          ],
-          [
-            "M",
-            30,
-            21,
-            1.36
-          ],
-          [
-            "M",
-            8,
-            4,
-            1.39
           ]
         ]
       }
