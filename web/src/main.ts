@@ -1,4 +1,5 @@
 import './style.css';
+import { describeFit, fitShowtime, type Fit } from '../../src/seats/fit.ts';
 import type { MonitorEvent, State, StoredMovie, StoredShowtime } from '../../src/types.ts';
 import {
   codesNeeded,
@@ -86,25 +87,36 @@ function ago(iso: string | null | undefined): string {
 const isRecent = (iso: string | undefined) =>
   !!iso && Date.now() - Date.parse(iso) < prefs.newHours * 3_600_000;
 
-/** Llena para nosotros: el monitor leyó el mapa y no hay butacas juntas fuera de las primeras filas. */
-const isFull = (s: StoredShowtime) => !!s.seats && !s.seats.error && !!s.seats.full;
+/** ¿Entramos los que vamos (prefs.seatCount) en esta función, en las filas que cuentan? */
+function fitOf(s: StoredShowtime): Fit {
+  const fit = fitShowtime(s.seats, prefs.seatCount);
+  // Datos viejos (sin bloques): sólo se sabe si entran 2 juntas.
+  if (fit.kind === 'unknown' && s.seats && !s.seats.error && s.seats.full !== undefined)
+    return s.seats.full ? { kind: 'none' } : { kind: 'unknown' };
+  return fit;
+}
+
+/** Llena para nosotros: no entramos ni separados (en grupos de 2+) desde la fila que cuenta. */
+const isFull = (s: StoredShowtime) => fitOf(s).kind === 'none';
+
+const people = () => `${prefs.seatCount} persona${prefs.seatCount === 1 ? '' : 's'}`;
 
 function seatTitle(s: StoredShowtime): string {
   const base = `${s.format} · abre la compra (pide login)`;
   if (!s.seats) return `${base}\nButacas: todavía sin mirar`;
   if (s.seats.error && s.seats.occupancy === undefined)
     return `${base}\nButacas: no se pudieron ver (${s.seats.error})`;
+  const fit = fitOf(s);
+  const verdict =
+    fit.kind === 'together'
+      ? `${people()} juntas: ${describeFit(fit)}`
+      : fit.kind === 'split'
+        ? `${people()} separadas: ${describeFit(fit)}`
+        : fit.kind === 'none'
+          ? `No entran ${people()}${s.seats.fromRow ? ` desde la fila ${s.seats.fromRow}` : ''}`
+          : '';
   const parts = [`Ocupación ${s.seats.occupancy}%`, `${s.seats.free} libres`];
-  if (s.seats.full) parts.push('sin 2 juntas fuera de las primeras filas');
-  else if (s.seats.best?.length) parts.push(`mejores: ${formatBest(s.seats.best)}`);
-  return `${base}\n${parts.join(' · ')} · visto ${ago(s.seats.checkedAt)}`;
-}
-
-/** "Fila H · 17-18" (copia de src/seats para no importar cheerio en la UI). */
-function formatBest(best: string[]): string {
-  const row = best[0]!.split('-')[0];
-  const nums = best.map((b) => Number(b.split('-')[1])).sort((a, b) => a - b);
-  return `Fila ${row} · ${nums.length > 1 ? `${nums[0]}-${nums[nums.length - 1]}` : nums[0]}`;
+  return `${base}\n${verdict}\n${parts.join(' · ')} · visto ${ago(s.seats.checkedAt)}`;
 }
 
 function upcoming(): StoredShowtime[] {
@@ -247,9 +259,18 @@ function nav(tab: Tab): string {
   ).join('')}</nav>`;
 }
 
-function seatHint(): string {
-  const n = prefs.seatCount === 1 ? '1 butaca' : `${prefs.seatCount} butacas juntas`;
-  return `${n} · ${prefs.seatPosition} · filas ${prefs.seatRows}`;
+function peopleSelect(): string {
+  return `<select data-action="people" aria-label="Personas">${Array.from(
+    { length: 10 },
+    (_, i) => i + 1,
+  )
+    .map((n) => `<option value="${n}" ${n === prefs.seatCount ? 'selected' : ''}>${n}</option>`)
+    .join('')}</select>`;
+}
+
+/** Primera fila que cuenta según el último dato del monitor (ej. "F"). */
+function fromRow(): string {
+  return Object.values(state?.showtimes ?? {}).find((s) => s.seats?.fromRow)?.seats?.fromRow ?? '';
 }
 
 function viewCartelera(): string {
@@ -288,8 +309,8 @@ function viewCartelera(): string {
     ${banner}
     <section class="hint">
       <span>💺</span>
-      <div><strong>Butacas:</strong> ${h(seatHint())}
-      <small>% = ocupación de la sala · <b class="full-tag">LLENA</b> = no quedan 2 juntas fuera de las primeras 3 filas.</small>
+      <div><label class="people"><strong>Somos</strong> ${peopleSelect()} <strong>persona(s)</strong></label>
+      <small><b class="fit-tag together">✔</b> entramos juntos · <b class="fit-tag split">⇆</b> separados en grupos de 2+ · <b class="full-tag">LLENA</b> no entramos${fromRow() ? ` (contando desde la fila ${h(fromRow())})` : ''} · % = ocupación</small>
       ${
         fullCount
           ? `<button class="btn ghost small" data-action="toggle-full">${
@@ -314,11 +335,18 @@ function viewCartelera(): string {
 }
 
 function occLabel(s: StoredShowtime): string {
-  if (isFull(s)) return '<small class="occ full">LLENA</small>';
+  const fit = fitOf(s);
+  if (fit.kind === 'none') return '<small class="occ full">LLENA</small>';
   const o = s.seats?.occupancy;
-  if (o === undefined) return '';
+  const mark =
+    fit.kind === 'together'
+      ? '<i class="fit together">✔</i>'
+      : fit.kind === 'split'
+        ? '<i class="fit split">⇆</i>'
+        : '';
+  if (o === undefined) return mark;
   const cls = o >= 70 ? 'high' : o >= 40 ? 'mid' : 'low';
-  return `<small class="occ ${cls}">${o}%</small>`;
+  return `<small class="occ ${cls}">${o}%</small>${mark}`;
 }
 
 function movieCard(m: StoredMovie, shows: StoredShowtime[]): string {
@@ -401,13 +429,11 @@ function viewAlertas(): string {
 }
 
 function needBox(available: number): string {
-  const need = codesNeeded(prefs.tickets);
+  const need = codesNeeded(prefs.seatCount);
   const ok = available >= need;
   return `<div class="need ${ok ? 'ok' : 'short'}">
-    <label>Entradas <select data-action="tickets">${Array.from({ length: 10 }, (_, i) => i + 1)
-      .map((n) => `<option value="${n}" ${n === prefs.tickets ? 'selected' : ''}>${n}</option>`)
-      .join('')}</select></label>
-    <span>${need} código${need === 1 ? '' : 's'} 2x1 (cada uno cubre 2 entradas${prefs.tickets % 2 ? '; la impar va a precio General' : ''})</span>
+    <label>Personas ${peopleSelect()}</label>
+    <span>${need} código${need === 1 ? '' : 's'} 2x1 (cada uno cubre 2 entradas${prefs.seatCount % 2 ? '; la impar va a precio General' : ''})</span>
     <strong>${ok ? `✅ Tenés ${available}` : `⚠️ Te falta${need - available === 1 ? '' : 'n'} ${need - available}`}</strong>
   </div>`;
 }
@@ -489,10 +515,10 @@ function viewAjustes(): string {
     <h2>Preferencias</h2>
     <fieldset>
       <legend>Butacas</legend>
-      <label>Butacas juntas <input type="number" name="seatCount" min="1" max="10" value="${prefs.seatCount}"></label>
+      <label>Personas <input type="number" name="seatCount" min="1" max="10" value="${prefs.seatCount}"></label>
       <label>Ubicación <input name="seatPosition" value="${h(prefs.seatPosition)}"></label>
       <label>Filas preferidas <input name="seatRows" value="${h(prefs.seatRows)}"></label>
-      <label class="switch"><input type="checkbox" name="hideFull" ${prefs.hideFull ? 'checked' : ''}><span>Ocultar funciones llenas (si no, se marcan LLENA)</span></label>
+      <label class="switch"><input type="checkbox" name="hideFull" ${prefs.hideFull ? 'checked' : ''}><span>Ocultar funciones donde no entramos (si no, se marcan LLENA)</span></label>
     </fieldset>
     <fieldset>
       <legend>Avisos en esta página</legend>
@@ -598,8 +624,8 @@ app.addEventListener('click', (ev) => {
 app.addEventListener('change', (ev) => {
   const el = ev.target as HTMLInputElement;
   const id = el.closest<HTMLElement>('[data-id]')?.dataset.id ?? '';
-  if (el.dataset.action === 'tickets') {
-    prefs = { ...prefs, tickets: Number(el.value) || 2 };
+  if (el.dataset.action === 'people') {
+    prefs = { ...prefs, seatCount: Number(el.value) || 2 };
     savePrefs(prefs);
     render();
   } else if (el.dataset.action === 'used') {
@@ -663,7 +689,6 @@ app.addEventListener('submit', (ev) => {
       refreshSeconds: Math.max(20, num('refreshSeconds', 60)),
       expiryWarnDays: num('expiryWarnDays', 7),
       hideFull: data.get('hideFull') === 'on',
-      tickets: prefs.tickets,
     };
     savePrefs(prefs);
     (document.activeElement as HTMLElement | null)?.blur();
