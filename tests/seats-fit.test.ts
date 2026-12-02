@@ -89,6 +89,36 @@ describe('filas que no cuentan (A–E)', () => {
     expect(fitShowtime(info, 1).kind).toBe('together');
   });
 
+  it('Duna 3, mar 15/12 16:10: sólo quedan adelante y en las puntas → llena (ignora los costados)', () => {
+    const rows = map(
+      '## ############### ##',
+      'ooo ooooooooooooooo oooo',
+      'oooo ooooooooooooooo oooo',
+      'oooooo oxxxxxxxxxxxxxo oooooo',
+      'ooxxxxx xxxxxxxxxxxxxxx xxxxooo',
+      'ooxxxxxx xxxxxxxxxxxxxxx xxxxxxxx',
+      'xxxxxxxxx xxxxxxxxxxxxxxx xxxxxxxxx',
+      'xxxxxxxxxx xxxxxxxxxxxxxxx xxxxxxxxxx',
+      'oxxxxxxxxx xxxxxxxxxxxxxxx xxxxxxxxxo',
+      'oxxxxxxxxx xxxxxxxxxxxxxxx xxxxxxxxxx',
+      'oxxxxxxxxx xxxxxxxxxxxxxxx xxxxxxxxxoo',
+      '##x####x xxxxxxxxxxxxxxx ##x##x#',
+      'oxxxxxxxxxxx xxxxxxxxxxxx xxxxxxxx',
+    );
+    const sinCostados = analyzeSeatMap(rows, { ...opts, skipSideSeats: 3 }, AT);
+    expect(sinCostados.full).toBe(true);
+    expect(fitShowtime(sinCostados, 2).kind).toBe('none');
+    // Sin la regla de los costados, el par de la punta de la F y el de la K "entraban".
+    expect(analyzeSeatMap(rows, opts, AT).full).toBe(false);
+  });
+
+  it('los costados no cortan un bloque del medio de la fila', () => {
+    const rows = map('####', 'oooo', 'oooo', 'oooo', 'oooo', 'xxxooooxxx');
+    const info = analyzeSeatMap(rows, { ...opts, skipSideSeats: 3 }, AT);
+    expect(info.full).toBe(false);
+    expect(fitShowtime(info, 4).kind).toBe('together');
+  });
+
   it('mapa real: 4 personas entran juntas desde la fila F', () => {
     const info = analyzeSeatMap(parseSeatMap(fixture('showcase-butacas-575723.html')), opts, AT);
     expect(info.full).toBe(false);

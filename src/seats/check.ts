@@ -86,7 +86,11 @@ export async function checkSeats(
       const rows = parseSeatMap(await fetchMap(s.url));
       info = analyzeSeatMap(
         rows,
-        { count: cfg.seats.count, skipFrontRows: cfg.seats.skipFrontRows },
+        {
+          count: cfg.seats.count,
+          skipFrontRows: cfg.seats.skipFrontRows,
+          skipSideSeats: cfg.seats.skipSideSeats,
+        },
         checkedAt,
       );
       consecutiveErrors = 0;

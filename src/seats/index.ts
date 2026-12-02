@@ -129,12 +129,15 @@ export interface AnalyzeOptions {
   count: number;
   /** Filas de adelante (desde la pantalla) que no sirven. */
   skipFrontRows: number;
+  /** Butacas de cada punta de la fila que no sirven (las de los costados). */
+  skipSideSeats?: number;
 }
 
 /**
  * Resume el mapa:
  * - occupancy: vendidas / (vendidas + libres), en %. Bloqueadas y discapacidad no cuentan.
- * - full: no hay `count` libres juntas fuera de las primeras `skipFrontRows` filas.
+ * - full: no hay `count` libres juntas fuera de las primeras `skipFrontRows` filas y de las
+ *   `skipSideSeats` butacas de cada punta de la fila.
  * - best: las mejores libres juntas (centro, entre la mitad y 2/3 de la sala), fuera de esas filas.
  */
 export function analyzeSeatMap(
@@ -149,9 +152,17 @@ export function analyzeSeatMap(
       if (c?.state === 'free') free++;
       else if (c?.state === 'sold' || c?.state === 'selected') sold++;
     }
-  const usable: SeatMap = rows.map((r, i) =>
-    r.cells.map((c) => (c === null ? null : i >= opts.skipFrontRows && c.state === 'free')),
-  );
+  const side = opts.skipSideSeats ?? 0;
+  const usable: SeatMap = rows.map((r, i) => {
+    const seats = r.cells.filter(Boolean).length;
+    let k = -1; // posición de la butaca dentro de la fila (sin pasillos)
+    return r.cells.map((c) => {
+      if (c === null) return null;
+      k++;
+      const onSide = k < side || k >= seats - side;
+      return i >= opts.skipFrontRows && !onSide && c.state === 'free';
+    });
+  });
   const [pick] = bestContiguousSeats(usable, opts.count, 0.6, 1);
   const best = pick ? pick.seats.map((col) => rows[pick.row]!.cells[col]!.id) : [];
   const total = free + sold;
