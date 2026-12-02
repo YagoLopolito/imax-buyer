@@ -26,6 +26,8 @@ export interface Config {
     preferredRows: string;
     /** Filas de adelante que no cuentan como "lugar donde podamos ir". */
     skipFrontRows: number;
+    /** Butacas de cada punta de la fila que no cuentan (los costados). */
+    skipSideSeats: number;
     check: {
       /** Leer el mapa de butacas (requiere SHOWCASE_USER/SHOWCASE_PASS). */
       enabled: boolean;
@@ -63,6 +65,7 @@ export function validateConfig(raw: unknown): Config {
   }
   if (!(c.seats?.count >= 1)) fail('seats.count');
   if (!(c.seats.skipFrontRows >= 0)) fail('seats.skipFrontRows');
+  if (!(c.seats.skipSideSeats >= 0)) fail('seats.skipSideSeats');
   if (typeof c.seats.check?.enabled !== 'boolean') fail('seats.check.enabled');
   if (!(c.seats.check.maxPerRun >= 0 && c.seats.check.maxPerRun <= 30))
     fail('seats.check.maxPerRun debe estar entre 0 y 30');
