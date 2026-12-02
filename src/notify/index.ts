@@ -1,13 +1,13 @@
 import type { Config } from '../config.ts';
 import type { MonitorEvent } from '../types.ts';
 import { emailEnv, sendEmail, type EmailEnv } from './email.ts';
-import { toEmail, toTelegramHtml, type FormatContext } from './format.ts';
+import { toEmail, toTelegram, type FormatContext, type TelegramMessage } from './format.ts';
 import { sendTelegram, telegramEnv, type TelegramEnv } from './telegram.ts';
 
 export type ChannelResult = 'ok' | 'error' | 'skipped';
 
 export interface Notifier {
-  telegram?: (html: string) => Promise<void>;
+  telegram?: (msg: TelegramMessage) => Promise<void>;
   email?: (msg: { subject: string; html: string; text: string }) => Promise<void>;
 }
 
@@ -16,7 +16,7 @@ export function envNotifier(env: NodeJS.ProcessEnv = process.env): Notifier {
   const tg: TelegramEnv | null = telegramEnv(env);
   const mail: EmailEnv | null = emailEnv(env);
   return {
-    telegram: tg ? (html) => sendTelegram(html, tg) : undefined,
+    telegram: tg ? (msg) => sendTelegram(msg, tg, fetch, console.log) : undefined,
     email: mail ? (msg) => sendEmail(msg, mail) : undefined,
   };
 }
@@ -61,7 +61,7 @@ export async function dispatch(
     }
   };
 
-  await run('telegram', () => notifier.telegram!(toTelegramHtml(event, ctx)));
+  await run('telegram', () => notifier.telegram!(toTelegram(event, ctx)));
   await run('email', () => notifier.email!(toEmail(event, ctx)));
   return { channels, delivered: attempted === 0 || ok > 0 };
 }

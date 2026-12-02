@@ -40,40 +40,102 @@ function baseTitle(e: MonitorEvent): string {
   }
 }
 
-export const TELEGRAM_MAX = 4000;
+/** Límite de caption de una foto en Telegram (texto visible). */
+export const TELEGRAM_CAPTION_MAX = 1024;
+/** Botones de horario como máximo (en filas de 3). */
+export const MAX_TIME_BUTTONS = 9;
 
-/**
- * Mensaje en HTML de Telegram (subset: b, i, a). Si con un link por función
- * supera el límite de Telegram (4096), los horarios van sin link.
- */
-export function toTelegramHtml(e: MonitorEvent, ctx: FormatContext): string {
-  const full = buildTelegram(e, ctx, true);
-  return full.length <= TELEGRAM_MAX ? full : buildTelegram(e, ctx, false).slice(0, TELEGRAM_MAX);
+export interface TelegramButton {
+  text: string;
+  url: string;
 }
 
-function buildTelegram(e: MonitorEvent, ctx: FormatContext, perfLinks: boolean): string {
-  const lines = [`<b>${esc(eventTitle(e))}</b>`];
-  if (e.message) lines.push(esc(e.message));
-  if (e.showtimes?.length) {
-    const fmt = [...new Set(e.showtimes.map((s) => s.format))].join(', ');
-    lines.push(`Formato: ${esc(fmt)}${e.movie?.presale ? ' · <i>venta anticipada</i>' : ''}`);
-    lines.push('');
-    for (const [day, list] of groupByDay(e.showtimes)) {
-      const times = list
-        .map((s) => {
-          const label = `${s.time}${s.lateNight ? ' (trasnoche)' : ''}`;
-          return perfLinks ? `<a href="${esc(s.url)}">${label}</a>` : label;
-        })
-        .join(' · ');
-      lines.push(`📅 <b>${formatDay(day)}</b>: ${times}`);
-    }
-    lines.push('');
-    if (e.movie) lines.push(`🎟 <a href="${esc(e.movie.movieUrl)}">Ver película en Showcase</a>`);
-    lines.push(`💺 Sugerencia: ${esc(seatSuggestion(ctx.seats))}`);
-    lines.push('🎁 Acordate de aplicar el 2x1 de +Showcase');
+export interface TelegramMessage {
+  /** HTML (b, i, a). Va como caption de la foto o como texto si no hay foto. */
+  html: string;
+  /** URL del póster: si está, se manda con sendPhoto. */
+  photo?: string;
+  buttons: TelegramButton[][];
+}
+
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+function header(e: MonitorEvent): string {
+  const test = e.test ? '🧪 <b>PRUEBA</b> · ' : '';
+  switch (e.type) {
+    case 'NEW_MOVIE':
+      return `${test}🎬 <b>NUEVA EN IMAX</b>`;
+    case 'NEW_SHOWTIMES':
+      return `${test}🆕 <b>NUEVAS FUNCIONES IMAX</b>`;
+    case 'MONITOR_BROKEN':
+      return `${test}⚠️ <b>El monitor IMAX está fallando</b>`;
+    case 'MONITOR_RECOVERED':
+      return `${test}✅ <b>El monitor IMAX volvió a funcionar</b>`;
   }
-  if (ctx.uiUrl) lines.push(`📱 <a href="${esc(ctx.uiUrl)}">Abrir la app</a>`);
-  return lines.join('\n');
+}
+
+/** Visible length aproximada (sin tags HTML), que es lo que cuenta Telegram. */
+const visibleLength = (html: string) =>
+  html.replace(/<[^>]+>/g, '').replace(/&(amp|lt|gt|quot);/g, '_').length;
+
+/**
+ * Aviso de Telegram: póster como foto, título, formato, horarios por día,
+ * butacas y 2x1; botones con link directo a cada función.
+ */
+export function toTelegram(e: MonitorEvent, ctx: FormatContext): TelegramMessage {
+  const buttons: TelegramButton[][] = [];
+  const tail: TelegramButton[] = [];
+  if (e.movie) tail.push({ text: '🎬 Ver en Showcase', url: e.movie.movieUrl });
+  if (ctx.uiUrl) tail.push({ text: '📱 Abrir la app', url: ctx.uiUrl });
+
+  if (!e.showtimes?.length) {
+    const lines = [header(e)];
+    if (e.message) lines.push('', esc(e.message));
+    if (tail.length) buttons.push(tail);
+    return { html: lines.join('\n'), buttons };
+  }
+
+  const shows = [...e.showtimes].sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+  const formats = [...new Set(shows.map((s) => s.format.replace(/^IMAX[- ]?/i, '').trim()))]
+    .filter(Boolean)
+    .join(' / ');
+  const meta = ['IMAX', formats, e.movie?.presale ? 'venta anticipada' : '']
+    .filter(Boolean)
+    .join(' · ');
+
+  const head = [header(e)];
+  if (e.message) head.push(`<i>${esc(e.message)}</i>`);
+  head.push('', `<b>${esc(e.movie?.title ?? shows[0]!.title)}</b>`, `<i>${esc(meta)}</i>`, '');
+  const foot = ['', `💺 ${esc(seatSuggestion(ctx.seats))}`, '🎁 Acordate del 2x1 de +Showcase'];
+
+  const days = groupByDay(shows).map(([day, list]) => {
+    const times = list.map((s) => (s.lateNight ? `${s.time} (trasnoche)` : s.time)).join(' · ');
+    return `📅 <b>${cap(formatDay(day))}</b>  ${times}`;
+  });
+  const body: string[] = [];
+  for (let i = 0; i < days.length; i++) {
+    const rest = days.length - i - 1;
+    const more = rest > 0 ? [`…y ${rest} día${rest === 1 ? '' : 's'} más`] : [];
+    const candidate = [...head, ...body, days[i]!, ...more, ...foot].join('\n');
+    if (visibleLength(candidate) > TELEGRAM_CAPTION_MAX - 20) {
+      body.push(`…y ${days.length - i} día${days.length - i === 1 ? '' : 's'} más`);
+      break;
+    }
+    body.push(days[i]!);
+  }
+
+  const timeButtons = shows.slice(0, MAX_TIME_BUTTONS).map((s) => ({
+    text: `${cap(formatDay(s.date)).replace(/\/\d+$/, '')} · ${s.time}`,
+    url: s.url,
+  }));
+  for (let i = 0; i < timeButtons.length; i += 3) buttons.push(timeButtons.slice(i, i + 3));
+  if (tail.length) buttons.push(tail);
+
+  return {
+    html: [...head, ...body, ...foot].join('\n'),
+    photo: e.movie?.poster || undefined,
+    buttons,
+  };
 }
 
 export function toEmail(

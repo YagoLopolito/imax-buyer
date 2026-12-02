@@ -9,7 +9,7 @@ function recorder(fail = false): Notifier & { sent: string[] } {
   const sent: string[] = [];
   return {
     sent,
-    telegram: async (html) => {
+    telegram: async ({ html }) => {
       if (fail) throw new Error('caído');
       sent.push(html);
     },
@@ -74,7 +74,7 @@ describe('runCheck', () => {
     const n = recorder();
     const out = await run(base, { notifier: n, now: '2026-12-01T22:05:00Z' });
     expect(out.events.map((e) => e.type)).toEqual(['NEW_MOVIE']);
-    expect(n.sent[0]).toContain('NUEVA en IMAX: Los Juegos del Hambre');
+    expect(n.sent[0]).toMatch(/NUEVA EN IMAX[\s\S]*Los Juegos del Hambre/);
     expect(out.history).toHaveLength(1);
     const again = await run(out.state, { notifier: n, now: '2026-12-01T22:10:00Z' });
     expect(again.events).toEqual([]);
