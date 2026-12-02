@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-02T11:42:36.686Z",
+    "at": "2026-12-02T11:47:36.543Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 119863,
-    "requests": 96
+    "durationMs": 27677,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-02T05:13:54.802Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T11:42:36.686Z"
+      "lastSeen": "2026-12-02T11:47:36.543Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T11:42:36.686Z"
+      "lastSeen": "2026-12-02T11:47:36.543Z"
     },
     "6323": {
       "movieId": 6323,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T11:42:36.686Z"
+      "lastSeen": "2026-12-02T11:47:36.543Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T11:42:36.686Z"
+      "lastSeen": "2026-12-02T11:47:36.543Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-02T11:42:36.686Z"
+      "lastSeen": "2026-12-02T11:47:36.543Z"
     }
   },
   "showtimes": {
@@ -1366,7 +1366,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-02T09:42:26.461Z",
+        "checkedAt": "2026-12-02T11:47:58.138Z",
         "occupancy": 83,
         "free": 61,
         "total": 356,
