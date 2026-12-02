@@ -98,7 +98,7 @@ Probalo con _Actions → check → Run workflow_ (podés tildar `dry_run`).
 
 ### 5. UI
 
-GitHub Pages **no está disponible** en repos privados con el plan Free, así que la UI se publica en **Vercel** con el workflow `deploy-ui.yml`: proyecto `imax-buyer` del team **Wasca Games**, que se crea solo en el primer deploy. Para activarlo, creá un token en https://vercel.com/account/tokens con acceso a Wasca Games y cargalo con `gh secret set VERCEL_TOKEN`. Team y proyecto se pueden cambiar con las variables de Actions `VERCEL_SCOPE` y `VERCEL_PROJECT`. Ver [docs/decisiones.md](docs/decisiones.md).
+La UI se publica en **Vercel** (https://imax-buyer.vercel.app) con el workflow `deploy-ui.yml`: proyecto `imax-buyer` del team **Wasca Games**, que se crea solo en el primer deploy. Para activarlo, creá un token en https://vercel.com/account/tokens con acceso a Wasca Games y cargalo con `gh secret set VERCEL_TOKEN`. Team y proyecto se pueden cambiar con las variables de Actions `VERCEL_SCOPE` y `VERCEL_PROJECT`. Ver [docs/decisiones.md](docs/decisiones.md).
 
 La UI muestra: cartelera IMAX con pósters, badge **NUEVO**, funciones por día (cada horario es el link directo de compra), butacas sugeridas, historial de alertas, estado del monitor, **códigos 2x1** y preferencias.
 
@@ -112,7 +112,7 @@ El mapa de la sala **sólo se ve logueado** en Showcase, así que no se calcula 
 ## Limitaciones y plan B
 
 - El `schedule` de GitHub Actions es "cada 5 min como mínimo" y en horas pico se atrasa varios minutos.
-- **Minutos de Actions**: en repos privados del plan Free hay 2.000 min/mes y cada corrida se cobra como 1 minuto → cada 5 min son ~8.600 min/mes. Ver opciones en [docs/decisiones.md](docs/decisiones.md).
+- El repo es **público** para tener minutos de Actions ilimitados (en privado, cada 5 min no entra en el plan Free). Nunca commitear secretos ni códigos.
 - Plan B si 5 min no alcanza o se acaban los minutos: `npm run watch` en una PC/VPS siempre prendida (con `.env`), o un cron externo que dispare `workflow_dispatch`.
 - GitHub desactiva los `schedule` tras 60 días sin actividad en el repo; los commits de estado (latido horario) lo mantienen activo.
 

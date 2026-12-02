@@ -8,13 +8,17 @@
 
 El mapa de la sala requiere login → no se calcula ocupación (regla de CLAUDE.md). Sólo se muestra la preferencia.
 
-## 2026-12-01 — UI: GitHub Pages no disponible → Vercel (pendiente)
+## 2026-12-01 — UI: Vercel
 
 `POST /repos/.../pages` devolvió _"Your current plan does not support GitHub Pages for this repository"_ (422). Propuesta: Vercel con deploy desde Actions (`deploy-ui.yml`, `vercel deploy web/dist --prod`). Destino: team **Wasca Games**, proyecto `imax-buyer`. La conexión de Vercel de Claude no tiene permiso para crear proyectos (403), así que el workflow hace `vercel link --yes --project imax-buyer` (crea el proyecto si no existe) y después `deploy --prod`. Sólo requiere el secret `VERCEL_TOKEN`.
 
 Por qué deploy desde Actions y no la integración Git de Vercel: los commits de estado los hace el bot de Actions y en el plan Hobby Vercel puede no construir commits de otros autores en repos privados.
 
-## 2026-12-01 — Minutos de GitHub Actions (a decidir)
+## 2026-12-01 — Minutos de GitHub Actions → repo público
+
+**Decisión:** el repo pasó a **público** y el cron sigue cada 5 min. Se revisó el historial antes del cambio: sin secretos, tokens ni datos personales. Se mantiene Vercel para la UI (ya andando) aunque ahora Pages también sería gratis.
+
+Contexto de la decisión:
 
 Repo privado + plan Free = 2.000 min/mes. Cada job se redondea a 1 min → cron cada 5 min ≈ 8.640 min/mes (+ deploys de la UI). No entra.
 
