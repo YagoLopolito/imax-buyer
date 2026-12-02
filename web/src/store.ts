@@ -18,8 +18,8 @@ export interface Prefs {
   refreshSeconds: number;
   /** Días antes del vencimiento para avisar. */
   expiryWarnDays: number;
-  /** Ocultar (en vez de sólo marcar) las funciones llenas. */
-  hideFull: boolean;
+  /** Mostrar también (marcadas LLENA) las funciones donde no entramos. Por defecto se ocultan. */
+  showFull: boolean;
   /** Cartelera agrupada por película o por día. */
   cartView: 'movies' | 'days';
 }
@@ -33,7 +33,7 @@ export const DEFAULT_PREFS: Prefs = {
   browserNotify: true,
   refreshSeconds: 60,
   expiryWarnDays: 7,
-  hideFull: false,
+  showFull: false,
   cartView: 'movies',
 };
 

@@ -97,7 +97,7 @@ Probalo con _Actions → check → Run workflow_ (podés tildar `dry_run`).
 | `seats.count`                      | Butacas juntas que necesitamos (default 2)                  |
 | `seats.skipFrontRows`              | Filas de adelante que no sirven (default 5 = A–E)           |
 | `seats.check.enabled`              | Leer el mapa de butacas (necesita `SHOWCASE_USER/PASS`)     |
-| `seats.check.maxPerRun`            | Tope de mapas por corrida (~4 requests c/u, default 6)      |
+| `seats.check.maxPerRun`            | Tope de mapas por corrida (~4 requests c/u, default 15)     |
 | `seats.check.refreshMinutes`       | Cada cuánto se vuelve a mirar una función (default 120)     |
 | `ui.url`                           | Link a la UI en los avisos (o variable `UI_URL`)            |
 
