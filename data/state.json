@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-03T01:14:07.364Z",
+    "at": "2026-12-03T01:39:06.937Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 15065,
+    "durationMs": 15543,
     "requests": 30
   },
-  "lastChangeAt": "2026-12-02T22:34:07.598Z",
+  "lastChangeAt": "2026-12-03T01:39:06.937Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T01:14:07.364Z"
+      "lastSeen": "2026-12-03T01:39:06.937Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T01:14:07.364Z"
+      "lastSeen": "2026-12-03T01:39:06.937Z"
     },
     "6323": {
       "movieId": 6323,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T01:14:07.364Z"
+      "lastSeen": "2026-12-03T01:39:06.937Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T01:14:07.364Z"
+      "lastSeen": "2026-12-03T01:39:06.937Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,220 +57,10 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T01:14:07.364Z"
+      "lastSeen": "2026-12-03T01:39:06.937Z"
     }
   },
   "showtimes": {
-    "574720": {
-      "movieId": 6323,
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-02",
-      "billboardDate": "2026-12-02",
-      "time": "22:35",
-      "lateNight": false,
-      "performanceId": 574720,
-      "showId": "87740A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6323&perf=574720&cinema=18&date=2026-12-02&show=87740A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-02T23:49:21.702Z",
-        "occupancy": 30,
-        "free": 252,
-        "total": 358,
-        "full": false,
-        "best": [
-          "J-19",
-          "J-18"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            15,
-            15,
-            0.15
-          ],
-          [
-            "G",
-            16,
-            16,
-            0.24
-          ],
-          [
-            "J",
-            20,
-            18,
-            0.35
-          ],
-          [
-            "H",
-            25,
-            25,
-            0.36
-          ],
-          [
-            "G",
-            24,
-            19,
-            0.44
-          ],
-          [
-            "G",
-            13,
-            10,
-            0.44
-          ],
-          [
-            "F",
-            23,
-            13,
-            0.51
-          ],
-          [
-            "H",
-            29,
-            26,
-            0.56
-          ],
-          [
-            "H",
-            10,
-            4,
-            0.58
-          ],
-          [
-            "I",
-            11,
-            10,
-            0.58
-          ],
-          [
-            "K",
-            21,
-            21,
-            0.63
-          ],
-          [
-            "J",
-            26,
-            26,
-            0.66
-          ],
-          [
-            "F",
-            10,
-            9,
-            0.67
-          ],
-          [
-            "G",
-            9,
-            4,
-            0.74
-          ],
-          [
-            "H",
-            32,
-            32,
-            0.75
-          ],
-          [
-            "I",
-            8,
-            4,
-            0.78
-          ],
-          [
-            "G",
-            30,
-            25,
-            0.79
-          ],
-          [
-            "I",
-            34,
-            29,
-            0.8
-          ],
-          [
-            "K",
-            26,
-            26,
-            0.84
-          ],
-          [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
-          ],
-          [
-            "J",
-            8,
-            4,
-            0.96
-          ],
-          [
-            "J",
-            34,
-            29,
-            0.98
-          ],
-          [
-            "L",
-            8,
-            8,
-            0.98
-          ],
-          [
-            "M",
-            13,
-            13,
-            0.99
-          ],
-          [
-            "L",
-            22,
-            22,
-            1.03
-          ],
-          [
-            "K",
-            7,
-            4,
-            1.17
-          ],
-          [
-            "K",
-            34,
-            31,
-            1.21
-          ],
-          [
-            "M",
-            8,
-            4,
-            1.39
-          ],
-          [
-            "M",
-            30,
-            27,
-            1.49
-          ]
-        ]
-      }
-    },
     "575057": {
       "movieId": 6079,
       "title": "Duna: parte tres",
