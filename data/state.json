@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-03T22:36:26.857Z",
+    "at": "2026-12-03T22:41:27.156Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 30709,
-    "requests": 39
+    "durationMs": 33152,
+    "requests": 47
   },
-  "lastChangeAt": "2026-12-03T19:20:38.581Z",
+  "lastChangeAt": "2026-12-03T22:41:27.156Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T22:36:26.857Z"
+      "lastSeen": "2026-12-03T22:41:27.156Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T22:36:26.857Z"
+      "lastSeen": "2026-12-03T22:41:27.156Z"
     },
     "6323": {
       "movieId": 6323,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T22:36:26.857Z"
+      "lastSeen": "2026-12-03T22:41:27.156Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T22:36:26.857Z"
+      "lastSeen": "2026-12-03T22:41:27.156Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T22:36:26.857Z"
+      "lastSeen": "2026-12-03T22:41:27.156Z"
     }
   },
   "showtimes": {
@@ -1110,198 +1110,6 @@
         "runs": []
       }
     },
-    "575723": {
-      "movieId": 6323,
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-03",
-      "billboardDate": "2026-12-03",
-      "time": "19:40",
-      "lateNight": false,
-      "performanceId": 575723,
-      "showId": "87740A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6323&perf=575723&cinema=18&date=2026-12-03&show=87740A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-03T22:26:44.292Z",
-        "occupancy": 31,
-        "free": 247,
-        "total": 358,
-        "full": false,
-        "best": [
-          "G-13",
-          "G-12"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            15,
-            15,
-            0.15
-          ],
-          [
-            "H",
-            11,
-            11,
-            0.32
-          ],
-          [
-            "G",
-            13,
-            10,
-            0.44
-          ],
-          [
-            "G",
-            24,
-            22,
-            0.5
-          ],
-          [
-            "F",
-            16,
-            9,
-            0.54
-          ],
-          [
-            "H",
-            10,
-            4,
-            0.58
-          ],
-          [
-            "F",
-            23,
-            18,
-            0.62
-          ],
-          [
-            "H",
-            32,
-            26,
-            0.62
-          ],
-          [
-            "G",
-            9,
-            4,
-            0.74
-          ],
-          [
-            "I",
-            9,
-            4,
-            0.76
-          ],
-          [
-            "L",
-            16,
-            16,
-            0.77
-          ],
-          [
-            "I",
-            34,
-            28,
-            0.78
-          ],
-          [
-            "G",
-            30,
-            25,
-            0.79
-          ],
-          [
-            "L",
-            10,
-            10,
-            0.9
-          ],
-          [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
-            "M",
-            16,
-            16,
-            0.91
-          ],
-          [
-            "J",
-            9,
-            4,
-            0.94
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
-          ],
-          [
-            "J",
-            34,
-            31,
-            1.03
-          ],
-          [
-            "L",
-            22,
-            22,
-            1.03
-          ],
-          [
-            "K",
-            29,
-            29,
-            1.06
-          ],
-          [
-            "K",
-            7,
-            4,
-            1.17
-          ],
-          [
-            "M",
-            9,
-            9,
-            1.17
-          ],
-          [
-            "K",
-            34,
-            32,
-            1.23
-          ],
-          [
-            "M",
-            24,
-            23,
-            1.28
-          ],
-          [
-            "M",
-            7,
-            4,
-            1.41
-          ],
-          [
-            "M",
-            30,
-            27,
-            1.49
-          ]
-        ]
-      }
-    },
     "575724": {
       "movieId": 6323,
       "title": "Las nuevas desventuras de Cliff Booth",
@@ -1318,9 +1126,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T20:36:39.639Z",
-        "occupancy": 23,
-        "free": 274,
+        "checkedAt": "2026-12-03T22:41:38.056Z",
+        "occupancy": 26,
+        "free": 266,
         "total": 358,
         "full": false,
         "best": [
@@ -1342,12 +1150,6 @@
             0.3
           ],
           [
-            "I",
-            15,
-            14,
-            0.32
-          ],
-          [
             "H",
             25,
             24,
@@ -1364,12 +1166,6 @@
             26,
             24,
             0.43
-          ],
-          [
-            "G",
-            13,
-            10,
-            0.44
           ],
           [
             "G",
@@ -1529,15 +1325,15 @@
           ],
           [
             "M",
-            30,
-            21,
-            1.36
-          ],
-          [
-            "M",
             8,
             4,
             1.39
+          ],
+          [
+            "M",
+            30,
+            23,
+            1.41
           ]
         ]
       }
@@ -2872,14 +2668,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T20:36:45.636Z",
+        "checkedAt": "2026-12-03T22:41:44.824Z",
         "occupancy": 11,
-        "free": 320,
+        "free": 318,
         "total": 358,
         "full": false,
         "best": [
-          "H-21",
-          "H-20"
+          "H-15",
+          "H-14"
         ],
         "fromRow": "F",
         "runs": [
@@ -2898,8 +2694,8 @@
           [
             "H",
             25,
-            20,
-            0.25
+            22,
+            0.3
           ],
           [
             "I",
@@ -3826,7 +3622,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T20:36:50.040Z",
+        "checkedAt": "2026-12-03T22:41:50.160Z",
         "occupancy": 8,
         "free": 330,
         "total": 358,
@@ -4042,9 +3838,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T20:36:54.482Z",
-        "occupancy": 11,
-        "free": 319,
+        "checkedAt": "2026-12-03T22:41:55.181Z",
+        "occupancy": 12,
+        "free": 315,
         "total": 358,
         "full": false,
         "best": [
@@ -4078,12 +3874,6 @@
             0.29
           ],
           [
-            "I",
-            17,
-            12,
-            0.32
-          ],
-          [
             "G",
             15,
             10,
@@ -4099,6 +3889,12 @@
             "I",
             26,
             23,
+            0.41
+          ],
+          [
+            "I",
+            13,
+            12,
             0.41
           ],
           [
