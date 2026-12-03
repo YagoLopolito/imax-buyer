@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-03T16:45:38.538Z",
+    "at": "2026-12-03T16:50:38.571Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 79523,
-    "requests": 87
+    "durationMs": 66307,
+    "requests": 79
   },
   "lastChangeAt": "2026-12-03T01:39:06.937Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T16:45:38.538Z"
+      "lastSeen": "2026-12-03T16:50:38.571Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T16:45:38.538Z"
+      "lastSeen": "2026-12-03T16:50:38.571Z"
     },
     "6323": {
       "movieId": 6323,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T16:45:38.538Z"
+      "lastSeen": "2026-12-03T16:50:38.571Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T16:45:38.538Z"
+      "lastSeen": "2026-12-03T16:50:38.571Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-03T16:45:38.538Z"
+      "lastSeen": "2026-12-03T16:50:38.571Z"
     }
   },
   "showtimes": {
@@ -507,7 +507,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:45:43.090Z",
+        "checkedAt": "2026-12-03T16:50:49.794Z",
         "occupancy": 89,
         "free": 38,
         "total": 358,
@@ -533,7 +533,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:45:47.803Z",
+        "checkedAt": "2026-12-03T16:50:55.660Z",
         "occupancy": 85,
         "free": 55,
         "total": 358,
@@ -559,7 +559,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:45:56.583Z",
+        "checkedAt": "2026-12-03T16:51:05.371Z",
         "occupancy": 74,
         "free": 93,
         "total": 358,
@@ -585,9 +585,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:46:01.030Z",
-        "occupancy": 84,
-        "free": 57,
+        "checkedAt": "2026-12-03T16:51:09.650Z",
+        "occupancy": 85,
+        "free": 55,
         "total": 358,
         "full": true,
         "best": [],
@@ -611,9 +611,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:46:09.844Z",
-        "occupancy": 74,
-        "free": 92,
+        "checkedAt": "2026-12-03T16:51:18.403Z",
+        "occupancy": 75,
+        "free": 90,
         "total": 358,
         "full": true,
         "best": [],
@@ -637,7 +637,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:46:14.331Z",
+        "checkedAt": "2026-12-03T16:51:22.814Z",
         "occupancy": 84,
         "free": 59,
         "total": 358,
@@ -663,7 +663,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:46:18.896Z",
+        "checkedAt": "2026-12-03T16:51:27.116Z",
         "occupancy": 84,
         "free": 59,
         "total": 358,
@@ -689,7 +689,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:50:28.354Z",
+        "checkedAt": "2026-12-03T16:51:35.695Z",
         "occupancy": 75,
         "free": 88,
         "total": 358,
@@ -722,7 +722,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:50:33.956Z",
+        "checkedAt": "2026-12-03T16:51:40.470Z",
         "occupancy": 86,
         "free": 50,
         "total": 358,
@@ -5854,9 +5854,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:45:52.208Z",
-        "occupancy": 11,
-        "free": 317,
+        "checkedAt": "2026-12-03T16:50:59.942Z",
+        "occupancy": 13,
+        "free": 312,
         "total": 358,
         "full": false,
         "best": [
@@ -5975,12 +5975,6 @@
           ],
           [
             "K",
-            26,
-            22,
-            0.76
-          ],
-          [
-            "K",
             14,
             12,
             0.76
@@ -5990,6 +5984,12 @@
             30,
             25,
             0.79
+          ],
+          [
+            "K",
+            26,
+            24,
+            0.8
           ],
           [
             "L",
@@ -6016,12 +6016,6 @@
             0.92
           ],
           [
-            "M",
-            20,
-            9,
-            0.93
-          ],
-          [
             "J",
             34,
             27,
@@ -6038,6 +6032,18 @@
             9,
             8,
             0.96
+          ],
+          [
+            "M",
+            20,
+            18,
+            1.04
+          ],
+          [
+            "M",
+            14,
+            9,
+            1.06
           ],
           [
             "K",
@@ -6082,14 +6088,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:46:05.431Z",
+        "checkedAt": "2026-12-03T16:51:14.048Z",
         "occupancy": 10,
-        "free": 323,
+        "free": 321,
         "total": 358,
         "full": false,
         "best": [
-          "H-20",
-          "H-19"
+          "H-16",
+          "H-15"
         ],
         "fromRow": "F",
         "runs": [
@@ -6100,16 +6106,16 @@
             0.21
           ],
           [
-            "H",
-            25,
-            19,
-            0.23
-          ],
-          [
             "G",
             24,
             10,
             0.24
+          ],
+          [
+            "H",
+            25,
+            21,
+            0.28
           ],
           [
             "I",
@@ -6286,9 +6292,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T14:50:22.255Z",
-        "occupancy": 14,
-        "free": 309,
+        "checkedAt": "2026-12-03T16:51:31.369Z",
+        "occupancy": 15,
+        "free": 305,
         "total": 358,
         "full": false,
         "best": [
@@ -6310,12 +6316,6 @@
             0.32
           ],
           [
-            "G",
-            16,
-            10,
-            0.37
-          ],
-          [
             "I",
             15,
             12,
@@ -6326,6 +6326,12 @@
             26,
             23,
             0.41
+          ],
+          [
+            "G",
+            14,
+            10,
+            0.42
           ],
           [
             "F",
@@ -6412,12 +6418,6 @@
             0.91
           ],
           [
-            "L",
-            11,
-            8,
-            0.92
-          ],
-          [
             "J",
             34,
             27,
@@ -6428,6 +6428,12 @@
             28,
             24,
             0.95
+          ],
+          [
+            "L",
+            9,
+            8,
+            0.96
           ],
           [
             "L",
