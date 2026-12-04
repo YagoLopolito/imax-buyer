@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-04T00:36:27.097Z",
+    "at": "2026-12-04T00:41:27.361Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 28785,
+    "durationMs": 21820,
     "requests": 39
   },
   "lastChangeAt": "2026-12-03T22:41:27.156Z",
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:36:27.097Z"
+      "lastSeen": "2026-12-04T00:41:27.361Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:36:27.097Z"
+      "lastSeen": "2026-12-04T00:41:27.361Z"
     },
     "6323": {
       "movieId": 6323,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:36:27.097Z"
+      "lastSeen": "2026-12-04T00:41:27.361Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:36:27.097Z"
+      "lastSeen": "2026-12-04T00:41:27.361Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:36:27.097Z"
+      "lastSeen": "2026-12-04T00:41:27.361Z"
     }
   },
   "showtimes": {
@@ -1994,22 +1994,22 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T22:36:45.701Z",
-        "occupancy": 20,
-        "free": 285,
+        "checkedAt": "2026-12-04T00:41:38.057Z",
+        "occupancy": 23,
+        "free": 277,
         "total": 358,
         "full": false,
         "best": [
-          "H-22",
-          "H-21"
+          "H-12",
+          "H-11"
         ],
         "fromRow": "F",
         "runs": [
           [
             "H",
-            25,
             21,
-            0.28
+            21,
+            0.19
           ],
           [
             "H",
@@ -2132,6 +2132,12 @@
             0.81
           ],
           [
+            "L",
+            11,
+            11,
+            0.85
+          ],
+          [
             "J",
             11,
             4,
@@ -2142,12 +2148,6 @@
             8,
             4,
             0.91
-          ],
-          [
-            "L",
-            11,
-            8,
-            0.92
           ],
           [
             "F",
@@ -2165,6 +2165,12 @@
             "L",
             22,
             20,
+            0.98
+          ],
+          [
+            "L",
+            8,
+            8,
             0.98
           ],
           [
@@ -2199,15 +2205,15 @@
           ],
           [
             "M",
-            30,
-            21,
-            1.36
-          ],
-          [
-            "M",
             8,
             4,
             1.39
+          ],
+          [
+            "M",
+            30,
+            23,
+            1.41
           ]
         ]
       }
@@ -2474,9 +2480,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T22:36:52.463Z",
+        "checkedAt": "2026-12-04T00:41:44.392Z",
         "occupancy": 13,
-        "free": 313,
+        "free": 311,
         "total": 358,
         "full": false,
         "best": [
@@ -2582,6 +2588,12 @@
             0.71
           ],
           [
+            "L",
+            14,
+            14,
+            0.72
+          ],
+          [
             "G",
             9,
             4,
@@ -2607,12 +2619,6 @@
           ],
           [
             "L",
-            14,
-            8,
-            0.85
-          ],
-          [
-            "L",
             20,
             17,
             0.88
@@ -2628,6 +2634,12 @@
             8,
             4,
             0.91
+          ],
+          [
+            "L",
+            11,
+            8,
+            0.92
           ],
           [
             "M",
