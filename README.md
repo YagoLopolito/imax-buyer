@@ -106,6 +106,8 @@ Probalo con _Actions → check → Run workflow_ (podés tildar `dry_run`).
 
 La UI se publica en **Vercel** (https://imax-buyer.vercel.app) con el workflow `deploy-ui.yml`: proyecto `imax-buyer`, que se crea solo en el primer deploy. Para activarlo, creá un token en https://vercel.com/account/tokens con acceso a tu team de Vercel y cargalo con `gh secret set VERCEL_TOKEN`. El team de Vercel va en el secret `VERCEL_SCOPE` (secret y no variable, para que no aparezca en los logs públicos); el proyecto se puede cambiar con la variable `VERCEL_PROJECT`.
 
+Ojo con el límite de Vercel Free (100 deploys/día): el proyecto **no** debe estar conectado al repo por Git (lo bloquea `vercel.json`; si alguien lo conecta, cada commit del estado buildea la raíz del repo y la página da 404). El loop republica la UI sólo cuando cambia la cartelera o cada `DEPLOY_EVERY_MIN` (30) minutos.
+
 La UI muestra: cartelera IMAX con pósters, badge **NUEVO**, funciones por día (cada horario es el link directo de compra), butacas sugeridas, historial de alertas, estado del monitor, **códigos 2x1** y preferencias.
 
 - **Códigos 2x1**: se guardan **sólo en el localStorage** de tu navegador (nunca en el repo ni en el sitio publicado). Un toque copia el código; se marcan como usados (y en qué función) y avisa los que vencen pronto. Hay exportar/importar para pasarlos de un dispositivo a otro.
