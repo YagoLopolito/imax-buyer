@@ -1054,5 +1054,864 @@
       "telegram": "ok",
       "email": "skipped"
     }
+  },
+  {
+    "id": "NEW_MOVIE:5875:5cfccd881b63",
+    "type": "NEW_MOVIE",
+    "createdAt": "2026-12-04T17:03:22.946Z",
+    "movie": {
+      "movieId": 5875,
+      "title": "La Odisea",
+      "poster": "https://static.voyalcine.net/Uploads/i5875.jpg",
+      "presale": false,
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250"
+    },
+    "showtimes": [
+      {
+        "movieId": 5875,
+        "title": "La Odisea",
+        "format": "IMAX-Subtitulado",
+        "cinema": "IMAX Theatre (Norcenter)",
+        "date": "2026-12-10",
+        "billboardDate": "2026-12-10",
+        "time": "15:40",
+        "lateNight": false,
+        "performanceId": 576162,
+        "showId": "86868A",
+        "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=5875&perf=576162&cinema=18&date=2026-12-10&show=86868A",
+        "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
+        "onSale": true,
+        "seats": {
+          "checkedAt": "2026-12-04T17:03:33.660Z",
+          "occupancy": 0,
+          "free": 358,
+          "total": 358,
+          "full": false,
+          "best": [
+            "H-18",
+            "H-17"
+          ],
+          "fromRow": "F",
+          "runs": [
+            [
+              "H",
+              25,
+              11,
+              0.06
+            ],
+            [
+              "I",
+              26,
+              12,
+              0.17
+            ],
+            [
+              "G",
+              24,
+              10,
+              0.24
+            ],
+            [
+              "J",
+              26,
+              12,
+              0.35
+            ],
+            [
+              "F",
+              23,
+              9,
+              0.43
+            ],
+            [
+              "K",
+              26,
+              12,
+              0.54
+            ],
+            [
+              "H",
+              10,
+              4,
+              0.58
+            ],
+            [
+              "H",
+              32,
+              26,
+              0.62
+            ],
+            [
+              "I",
+              11,
+              4,
+              0.71
+            ],
+            [
+              "L",
+              22,
+              8,
+              0.72
+            ],
+            [
+              "G",
+              9,
+              4,
+              0.74
+            ],
+            [
+              "I",
+              34,
+              27,
+              0.76
+            ],
+            [
+              "G",
+              30,
+              25,
+              0.79
+            ],
+            [
+              "J",
+              11,
+              4,
+              0.9
+            ],
+            [
+              "F",
+              8,
+              4,
+              0.91
+            ],
+            [
+              "M",
+              20,
+              9,
+              0.93
+            ],
+            [
+              "J",
+              34,
+              27,
+              0.94
+            ],
+            [
+              "F",
+              28,
+              24,
+              0.95
+            ],
+            [
+              "K",
+              11,
+              4,
+              1.08
+            ],
+            [
+              "K",
+              34,
+              27,
+              1.13
+            ],
+            [
+              "M",
+              30,
+              21,
+              1.36
+            ],
+            [
+              "M",
+              8,
+              4,
+              1.39
+            ]
+          ]
+        }
+      },
+      {
+        "movieId": 5875,
+        "title": "La Odisea",
+        "format": "IMAX-Subtitulado",
+        "cinema": "IMAX Theatre (Norcenter)",
+        "date": "2026-12-11",
+        "billboardDate": "2026-12-11",
+        "time": "22:35",
+        "lateNight": false,
+        "performanceId": 576165,
+        "showId": "86868A",
+        "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=5875&perf=576165&cinema=18&date=2026-12-11&show=86868A",
+        "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
+        "onSale": true,
+        "seats": {
+          "checkedAt": "2026-12-04T17:03:39.363Z",
+          "occupancy": 0,
+          "free": 358,
+          "total": 358,
+          "full": false,
+          "best": [
+            "H-18",
+            "H-17"
+          ],
+          "fromRow": "F",
+          "runs": [
+            [
+              "H",
+              25,
+              11,
+              0.06
+            ],
+            [
+              "I",
+              26,
+              12,
+              0.17
+            ],
+            [
+              "G",
+              24,
+              10,
+              0.24
+            ],
+            [
+              "J",
+              26,
+              12,
+              0.35
+            ],
+            [
+              "F",
+              23,
+              9,
+              0.43
+            ],
+            [
+              "K",
+              26,
+              12,
+              0.54
+            ],
+            [
+              "H",
+              10,
+              4,
+              0.58
+            ],
+            [
+              "H",
+              32,
+              26,
+              0.62
+            ],
+            [
+              "I",
+              11,
+              4,
+              0.71
+            ],
+            [
+              "L",
+              22,
+              8,
+              0.72
+            ],
+            [
+              "G",
+              9,
+              4,
+              0.74
+            ],
+            [
+              "I",
+              34,
+              27,
+              0.76
+            ],
+            [
+              "G",
+              30,
+              25,
+              0.79
+            ],
+            [
+              "J",
+              11,
+              4,
+              0.9
+            ],
+            [
+              "F",
+              8,
+              4,
+              0.91
+            ],
+            [
+              "M",
+              20,
+              9,
+              0.93
+            ],
+            [
+              "J",
+              34,
+              27,
+              0.94
+            ],
+            [
+              "F",
+              28,
+              24,
+              0.95
+            ],
+            [
+              "K",
+              11,
+              4,
+              1.08
+            ],
+            [
+              "K",
+              34,
+              27,
+              1.13
+            ],
+            [
+              "M",
+              30,
+              21,
+              1.36
+            ],
+            [
+              "M",
+              8,
+              4,
+              1.39
+            ]
+          ]
+        }
+      },
+      {
+        "movieId": 5875,
+        "title": "La Odisea",
+        "format": "IMAX-Subtitulado",
+        "cinema": "IMAX Theatre (Norcenter)",
+        "date": "2026-12-12",
+        "billboardDate": "2026-12-12",
+        "time": "15:40",
+        "lateNight": false,
+        "performanceId": 576166,
+        "showId": "86868A",
+        "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=5875&perf=576166&cinema=18&date=2026-12-12&show=86868A",
+        "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
+        "onSale": true,
+        "seats": {
+          "checkedAt": "2026-12-04T17:03:43.635Z",
+          "occupancy": 0,
+          "free": 358,
+          "total": 358,
+          "full": false,
+          "best": [
+            "H-18",
+            "H-17"
+          ],
+          "fromRow": "F",
+          "runs": [
+            [
+              "H",
+              25,
+              11,
+              0.06
+            ],
+            [
+              "I",
+              26,
+              12,
+              0.17
+            ],
+            [
+              "G",
+              24,
+              10,
+              0.24
+            ],
+            [
+              "J",
+              26,
+              12,
+              0.35
+            ],
+            [
+              "F",
+              23,
+              9,
+              0.43
+            ],
+            [
+              "K",
+              26,
+              12,
+              0.54
+            ],
+            [
+              "H",
+              10,
+              4,
+              0.58
+            ],
+            [
+              "H",
+              32,
+              26,
+              0.62
+            ],
+            [
+              "I",
+              11,
+              4,
+              0.71
+            ],
+            [
+              "L",
+              22,
+              8,
+              0.72
+            ],
+            [
+              "G",
+              9,
+              4,
+              0.74
+            ],
+            [
+              "I",
+              34,
+              27,
+              0.76
+            ],
+            [
+              "G",
+              30,
+              25,
+              0.79
+            ],
+            [
+              "J",
+              11,
+              4,
+              0.9
+            ],
+            [
+              "F",
+              8,
+              4,
+              0.91
+            ],
+            [
+              "M",
+              20,
+              9,
+              0.93
+            ],
+            [
+              "J",
+              34,
+              27,
+              0.94
+            ],
+            [
+              "F",
+              28,
+              24,
+              0.95
+            ],
+            [
+              "K",
+              11,
+              4,
+              1.08
+            ],
+            [
+              "K",
+              34,
+              27,
+              1.13
+            ],
+            [
+              "M",
+              30,
+              21,
+              1.36
+            ],
+            [
+              "M",
+              8,
+              4,
+              1.39
+            ]
+          ]
+        }
+      }
+    ],
+    "channels": {
+      "telegram": "ok",
+      "email": "skipped"
+    }
+  },
+  {
+    "id": "NEW_SHOWTIMES:6363:fd4668535e26",
+    "type": "NEW_SHOWTIMES",
+    "createdAt": "2026-12-04T17:03:22.946Z",
+    "movie": {
+      "movieId": 6363,
+      "title": "Duna: parte dos (2024)",
+      "poster": "https://static.voyalcine.net/Uploads/i6362.jpg",
+      "presale": true,
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250"
+    },
+    "showtimes": [
+      {
+        "movieId": 6363,
+        "title": "Duna: parte dos (2024)",
+        "format": "IMAX-Subtitulado",
+        "cinema": "IMAX Theatre (Norcenter)",
+        "date": "2026-12-14",
+        "billboardDate": "2026-12-14",
+        "time": "22:35",
+        "lateNight": false,
+        "performanceId": 576172,
+        "showId": "87775A",
+        "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6363&perf=576172&cinema=18&date=2026-12-14&show=87775A",
+        "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
+        "onSale": true,
+        "seats": {
+          "checkedAt": "2026-12-04T17:03:52.558Z",
+          "occupancy": 0,
+          "free": 358,
+          "total": 358,
+          "full": false,
+          "best": [
+            "H-18",
+            "H-17"
+          ],
+          "fromRow": "F",
+          "runs": [
+            [
+              "H",
+              25,
+              11,
+              0.06
+            ],
+            [
+              "I",
+              26,
+              12,
+              0.17
+            ],
+            [
+              "G",
+              24,
+              10,
+              0.24
+            ],
+            [
+              "J",
+              26,
+              12,
+              0.35
+            ],
+            [
+              "F",
+              23,
+              9,
+              0.43
+            ],
+            [
+              "K",
+              26,
+              12,
+              0.54
+            ],
+            [
+              "H",
+              10,
+              4,
+              0.58
+            ],
+            [
+              "H",
+              32,
+              26,
+              0.62
+            ],
+            [
+              "I",
+              11,
+              4,
+              0.71
+            ],
+            [
+              "L",
+              22,
+              8,
+              0.72
+            ],
+            [
+              "G",
+              9,
+              4,
+              0.74
+            ],
+            [
+              "I",
+              34,
+              27,
+              0.76
+            ],
+            [
+              "G",
+              30,
+              25,
+              0.79
+            ],
+            [
+              "J",
+              11,
+              4,
+              0.9
+            ],
+            [
+              "F",
+              8,
+              4,
+              0.91
+            ],
+            [
+              "M",
+              20,
+              9,
+              0.93
+            ],
+            [
+              "J",
+              34,
+              27,
+              0.94
+            ],
+            [
+              "F",
+              28,
+              24,
+              0.95
+            ],
+            [
+              "K",
+              11,
+              4,
+              1.08
+            ],
+            [
+              "K",
+              34,
+              27,
+              1.13
+            ],
+            [
+              "M",
+              30,
+              21,
+              1.36
+            ],
+            [
+              "M",
+              8,
+              4,
+              1.39
+            ]
+          ]
+        }
+      }
+    ],
+    "channels": {
+      "telegram": "ok",
+      "email": "skipped"
+    }
+  },
+  {
+    "id": "NEW_SHOWTIMES:6291:04e054a33647",
+    "type": "NEW_SHOWTIMES",
+    "createdAt": "2026-12-04T17:03:22.946Z",
+    "movie": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "poster": "https://static.voyalcine.net/Uploads/i6291.jpg",
+      "presale": false,
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250"
+    },
+    "showtimes": [
+      {
+        "movieId": 6291,
+        "title": "Los Juegos del Hambre: amanecer en la cosecha",
+        "format": "IMAX-Subtitulado",
+        "cinema": "IMAX Theatre (Norcenter)",
+        "date": "2026-12-14",
+        "billboardDate": "2026-12-14",
+        "time": "15:20",
+        "lateNight": false,
+        "performanceId": 576170,
+        "showId": "87722A",
+        "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=576170&cinema=18&date=2026-12-14&show=87722A",
+        "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+        "onSale": true,
+        "seats": {
+          "checkedAt": "2026-12-04T17:03:48.099Z",
+          "occupancy": 0,
+          "free": 358,
+          "total": 358,
+          "full": false,
+          "best": [
+            "H-18",
+            "H-17"
+          ],
+          "fromRow": "F",
+          "runs": [
+            [
+              "H",
+              25,
+              11,
+              0.06
+            ],
+            [
+              "I",
+              26,
+              12,
+              0.17
+            ],
+            [
+              "G",
+              24,
+              10,
+              0.24
+            ],
+            [
+              "J",
+              26,
+              12,
+              0.35
+            ],
+            [
+              "F",
+              23,
+              9,
+              0.43
+            ],
+            [
+              "K",
+              26,
+              12,
+              0.54
+            ],
+            [
+              "H",
+              10,
+              4,
+              0.58
+            ],
+            [
+              "H",
+              32,
+              26,
+              0.62
+            ],
+            [
+              "I",
+              11,
+              4,
+              0.71
+            ],
+            [
+              "L",
+              22,
+              8,
+              0.72
+            ],
+            [
+              "G",
+              9,
+              4,
+              0.74
+            ],
+            [
+              "I",
+              34,
+              27,
+              0.76
+            ],
+            [
+              "G",
+              30,
+              25,
+              0.79
+            ],
+            [
+              "J",
+              11,
+              4,
+              0.9
+            ],
+            [
+              "F",
+              8,
+              4,
+              0.91
+            ],
+            [
+              "M",
+              20,
+              9,
+              0.93
+            ],
+            [
+              "J",
+              34,
+              27,
+              0.94
+            ],
+            [
+              "F",
+              28,
+              24,
+              0.95
+            ],
+            [
+              "K",
+              11,
+              4,
+              1.08
+            ],
+            [
+              "K",
+              34,
+              27,
+              1.13
+            ],
+            [
+              "M",
+              30,
+              21,
+              1.36
+            ],
+            [
+              "M",
+              8,
+              4,
+              1.39
+            ]
+          ]
+        }
+      }
+    ],
+    "channels": {
+      "telegram": "ok",
+      "email": "skipped"
+    }
   }
 ]
