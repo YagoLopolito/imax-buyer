@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-04T00:11:26.863Z",
+    "at": "2026-12-04T00:31:27.229Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 12244,
-    "requests": 28
+    "durationMs": 18068,
+    "requests": 35
   },
   "lastChangeAt": "2026-12-03T22:41:27.156Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:11:26.863Z"
+      "lastSeen": "2026-12-04T00:31:27.229Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:11:26.863Z"
+      "lastSeen": "2026-12-04T00:31:27.229Z"
     },
     "6323": {
       "movieId": 6323,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:11:26.863Z"
+      "lastSeen": "2026-12-04T00:31:27.229Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:11:26.863Z"
+      "lastSeen": "2026-12-04T00:31:27.229Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-04T00:11:26.863Z"
+      "lastSeen": "2026-12-04T00:31:27.229Z"
     }
   },
   "showtimes": {
@@ -2228,14 +2228,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-03T22:26:50.621Z",
-        "occupancy": 20,
-        "free": 285,
+        "checkedAt": "2026-12-04T00:31:38.607Z",
+        "occupancy": 26,
+        "free": 266,
         "total": 358,
         "full": false,
         "best": [
-          "H-22",
-          "H-21"
+          "H-12",
+          "H-11"
         ],
         "fromRow": "F",
         "runs": [
@@ -2259,8 +2259,8 @@
           ],
           [
             "H",
-            25,
-            21,
+            23,
+            23,
             0.28
           ],
           [
@@ -2276,12 +2276,6 @@
             0.4
           ],
           [
-            "G",
-            14,
-            10,
-            0.42
-          ],
-          [
             "F",
             15,
             15,
@@ -2292,6 +2286,12 @@
             24,
             19,
             0.44
+          ],
+          [
+            "G",
+            10,
+            10,
+            0.5
           ],
           [
             "J",
@@ -2367,14 +2367,20 @@
           ],
           [
             "K",
-            26,
             25,
-            0.82
+            25,
+            0.8
           ],
           [
             "F",
             8,
             4,
+            0.91
+          ],
+          [
+            "M",
+            15,
+            15,
             0.91
           ],
           [
@@ -2388,12 +2394,6 @@
             28,
             24,
             0.95
-          ],
-          [
-            "M",
-            15,
-            12,
-            0.97
           ],
           [
             "J",
@@ -2420,16 +2420,22 @@
             1.03
           ],
           [
+            "M",
+            12,
+            12,
+            1.04
+          ],
+          [
             "K",
-            11,
+            9,
             4,
-            1.08
+            1.13
           ],
           [
             "K",
             34,
-            27,
-            1.13
+            29,
+            1.17
           ],
           [
             "M",
@@ -2439,15 +2445,15 @@
           ],
           [
             "M",
-            30,
-            21,
-            1.36
-          ],
-          [
-            "M",
             8,
             4,
             1.39
+          ],
+          [
+            "M",
+            30,
+            25,
+            1.45
           ]
         ]
       }
