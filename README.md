@@ -26,6 +26,7 @@ GitHub Actions (loop cada 5 min)
 | `MONITOR_RECOVERED` | El monitor volvió a funcionar                                                   |
 
 - La primera corrida registra la cartelera actual **sin avisar** (`monitor.notifyOnFirstRun`).
+- Las películas **silenciadas** desde Telegram no generan `NEW_MOVIE` / `NEW_SHOWTIMES` (ver [Silenciar películas](#silenciar-películas)).
 - Si un aviso no se pudo mandar por ningún canal, queda en `pending` y se reintenta en la próxima corrida.
 - El estado se commitea sólo si algo cambió, o una vez por hora como "latido" (`monitor.heartbeatMinutes`).
 
@@ -53,6 +54,22 @@ npm run web:build          # UI estática en web/dist
 2. Creá un grupo con Yago y Herni y **agregá el bot** al grupo.
 3. Mandá cualquier mensaje en el grupo y abrí `https://api.telegram.org/bot<TOKEN>/getUpdates`: buscá `"chat":{"id":-100...}` → ese es el **chat id** (número negativo).
 4. Probalo local: copiá `.env.example` a `.env`, completá `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`.
+
+#### Silenciar películas
+
+Cada aviso de funciones trae el botón **🔕 No me interesa (no avisar más)**: a partir de ahí no llegan más avisos de esa película (por ningún canal) y el monitor deja de mirar su mapa de butacas. En la UI aparece con el badge **🔕 SILENCIADA**.
+
+| Comando        | Qué hace                                                         |
+| -------------- | ---------------------------------------------------------------- |
+| `/silenciar`   | Lista la cartelera IMAX con un botón por película para silenciar |
+| `/silenciadas` | Lista las silenciadas con un botón 🔔 para volver a avisar       |
+| `/ayuda`       | Muestra los comandos                                             |
+
+- No hay webhook: el monitor lee botones y comandos (`getUpdates`) al **principio de cada vuelta**, así que la respuesta tarda hasta ~5 min.
+- Las funciones de una película silenciada se siguen registrando: al reactivarla sólo avisa las funciones que salgan **después**.
+- Sólo se aceptan botones y comandos del chat `TELEGRAM_CHAT_ID`. Lo silenciado queda en `data/state.json` (`muted`).
+- En grupos, si el bot tiene _privacy mode_, escribí el comando como `/silenciar@TuBot` (o elegilo del menú). Para que aparezca el menú: @BotFather → `/setcommands` → `silenciar - No avisar más una película` / `silenciadas - Ver y reactivar silenciadas`.
+- Si el bot tiene un webhook configurado, `getUpdates` falla (los avisos siguen andando): borrarlo con `https://api.telegram.org/bot<TOKEN>/deleteWebhook`. Ojo: abrir `getUpdates` en el navegador (paso 3) no afecta.
 
 ### 2. Mail (opcional)
 

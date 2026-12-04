@@ -43,15 +43,19 @@ describe('formato', () => {
     expect(m.html).toContain('2 butacas juntas, centro');
     expect(m.html).toContain('2x1');
     const flat = m.buttons.flat();
-    expect(flat).toHaveLength(MAX_TIME_BUTTONS + 2);
+    expect(flat).toHaveLength(MAX_TIME_BUTTONS + 3);
     expect(m.buttons[0]).toHaveLength(3);
     // Los horarios pasan por la app (#comprar=) para que el userscript cargue entradas y 2x1.
     expect(flat[1]).toEqual({
       text: 'Mié 02 · 16:30',
       url: `https://app/#comprar=${encodeURIComponent(shows[1]!.url)}`,
     });
-    expect(flat.at(-2)).toEqual({ text: '🎬 Ver en Showcase', url: 'https://m' });
-    expect(flat.at(-1)).toEqual({ text: '📱 Abrir la app', url: 'https://app' });
+    expect(flat.at(-3)).toEqual({ text: '🎬 Ver en Showcase', url: 'https://m' });
+    expect(flat.at(-2)).toEqual({ text: '📱 Abrir la app', url: 'https://app' });
+    // Última fila: silenciar la película desde Telegram.
+    expect(m.buttons.at(-1)).toEqual([
+      { text: '🔕 No me interesa (no avisar más)', callback_data: `mute:${event.movie!.movieId}` },
+    ]);
   });
 
   it('Telegram: si no entra en el caption, resume los días que sobran', () => {

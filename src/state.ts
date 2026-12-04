@@ -18,6 +18,8 @@ export function emptyState(): State {
     seenPerformances: {},
     notified: [],
     pending: [],
+    muted: {},
+    telegramOffset: 0,
   };
 }
 

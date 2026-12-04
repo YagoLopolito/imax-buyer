@@ -1,7 +1,9 @@
 import type { Config } from './config.ts';
 import { applySnapshot, billboardChanged, computeEvents } from './diff/index.ts';
 import { fetchSnapshot, type FetchDeps } from './monitor/api.ts';
+import { isMutedEvent, processTelegramCommands } from './notify/commands.ts';
 import { dispatch, type Notifier } from './notify/index.ts';
+import type { TelegramInbox } from './notify/telegram.ts';
 import {
   applySeatsToEvents,
   checkSeats,
@@ -24,6 +26,8 @@ export interface RunInput {
   log?: (msg: string) => void;
   /** Lector del mapa de butacas (sesión de Showcase). Sin él no se miran butacas. */
   seatMap?: SeatMapFetcher;
+  /** Botones / comandos del bot de Telegram (silenciar películas). Sin él no se leen. */
+  inbox?: TelegramInbox;
 }
 
 export interface RunOutput {
@@ -41,7 +45,15 @@ export async function runCheck(input: RunInput): Promise<RunOutput> {
   const now = input.now ?? (() => new Date());
   const log = input.log ?? console.log;
   const started = now();
-  const prev = input.state;
+  // Primero los botones/comandos de Telegram: un "no me interesa" ya aplica a esta corrida.
+  // En dry-run no se leen (getUpdates los confirma y se perderían).
+  const prev =
+    input.inbox && !input.dryRun
+      ? await processTelegramCommands(input.state, input.inbox, started, log)
+      : input.state;
+  const commandsChanged =
+    prev.telegramOffset !== input.state.telegramOffset ||
+    JSON.stringify(prev.muted) !== JSON.stringify(input.state.muted);
   let next: State;
   let newEvents: MonitorEvent[] = [];
   let ok: boolean;
@@ -73,6 +85,7 @@ export async function runCheck(input: RunInput): Promise<RunOutput> {
       });
     }
     next.monitor = { broken: false, brokenSince: null, consecutiveFailures: 0 };
+    newEvents = dropMuted(newEvents, next, log);
     const seatWarnings: string[] = [];
     let seatRequests = 0;
     if (cfg.seats.check.enabled) {
@@ -131,7 +144,7 @@ export async function runCheck(input: RunInput): Promise<RunOutput> {
   }
 
   const notified = new Set(prev.notified);
-  const queue = [...prev.pending, ...newEvents].filter(
+  const queue = [...dropMuted(prev.pending, prev, log), ...newEvents].filter(
     (e, i, all) => !notified.has(e.id) && all.findIndex((x) => x.id === e.id) === i,
   );
   const history = [...input.history];
@@ -168,9 +181,19 @@ export async function runCheck(input: RunInput): Promise<RunOutput> {
     queue.length > 0 ||
     pendingChanged ||
     heartbeatDue ||
-    seatsChecked > 0;
+    seatsChecked > 0 ||
+    commandsChanged;
 
   return { state: next, history, events: queue, write, ok };
+}
+
+/** Saca los avisos de películas silenciadas (las funciones igual quedan registradas). */
+function dropMuted(events: MonitorEvent[], state: State, log: (msg: string) => void) {
+  return events.filter((e) => {
+    if (!isMutedEvent(e, state)) return true;
+    log(`Silenciada, no se avisa: ${describe(e)}`);
+    return false;
+  });
 }
 
 export function describe(e: MonitorEvent): string {

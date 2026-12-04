@@ -118,4 +118,17 @@ export interface State {
   notified: string[];
   /** Eventos que no se pudieron notificar por ningún canal; se reintentan. */
   pending: MonitorEvent[];
+  /**
+   * Películas silenciadas desde Telegram (clave = movieId): no se avisan sus funciones nuevas
+   * ni se mira el mapa de butacas. Se siguen registrando (al reactivar no llueven avisos viejos).
+   */
+  muted: Record<string, MutedMovie>;
+  /** Próximo update_id a pedirle a Telegram (getUpdates) para leer botones y comandos. */
+  telegramOffset: number;
+}
+
+export interface MutedMovie {
+  title: string;
+  /** ISO de cuándo se silenció. */
+  at: string;
 }

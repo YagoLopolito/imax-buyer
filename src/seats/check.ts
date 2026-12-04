@@ -33,7 +33,8 @@ export function pickShowtimesToCheck(
   const max = cfg.seats.check.maxPerRun;
   const future = (key: string) => {
     const s = state.showtimes[key];
-    return !!s && showtimeStart(s) > now.getTime();
+    // Las películas silenciadas no se miran (ahorra logins/requests).
+    return !!s && showtimeStart(s) > now.getTime() && !(String(s.movieId) in (state.muted ?? {}));
   };
   const picked: string[] = [];
   const add = (key: string) => {
