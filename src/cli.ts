@@ -2,6 +2,7 @@ import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { loadConfig } from './config.ts';
 import { sleep } from './monitor/http.ts';
 import { envNotifier } from './notify/index.ts';
+import { telegramEnv, telegramInbox } from './notify/telegram.ts';
 import { sendTest } from './notify/test.ts';
 import { runCheck } from './run.ts';
 import type { SeatMapFetcher } from './seats/check.ts';
@@ -44,6 +45,7 @@ function seatMapFetcher(cfg: Config): SeatMapFetcher | undefined {
 
 async function once(dryRun: boolean): Promise<boolean> {
   const cfg = loadConfig();
+  const tg = telegramEnv();
   const out = await runCheck({
     cfg,
     state: loadState(),
@@ -52,6 +54,7 @@ async function once(dryRun: boolean): Promise<boolean> {
     dryRun,
     log,
     seatMap: seatMapFetcher(cfg),
+    inbox: tg && cfg.notify.telegram.enabled ? telegramInbox(tg) : undefined,
   });
   if (out.write) {
     saveState(out.state);

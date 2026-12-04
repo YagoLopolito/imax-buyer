@@ -12,15 +12,16 @@ export function telegramEnv(env: NodeJS.ProcessEnv = process.env): TelegramEnv |
 }
 
 async function call(
-  method: 'sendPhoto' | 'sendMessage',
+  method: 'sendPhoto' | 'sendMessage' | 'getUpdates' | 'answerCallbackQuery',
   body: Record<string, unknown>,
   env: TelegramEnv,
   fetchImpl: typeof fetch,
-): Promise<void> {
+): Promise<unknown> {
+  const chat = method === 'sendPhoto' || method === 'sendMessage';
   const res = await fetchImpl(`https://api.telegram.org/bot${env.token}/${method}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ chat_id: env.chatId, parse_mode: 'HTML', ...body }),
+    body: JSON.stringify(chat ? { chat_id: env.chatId, parse_mode: 'HTML', ...body } : body),
     signal: AbortSignal.timeout(20000),
   });
   if (!res.ok) {
@@ -28,6 +29,50 @@ async function call(
     const text = await res.text().catch(() => '');
     throw new Error(`Telegram ${method} respondió ${res.status}: ${text.slice(0, 200)}`);
   }
+  const json = (await res.json().catch(() => ({}))) as { result?: unknown };
+  return json.result;
+}
+
+/** Lo que el monitor lee de Telegram: botones apretados y mensajes de texto (comandos). */
+export interface TelegramUpdate {
+  update_id: number;
+  message?: {
+    chat: { id: number | string };
+    text?: string;
+    from?: { first_name?: string };
+  };
+  callback_query?: {
+    id: string;
+    data?: string;
+    from?: { first_name?: string };
+    message?: { chat: { id: number | string } };
+  };
+}
+
+/** Bandeja de entrada del bot (sin webhook: se consulta en cada corrida con getUpdates). */
+export interface TelegramInbox {
+  /** Updates desde `offset` (los anteriores quedan confirmados y Telegram los borra). */
+  getUpdates: (offset: number) => Promise<TelegramUpdate[]>;
+  /** Cartelito al apretar un botón. Falla si pasó mucho tiempo: no es grave. */
+  answer: (callbackId: string, text: string) => Promise<void>;
+  send: (msg: TelegramMessage) => Promise<void>;
+  chatId: string;
+}
+
+export function telegramInbox(env: TelegramEnv, fetchImpl: typeof fetch = fetch): TelegramInbox {
+  return {
+    chatId: env.chatId,
+    getUpdates: async (offset) =>
+      ((await call(
+        'getUpdates',
+        { offset, timeout: 0, allowed_updates: ['message', 'callback_query'] },
+        env,
+        fetchImpl,
+      )) as TelegramUpdate[] | undefined) ?? [],
+    answer: async (callback_query_id, text) =>
+      void (await call('answerCallbackQuery', { callback_query_id, text }, env, fetchImpl)),
+    send: (msg) => sendTelegram(msg, env, fetchImpl),
+  };
 }
 
 /**

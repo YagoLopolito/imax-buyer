@@ -722,6 +722,10 @@ input.toggle:checked::after {
   background: #ffffffe6;
   color: #111;
 }
+.badge.muted {
+  background: #ffffff26;
+  color: #ffffffcc;
+}
 .info h2 {
   font-size: 1.2rem;
   line-height: 1.2;

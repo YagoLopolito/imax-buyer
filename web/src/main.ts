@@ -451,6 +451,9 @@ function movieCard(m: StoredMovie, shows: StoredShowtime[]): string {
   const badges = [
     isRecent(m.firstSeen) ? '<span class="badge new">NUEVO</span>' : '',
     m.presale ? '<span class="badge pre">PREVENTA</span>' : '',
+    state?.muted?.[String(m.movieId)]
+      ? '<span class="badge muted" title="Silenciada desde Telegram: no se avisan funciones nuevas">🔕 SILENCIADA</span>'
+      : '',
   ].join('');
   const next = shows.find((s) => !isFull(s));
   return `
@@ -622,7 +625,9 @@ function viewCodigos(): string {
 /** El userscript deja `imax.userscript` en localStorage cada vez que corre en la app. */
 function userscriptInfo(): { version: string } | null {
   try {
-    return JSON.parse(localStorage.getItem('imax.userscript') ?? 'null') as { version: string } | null;
+    return JSON.parse(localStorage.getItem('imax.userscript') ?? 'null') as {
+      version: string;
+    } | null;
   } catch {
     return null;
   }

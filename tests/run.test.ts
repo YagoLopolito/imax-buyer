@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { runCheck } from '../src/run.ts';
 import { emptyState } from '../src/state.ts';
 import type { Notifier } from '../src/notify/index.ts';
+import type { TelegramInbox, TelegramUpdate } from '../src/notify/telegram.ts';
 import type { State } from '../src/types.ts';
 import { fakeFetch, fixtureJson, noSleep, testConfig } from './helpers.ts';
 
@@ -27,6 +28,7 @@ async function run(
     dryRun?: boolean;
     now?: string;
     cfg?: ReturnType<typeof testConfig>;
+    inbox?: TelegramInbox;
   } = {},
 ) {
   return runCheck({
@@ -38,8 +40,32 @@ async function run(
     now: at(opts.now ?? '2026-12-01T22:00:00Z'),
     fetchDeps: { fetchImpl: fakeFetch(opts.site), sleep: noSleep },
     log: quiet,
+    inbox: opts.inbox,
   });
 }
+
+function fakeInbox(
+  updates: TelegramUpdate[],
+): TelegramInbox & { offsets: number[]; out: string[] } {
+  const offsets: number[] = [];
+  const out: string[] = [];
+  return {
+    chatId: '-100',
+    offsets,
+    out,
+    getUpdates: async (offset) => {
+      offsets.push(offset);
+      return updates.filter((u) => u.update_id >= offset);
+    },
+    answer: async () => {},
+    send: async (m) => void out.push(m.html),
+  };
+}
+
+const press = (update_id: number, data: string): TelegramUpdate => ({
+  update_id,
+  callback_query: { id: `cb${update_id}`, data, message: { chat: { id: -100 } } },
+});
 
 describe('runCheck', () => {
   it('primera corrida: registra todo sin notificar', async () => {
@@ -177,5 +203,57 @@ describe('runCheck', () => {
     const base = (await run(emptyState())).state;
     expect((await run(base, { now: '2026-12-01T22:05:00Z' })).write).toBe(false);
     expect((await run(base, { now: '2026-12-01T23:01:00Z' })).write).toBe(true);
+  });
+
+  it('película silenciada desde Telegram: no avisa sus funciones nuevas, pero las registra', async () => {
+    const t79 = fixtureJson('api-tree-6079-3250.json');
+    const firstDay = Object.keys(t79.days)[0]!;
+    const base = (
+      await run(emptyState(), {
+        site: { trees: { 6079: { ...t79, days: { [firstDay]: t79.days[firstDay] } } } },
+      })
+    ).state;
+    const n = recorder();
+    const inbox = fakeInbox([press(10, 'mute:6079')]);
+    const out = await run(base, { notifier: n, inbox, now: '2026-12-01T22:05:00Z' });
+    expect(out.events).toEqual([]);
+    expect(n.sent).toEqual([]);
+    expect(inbox.out[0]).toMatch(/🔕 <b>Duna/);
+    expect(out.state.muted['6079']!.title).toMatch(/Duna/);
+    expect(out.state.telegramOffset).toBe(11);
+    expect(out.write).toBe(true);
+    // Las funciones quedaron vistas: al reactivar no llegan avisos viejos.
+    const back = await run(out.state, {
+      notifier: n,
+      inbox: fakeInbox([press(11, 'unmute:6079')]),
+      now: '2026-12-01T22:10:00Z',
+    });
+    expect(back.state.muted).toEqual({});
+    expect(back.events).toEqual([]);
+    expect(n.sent).toEqual([]);
+  });
+
+  it('un pendiente de una película que se silencia no se reintenta', async () => {
+    const base = (
+      await run(emptyState(), { site: { trees: { 6291: { id: 6291, name: 'X', days: {} } } } })
+    ).state;
+    const failed = await run(base, { notifier: recorder(true), now: '2026-12-01T22:05:00Z' });
+    expect(failed.state.pending).toHaveLength(1);
+    const n = recorder();
+    const out = await run(failed.state, {
+      notifier: n,
+      inbox: fakeInbox([press(1, 'mute:6291')]),
+      now: '2026-12-01T22:10:00Z',
+    });
+    expect(n.sent).toEqual([]);
+    expect(out.state.pending).toEqual([]);
+  });
+
+  it('dry-run no lee Telegram (no confirma los updates)', async () => {
+    const base = (await run(emptyState())).state;
+    const inbox = fakeInbox([press(1, 'mute:6079')]);
+    const out = await run(base, { inbox, dryRun: true });
+    expect(inbox.offsets).toEqual([]);
+    expect(out.state.muted).toEqual({});
   });
 });

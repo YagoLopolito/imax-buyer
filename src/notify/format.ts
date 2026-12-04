@@ -78,10 +78,13 @@ export const TELEGRAM_CAPTION_MAX = 1024;
 /** Botones de horario como máximo (en filas de 3). */
 export const MAX_TIME_BUTTONS = 9;
 
-export interface TelegramButton {
-  text: string;
-  url: string;
-}
+/** Botón de link (`url`) o de acción que lee el monitor en la próxima corrida (`callback_data`). */
+export type TelegramButton =
+  { text: string; url: string } | { text: string; callback_data: string };
+
+/** callback_data de los botones de silenciar / reactivar (máx. 64 bytes). */
+export const muteData = (movieId: number) => `mute:${movieId}`;
+export const unmuteData = (movieId: number) => `unmute:${movieId}`;
 
 export interface TelegramMessage {
   /** HTML (b, i, a). Va como caption de la foto o como texto si no hay foto. */
@@ -164,6 +167,10 @@ export function toTelegram(e: MonitorEvent, ctx: FormatContext): TelegramMessage
   }));
   for (let i = 0; i < timeButtons.length; i += 3) buttons.push(timeButtons.slice(i, i + 3));
   if (tail.length) buttons.push(tail);
+  if (e.movie && !e.test && (e.type === 'NEW_MOVIE' || e.type === 'NEW_SHOWTIMES'))
+    buttons.push([
+      { text: '🔕 No me interesa (no avisar más)', callback_data: muteData(e.movie.movieId) },
+    ]);
 
   return {
     html: [...head, ...body, ...foot].join('\n'),
