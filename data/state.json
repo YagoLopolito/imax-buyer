@@ -1,22 +1,28 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-05T11:05:53.080Z",
+    "at": "2026-12-05T11:10:53.149Z",
     "ok": true,
-    "warnings": [
-      "\"Los Juegos del Hambre: amanecer en la cosecha\" figura como IMAX en la home pero la API no tiene funciones",
-      "\"La Odisea\" figura como IMAX en la home pero la API no tiene funciones"
-    ],
-    "durationMs": 18513,
-    "requests": 28
+    "warnings": [],
+    "durationMs": 76466,
+    "requests": 91
   },
-  "lastChangeAt": "2026-12-05T11:05:53.080Z",
+  "lastChangeAt": "2026-12-05T11:10:53.149Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
     "consecutiveFailures": 0
   },
   "movies": {
+    "5875": {
+      "movieId": 5875,
+      "title": "La Odisea",
+      "poster": "https://static.voyalcine.net/Uploads/i5875.jpg",
+      "presale": false,
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "lastSeen": "2026-12-05T11:10:53.149Z"
+    },
     "6079": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -24,7 +30,16 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-05T11:05:53.080Z"
+      "lastSeen": "2026-12-05T11:10:53.149Z"
+    },
+    "6291": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "poster": "https://static.voyalcine.net/Uploads/i6291.jpg",
+      "presale": false,
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "lastSeen": "2026-12-05T11:10:53.149Z"
     },
     "6323": {
       "movieId": 6323,
@@ -33,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-05T11:05:53.080Z"
+      "lastSeen": "2026-12-05T11:10:53.149Z"
     },
     "6362": {
       "movieId": 6362,
@@ -42,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-05T11:05:53.080Z"
+      "lastSeen": "2026-12-05T11:10:53.149Z"
     },
     "6363": {
       "movieId": 6363,
@@ -51,7 +66,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-05T11:05:53.080Z"
+      "lastSeen": "2026-12-05T11:10:53.149Z"
     }
   },
   "showtimes": {
@@ -1975,6 +1990,1890 @@
         ]
       }
     },
+    "575733": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-05",
+      "billboardDate": "2026-12-05",
+      "time": "16:15",
+      "lateNight": false,
+      "performanceId": 575733,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575733&cinema=18&date=2026-12-05&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:03.610Z",
+        "occupancy": 22,
+        "free": 280,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-12",
+          "H-11"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "I",
+            20,
+            20,
+            0.21
+          ],
+          [
+            "I",
+            17,
+            17,
+            0.21
+          ],
+          [
+            "G",
+            18,
+            18,
+            0.29
+          ],
+          [
+            "G",
+            15,
+            15,
+            0.29
+          ],
+          [
+            "H",
+            12,
+            11,
+            0.3
+          ],
+          [
+            "I",
+            23,
+            23,
+            0.34
+          ],
+          [
+            "H",
+            25,
+            25,
+            0.36
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "I",
+            12,
+            12,
+            0.43
+          ],
+          [
+            "I",
+            26,
+            26,
+            0.47
+          ],
+          [
+            "G",
+            10,
+            10,
+            0.5
+          ],
+          [
+            "G",
+            24,
+            24,
+            0.55
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "J",
+            26,
+            24,
+            0.61
+          ],
+          [
+            "H",
+            32,
+            28,
+            0.67
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            14,
+            14,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "K",
+            24,
+            24,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "I",
+            34,
+            29,
+            0.8
+          ],
+          [
+            "K",
+            12,
+            12,
+            0.8
+          ],
+          [
+            "L",
+            11,
+            10,
+            0.88
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "L",
+            20,
+            19,
+            0.92
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "J",
+            34,
+            29,
+            0.98
+          ],
+          [
+            "M",
+            18,
+            18,
+            0.99
+          ],
+          [
+            "M",
+            15,
+            9,
+            1.04
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "575734": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-05",
+      "billboardDate": "2026-12-05",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 575734,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575734&cinema=18&date=2026-12-05&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:09.357Z",
+        "occupancy": 21,
+        "free": 282,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-23",
+          "H-22"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            22,
+            0.3
+          ],
+          [
+            "H",
+            12,
+            11,
+            0.3
+          ],
+          [
+            "I",
+            22,
+            22,
+            0.3
+          ],
+          [
+            "I",
+            15,
+            15,
+            0.3
+          ],
+          [
+            "G",
+            15,
+            10,
+            0.4
+          ],
+          [
+            "I",
+            12,
+            12,
+            0.43
+          ],
+          [
+            "I",
+            26,
+            25,
+            0.45
+          ],
+          [
+            "G",
+            24,
+            20,
+            0.46
+          ],
+          [
+            "J",
+            15,
+            14,
+            0.51
+          ],
+          [
+            "F",
+            14,
+            9,
+            0.58
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "F",
+            23,
+            17,
+            0.6
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "J",
+            26,
+            26,
+            0.66
+          ],
+          [
+            "K",
+            15,
+            15,
+            0.67
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "K",
+            24,
+            23,
+            0.73
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "L",
+            16,
+            16,
+            0.77
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "K",
+            12,
+            12,
+            0.8
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "J",
+            7,
+            4,
+            0.98
+          ],
+          [
+            "M",
+            18,
+            18,
+            0.99
+          ],
+          [
+            "L",
+            22,
+            21,
+            1.01
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            29,
+            1.17
+          ],
+          [
+            "M",
+            9,
+            9,
+            1.17
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "575735": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-08",
+      "billboardDate": "2026-12-08",
+      "time": "16:15",
+      "lateNight": false,
+      "performanceId": 575735,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575735&cinema=18&date=2026-12-08&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:30.774Z",
+        "occupancy": 6,
+        "free": 336,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-20",
+          "H-19"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            19,
+            0.23
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "H",
+            14,
+            11,
+            0.25
+          ],
+          [
+            "I",
+            17,
+            12,
+            0.32
+          ],
+          [
+            "I",
+            26,
+            20,
+            0.34
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "J",
+            26,
+            19,
+            0.51
+          ],
+          [
+            "J",
+            16,
+            12,
+            0.53
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "K",
+            16,
+            12,
+            0.71
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "K",
+            26,
+            23,
+            0.78
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "L",
+            13,
+            8,
+            0.88
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "L",
+            22,
+            16,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "M",
+            18,
+            18,
+            0.99
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "M",
+            13,
+            9,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "575736": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-08",
+      "billboardDate": "2026-12-08",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 575736,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575736&cinema=18&date=2026-12-08&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:35.076Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "575739": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-06",
+      "billboardDate": "2026-12-06",
+      "time": "15:55",
+      "lateNight": false,
+      "performanceId": 575739,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575739&cinema=18&date=2026-12-06&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:13.692Z",
+        "occupancy": 11,
+        "free": 320,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-22",
+          "H-21"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            21,
+            0.28
+          ],
+          [
+            "H",
+            12,
+            11,
+            0.3
+          ],
+          [
+            "I",
+            16,
+            12,
+            0.34
+          ],
+          [
+            "I",
+            26,
+            21,
+            0.37
+          ],
+          [
+            "J",
+            21,
+            20,
+            0.42
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "G",
+            24,
+            19,
+            0.44
+          ],
+          [
+            "G",
+            13,
+            10,
+            0.44
+          ],
+          [
+            "J",
+            16,
+            12,
+            0.53
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "K",
+            20,
+            20,
+            0.58
+          ],
+          [
+            "K",
+            17,
+            17,
+            0.58
+          ],
+          [
+            "J",
+            26,
+            24,
+            0.61
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "K",
+            14,
+            12,
+            0.76
+          ],
+          [
+            "K",
+            26,
+            23,
+            0.78
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "L",
+            18,
+            16,
+            0.81
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "L",
+            9,
+            8,
+            0.96
+          ],
+          [
+            "L",
+            22,
+            21,
+            1.01
+          ],
+          [
+            "M",
+            16,
+            9,
+            1.02
+          ],
+          [
+            "M",
+            20,
+            19,
+            1.06
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "575740": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-06",
+      "billboardDate": "2026-12-06",
+      "time": "19:15",
+      "lateNight": false,
+      "performanceId": 575740,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575740&cinema=18&date=2026-12-06&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:17.985Z",
+        "occupancy": 20,
+        "free": 285,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-22",
+          "H-21"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "I",
+            20,
+            20,
+            0.21
+          ],
+          [
+            "H",
+            25,
+            21,
+            0.28
+          ],
+          [
+            "H",
+            13,
+            11,
+            0.28
+          ],
+          [
+            "G",
+            18,
+            18,
+            0.29
+          ],
+          [
+            "J",
+            20,
+            20,
+            0.4
+          ],
+          [
+            "I",
+            26,
+            23,
+            0.41
+          ],
+          [
+            "I",
+            13,
+            12,
+            0.41
+          ],
+          [
+            "G",
+            24,
+            21,
+            0.48
+          ],
+          [
+            "J",
+            15,
+            15,
+            0.48
+          ],
+          [
+            "J",
+            23,
+            23,
+            0.53
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "F",
+            12,
+            9,
+            0.62
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "F",
+            23,
+            19,
+            0.65
+          ],
+          [
+            "J",
+            26,
+            26,
+            0.66
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "L",
+            16,
+            16,
+            0.77
+          ],
+          [
+            "K",
+            13,
+            12,
+            0.78
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "K",
+            26,
+            26,
+            0.84
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "M",
+            14,
+            14,
+            0.95
+          ],
+          [
+            "L",
+            22,
+            19,
+            0.96
+          ],
+          [
+            "L",
+            8,
+            8,
+            0.98
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            11,
+            9,
+            1.13
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ],
+          [
+            "M",
+            30,
+            23,
+            1.41
+          ]
+        ]
+      }
+    },
+    "575741": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-07",
+      "billboardDate": "2026-12-07",
+      "time": "15:55",
+      "lateNight": false,
+      "performanceId": 575741,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575741&cinema=18&date=2026-12-07&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:22.254Z",
+        "occupancy": 4,
+        "free": 345,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "I",
+            18,
+            12,
+            0.3
+          ],
+          [
+            "J",
+            18,
+            18,
+            0.35
+          ],
+          [
+            "I",
+            26,
+            21,
+            0.37
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "J",
+            26,
+            21,
+            0.55
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "J",
+            13,
+            12,
+            0.59
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "K",
+            17,
+            12,
+            0.69
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "K",
+            26,
+            20,
+            0.71
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "L",
+            13,
+            8,
+            0.88
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "L",
+            22,
+            16,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "575742": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-07",
+      "billboardDate": "2026-12-07",
+      "time": "19:15",
+      "lateNight": false,
+      "performanceId": 575742,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575742&cinema=18&date=2026-12-07&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:26.516Z",
+        "occupancy": 15,
+        "free": 306,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-16",
+          "H-15"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            16,
+            11,
+            0.21
+          ],
+          [
+            "I",
+            20,
+            20,
+            0.21
+          ],
+          [
+            "I",
+            17,
+            17,
+            0.21
+          ],
+          [
+            "H",
+            25,
+            21,
+            0.28
+          ],
+          [
+            "I",
+            14,
+            14,
+            0.34
+          ],
+          [
+            "G",
+            14,
+            10,
+            0.42
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "I",
+            26,
+            25,
+            0.45
+          ],
+          [
+            "G",
+            24,
+            21,
+            0.48
+          ],
+          [
+            "J",
+            23,
+            23,
+            0.53
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "K",
+            20,
+            20,
+            0.58
+          ],
+          [
+            "K",
+            17,
+            17,
+            0.58
+          ],
+          [
+            "J",
+            13,
+            12,
+            0.59
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "J",
+            26,
+            26,
+            0.66
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "L",
+            13,
+            13,
+            0.77
+          ],
+          [
+            "K",
+            26,
+            23,
+            0.78
+          ],
+          [
+            "K",
+            13,
+            12,
+            0.78
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "L",
+            22,
+            16,
+            0.9
+          ],
+          [
+            "L",
+            10,
+            10,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "M",
+            12,
+            9,
+            1.1
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "575743": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-09",
+      "billboardDate": "2026-12-09",
+      "time": "15:50",
+      "lateNight": false,
+      "performanceId": 575743,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575743&cinema=18&date=2026-12-09&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:39.444Z",
+        "occupancy": 1,
+        "free": 355,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-20",
+          "H-19"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            16,
+            11,
+            0.21
+          ],
+          [
+            "H",
+            25,
+            19,
+            0.23
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "I",
+            18,
+            12,
+            0.3
+          ],
+          [
+            "I",
+            26,
+            20,
+            0.34
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
     "575744": {
       "movieId": 6323,
       "title": "Las nuevas desventuras de Cliff Booth",
@@ -3331,6 +5230,864 @@
         ]
       }
     },
+    "576162": {
+      "movieId": 5875,
+      "title": "La Odisea",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-10",
+      "billboardDate": "2026-12-10",
+      "time": "15:40",
+      "lateNight": false,
+      "performanceId": 576162,
+      "showId": "86868A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=5875&perf=576162&cinema=18&date=2026-12-10&show=86868A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:43.796Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576163": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-10",
+      "billboardDate": "2026-12-10",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 576163,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=576163&cinema=18&date=2026-12-10&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:48.077Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576164": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-11",
+      "billboardDate": "2026-12-11",
+      "time": "15:40",
+      "lateNight": false,
+      "performanceId": 576164,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=576164&cinema=18&date=2026-12-11&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:52.501Z",
+        "occupancy": 1,
+        "free": 356,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-20",
+          "H-19"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "H",
+            16,
+            11,
+            0.21
+          ],
+          [
+            "H",
+            25,
+            19,
+            0.23
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576165": {
+      "movieId": 5875,
+      "title": "La Odisea",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-11",
+      "billboardDate": "2026-12-11",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 576165,
+      "showId": "86868A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=5875&perf=576165&cinema=18&date=2026-12-11&show=86868A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:11:56.762Z",
+        "occupancy": 2,
+        "free": 350,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            23,
+            12,
+            0.19
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "I",
+            26,
+            26,
+            0.47
+          ],
+          [
+            "J",
+            17,
+            12,
+            0.51
+          ],
+          [
+            "J",
+            26,
+            20,
+            0.53
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "K",
+            16,
+            12,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "K",
+            26,
+            21,
+            0.73
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576166": {
+      "movieId": 5875,
+      "title": "La Odisea",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-12",
+      "billboardDate": "2026-12-12",
+      "time": "15:40",
+      "lateNight": false,
+      "performanceId": 576166,
+      "showId": "86868A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=5875&perf=576166&cinema=18&date=2026-12-12&show=86868A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:12:01.040Z",
+        "occupancy": 3,
+        "free": 346,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-21",
+          "H-20"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            17,
+            17,
+            0.06
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "H",
+            25,
+            20,
+            0.25
+          ],
+          [
+            "H",
+            14,
+            11,
+            0.25
+          ],
+          [
+            "I",
+            16,
+            12,
+            0.34
+          ],
+          [
+            "I",
+            26,
+            23,
+            0.41
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "J",
+            19,
+            12,
+            0.46
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "J",
+            26,
+            22,
+            0.57
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
     "576167": {
       "movieId": 6362,
       "title": "Duna (2021)",
@@ -3720,6 +6477,196 @@
           ]
         ]
       }
+    },
+    "576169": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-13",
+      "billboardDate": "2026-12-13",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 576169,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=576169&cinema=18&date=2026-12-13&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z",
+      "seats": {
+        "checkedAt": "2026-12-05T11:12:05.313Z",
+        "occupancy": 1,
+        "free": 354,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "K",
+            17,
+            12,
+            0.69
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "K",
+            26,
+            20,
+            0.71
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "L",
+            13,
+            8,
+            0.88
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "L",
+            22,
+            16,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576170": {
+      "movieId": 6291,
+      "title": "Los Juegos del Hambre: amanecer en la cosecha",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-14",
+      "billboardDate": "2026-12-14",
+      "time": "15:20",
+      "lateNight": false,
+      "performanceId": 576170,
+      "showId": "87722A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=576170&cinema=18&date=2026-12-14&show=87722A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-05T11:10:53.149Z"
     },
     "576171": {
       "movieId": 6362,
