@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-05T22:42:42.099Z",
+    "at": "2026-12-05T22:47:42.498Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 28393,
-    "requests": 43
+    "durationMs": 19089,
+    "requests": 28
   },
-  "lastChangeAt": "2026-12-05T19:22:42.073Z",
+  "lastChangeAt": "2026-12-05T22:47:42.498Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-05T22:42:42.099Z"
+      "lastSeen": "2026-12-05T22:47:42.498Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-05T22:42:42.099Z"
+      "lastSeen": "2026-12-05T22:47:42.498Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-05T22:42:42.099Z"
+      "lastSeen": "2026-12-05T22:47:42.498Z"
     },
     "6323": {
       "movieId": 6323,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-05T22:42:42.099Z"
+      "lastSeen": "2026-12-05T22:47:42.498Z"
     },
     "6362": {
       "movieId": 6362,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-05T22:42:42.099Z"
+      "lastSeen": "2026-12-05T22:47:42.498Z"
     },
     "6363": {
       "movieId": 6363,
@@ -66,7 +66,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-05T22:42:42.099Z"
+      "lastSeen": "2026-12-05T22:47:42.498Z"
     }
   },
   "showtimes": {
@@ -1092,108 +1092,6 @@
         "best": [],
         "fromRow": "F",
         "runs": []
-      }
-    },
-    "575724": {
-      "movieId": 6323,
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-05",
-      "billboardDate": "2026-12-05",
-      "time": "19:40",
-      "lateNight": false,
-      "performanceId": 575724,
-      "showId": "87740A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6323&perf=575724&cinema=18&date=2026-12-05&show=87740A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-05T22:02:59.681Z",
-        "occupancy": 66,
-        "free": 123,
-        "total": 358,
-        "full": false,
-        "best": [
-          "F-6",
-          "F-5"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "I",
-            24,
-            24,
-            0.39
-          ],
-          [
-            "G",
-            22,
-            22,
-            0.46
-          ],
-          [
-            "F",
-            11,
-            11,
-            0.6
-          ],
-          [
-            "H",
-            6,
-            6,
-            0.62
-          ],
-          [
-            "F",
-            21,
-            21,
-            0.65
-          ],
-          [
-            "G",
-            30,
-            30,
-            0.9
-          ],
-          [
-            "F",
-            6,
-            4,
-            0.95
-          ],
-          [
-            "F",
-            28,
-            26,
-            0.99
-          ],
-          [
-            "K",
-            33,
-            33,
-            1.23
-          ],
-          [
-            "M",
-            6,
-            6,
-            1.39
-          ],
-          [
-            "M",
-            27,
-            27,
-            1.43
-          ],
-          [
-            "M",
-            29,
-            29,
-            1.52
-          ]
-        ]
       }
     },
     "575725": {
