@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-07T18:54:17.767Z",
+    "at": "2026-12-07T18:59:17.563Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 39857,
-    "requests": 51
+    "durationMs": 33265,
+    "requests": 43
   },
-  "lastChangeAt": "2026-12-07T01:41:43.134Z",
+  "lastChangeAt": "2026-12-07T18:59:17.563Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-07T18:54:17.767Z"
+      "lastSeen": "2026-12-07T18:59:17.563Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-07T18:54:17.767Z"
+      "lastSeen": "2026-12-07T18:59:17.563Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-07T18:54:17.767Z"
+      "lastSeen": "2026-12-07T18:59:17.563Z"
     },
     "6323": {
       "movieId": 6323,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-07T18:54:17.767Z"
+      "lastSeen": "2026-12-07T18:59:17.563Z"
     },
     "6362": {
       "movieId": 6362,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-07T18:54:17.767Z"
+      "lastSeen": "2026-12-07T18:59:17.563Z"
     },
     "6363": {
       "movieId": 6363,
@@ -66,7 +66,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-07T18:54:17.767Z"
+      "lastSeen": "2026-12-07T18:59:17.563Z"
     }
   },
   "showtimes": {
@@ -1918,252 +1918,6 @@
             30,
             21,
             1.36
-          ],
-          [
-            "M",
-            8,
-            4,
-            1.39
-          ]
-        ]
-      }
-    },
-    "575741": {
-      "movieId": 6291,
-      "title": "Los Juegos del Hambre: amanecer en la cosecha",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-07",
-      "billboardDate": "2026-12-07",
-      "time": "15:55",
-      "lateNight": false,
-      "performanceId": 575741,
-      "showId": "87722A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575741&cinema=18&date=2026-12-07&show=87722A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-05T11:10:53.149Z",
-      "seats": {
-        "checkedAt": "2026-12-07T18:44:35.373Z",
-        "occupancy": 12,
-        "free": 316,
-        "total": 358,
-        "full": false,
-        "best": [
-          "H-22",
-          "H-21"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            18,
-            18,
-            0.06
-          ],
-          [
-            "G",
-            16,
-            16,
-            0.24
-          ],
-          [
-            "I",
-            21,
-            21,
-            0.26
-          ],
-          [
-            "H",
-            25,
-            21,
-            0.28
-          ],
-          [
-            "H",
-            12,
-            11,
-            0.3
-          ],
-          [
-            "I",
-            15,
-            14,
-            0.32
-          ],
-          [
-            "J",
-            18,
-            18,
-            0.35
-          ],
-          [
-            "G",
-            24,
-            18,
-            0.42
-          ],
-          [
-            "F",
-            23,
-            9,
-            0.43
-          ],
-          [
-            "I",
-            26,
-            24,
-            0.43
-          ],
-          [
-            "G",
-            13,
-            10,
-            0.44
-          ],
-          [
-            "J",
-            24,
-            21,
-            0.51
-          ],
-          [
-            "H",
-            10,
-            4,
-            0.58
-          ],
-          [
-            "K",
-            17,
-            17,
-            0.58
-          ],
-          [
-            "J",
-            13,
-            12,
-            0.59
-          ],
-          [
-            "H",
-            32,
-            26,
-            0.62
-          ],
-          [
-            "K",
-            24,
-            20,
-            0.67
-          ],
-          [
-            "I",
-            11,
-            4,
-            0.71
-          ],
-          [
-            "K",
-            15,
-            12,
-            0.73
-          ],
-          [
-            "G",
-            9,
-            4,
-            0.74
-          ],
-          [
-            "I",
-            34,
-            27,
-            0.76
-          ],
-          [
-            "G",
-            30,
-            25,
-            0.79
-          ],
-          [
-            "L",
-            17,
-            16,
-            0.79
-          ],
-          [
-            "L",
-            13,
-            8,
-            0.88
-          ],
-          [
-            "J",
-            11,
-            4,
-            0.9
-          ],
-          [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
-            "J",
-            34,
-            27,
-            0.94
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
-          ],
-          [
-            "L",
-            22,
-            20,
-            0.98
-          ],
-          [
-            "M",
-            14,
-            12,
-            0.99
-          ],
-          [
-            "M",
-            20,
-            17,
-            1.02
-          ],
-          [
-            "K",
-            11,
-            4,
-            1.08
-          ],
-          [
-            "K",
-            34,
-            27,
-            1.13
-          ],
-          [
-            "M",
-            9,
-            9,
-            1.17
-          ],
-          [
-            "M",
-            30,
-            22,
-            1.39
           ],
           [
             "M",
@@ -4740,9 +4494,9 @@
       "onSale": true,
       "firstSeen": "2026-12-04T16:48:23.352Z",
       "seats": {
-        "checkedAt": "2026-12-07T16:54:41.125Z",
+        "checkedAt": "2026-12-07T18:59:45.537Z",
         "occupancy": 6,
-        "free": 337,
+        "free": 335,
         "total": 358,
         "full": false,
         "best": [
@@ -4890,12 +4644,6 @@
             0.92
           ],
           [
-            "M",
-            20,
-            9,
-            0.93
-          ],
-          [
             "J",
             34,
             27,
@@ -4906,6 +4654,18 @@
             28,
             24,
             0.95
+          ],
+          [
+            "M",
+            20,
+            18,
+            1.04
+          ],
+          [
+            "M",
+            15,
+            9,
+            1.04
           ],
           [
             "K",
@@ -5178,7 +4938,7 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-07T16:54:30.331Z",
+        "checkedAt": "2026-12-07T18:59:33.764Z",
         "occupancy": 3,
         "free": 348,
         "total": 358,
@@ -5364,7 +5124,7 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-07T16:54:36.553Z",
+        "checkedAt": "2026-12-07T18:59:40.547Z",
         "occupancy": 1,
         "free": 355,
         "total": 358,
