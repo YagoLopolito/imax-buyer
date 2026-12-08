@@ -1913,5 +1913,79 @@
       "telegram": "ok",
       "email": "skipped"
     }
+  },
+  {
+    "id": "NEW_SHOWTIMES:6362:7643638d087d",
+    "type": "NEW_SHOWTIMES",
+    "createdAt": "2026-12-08T20:42:56.930Z",
+    "movie": {
+      "movieId": 6362,
+      "title": "Duna (2021)",
+      "poster": "https://static.voyalcine.net/Uploads/i6362.jpg",
+      "presale": true,
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250"
+    },
+    "showtimes": [
+      {
+        "movieId": 6362,
+        "title": "Duna (2021)",
+        "format": "IMAX-Subtitulado",
+        "cinema": "IMAX Theatre (Norcenter)",
+        "date": "2026-12-14",
+        "billboardDate": "2026-12-14",
+        "time": "19:00",
+        "lateNight": false,
+        "performanceId": 576231,
+        "showId": "87772A",
+        "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6362&perf=576231&cinema=18&date=2026-12-14&show=87772A",
+        "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
+        "onSale": true,
+        "seats": {
+          "checkedAt": "2026-12-08T20:43:16.781Z",
+          "error": "Página inesperada antes del precio: /showcase/pelicula.aspx"
+        }
+      }
+    ],
+    "channels": {
+      "telegram": "ok",
+      "email": "skipped"
+    }
+  },
+  {
+    "id": "NEW_SHOWTIMES:6363:b77c9310c6d0",
+    "type": "NEW_SHOWTIMES",
+    "createdAt": "2026-12-08T20:42:56.930Z",
+    "movie": {
+      "movieId": 6363,
+      "title": "Duna: parte dos (2024)",
+      "poster": "https://static.voyalcine.net/Uploads/i6362.jpg",
+      "presale": true,
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250"
+    },
+    "showtimes": [
+      {
+        "movieId": 6363,
+        "title": "Duna: parte dos (2024)",
+        "format": "IMAX-Subtitulado",
+        "cinema": "IMAX Theatre (Norcenter)",
+        "date": "2026-12-14",
+        "billboardDate": "2026-12-14",
+        "time": "22:35",
+        "lateNight": false,
+        "performanceId": 576232,
+        "showId": "87775A",
+        "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6363&perf=576232&cinema=18&date=2026-12-14&show=87775A",
+        "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
+        "onSale": true,
+        "seats": {
+          "checkedAt": "2026-12-08T20:43:17.629Z",
+          "error": "Página inesperada antes del precio: /showcase/pelicula.aspx"
+        }
+      }
+    ],
+    "channels": {
+      "telegram": "ok",
+      "email": "skipped"
+    }
   }
 ]
