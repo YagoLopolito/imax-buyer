@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-09T18:26:20.531Z",
+    "at": "2026-12-09T18:56:20.144Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 34757,
-    "requests": 45
+    "durationMs": 37567,
+    "requests": 49
   },
-  "lastChangeAt": "2026-12-09T15:50:43.843Z",
+  "lastChangeAt": "2026-12-09T18:56:20.144Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-09T18:26:20.531Z"
+      "lastSeen": "2026-12-09T18:56:20.144Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T18:26:20.531Z"
+      "lastSeen": "2026-12-09T18:56:20.144Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-09T18:26:20.531Z"
+      "lastSeen": "2026-12-09T18:56:20.144Z"
     },
     "6323": {
       "movieId": 6323,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T18:26:20.531Z"
+      "lastSeen": "2026-12-09T18:56:20.144Z"
     },
     "6362": {
       "movieId": 6362,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T18:26:20.531Z"
+      "lastSeen": "2026-12-09T18:56:20.144Z"
     },
     "6363": {
       "movieId": 6363,
@@ -66,7 +66,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T18:26:20.531Z"
+      "lastSeen": "2026-12-09T18:56:20.144Z"
     }
   },
   "showtimes": {
@@ -847,7 +847,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-09T16:51:44.808Z",
+        "checkedAt": "2026-12-09T18:56:47.138Z",
         "occupancy": 67,
         "free": 119,
         "total": 358,
@@ -925,7 +925,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-09T16:51:50.344Z",
+        "checkedAt": "2026-12-09T18:56:52.458Z",
         "occupancy": 74,
         "free": 92,
         "total": 358,
@@ -1092,204 +1092,6 @@
         ]
       }
     },
-    "575743": {
-      "movieId": 6291,
-      "title": "Los Juegos del Hambre: amanecer en la cosecha",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-09",
-      "billboardDate": "2026-12-09",
-      "time": "15:50",
-      "lateNight": false,
-      "performanceId": 575743,
-      "showId": "87722A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575743&cinema=18&date=2026-12-09&show=87722A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-05T11:10:53.149Z",
-      "seats": {
-        "checkedAt": "2026-12-09T18:06:40.796Z",
-        "occupancy": 3,
-        "free": 348,
-        "total": 358,
-        "full": false,
-        "best": [
-          "H-20",
-          "H-19"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            16,
-            11,
-            0.21
-          ],
-          [
-            "H",
-            25,
-            19,
-            0.23
-          ],
-          [
-            "I",
-            18,
-            12,
-            0.3
-          ],
-          [
-            "I",
-            26,
-            20,
-            0.34
-          ],
-          [
-            "G",
-            15,
-            10,
-            0.4
-          ],
-          [
-            "G",
-            24,
-            18,
-            0.42
-          ],
-          [
-            "F",
-            23,
-            9,
-            0.43
-          ],
-          [
-            "J",
-            18,
-            12,
-            0.48
-          ],
-          [
-            "J",
-            26,
-            20,
-            0.53
-          ],
-          [
-            "H",
-            10,
-            4,
-            0.58
-          ],
-          [
-            "H",
-            32,
-            26,
-            0.62
-          ],
-          [
-            "K",
-            17,
-            12,
-            0.69
-          ],
-          [
-            "I",
-            11,
-            4,
-            0.71
-          ],
-          [
-            "K",
-            26,
-            20,
-            0.71
-          ],
-          [
-            "G",
-            9,
-            4,
-            0.74
-          ],
-          [
-            "I",
-            34,
-            27,
-            0.76
-          ],
-          [
-            "G",
-            30,
-            25,
-            0.79
-          ],
-          [
-            "L",
-            15,
-            8,
-            0.83
-          ],
-          [
-            "J",
-            11,
-            4,
-            0.9
-          ],
-          [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
-            "M",
-            20,
-            9,
-            0.93
-          ],
-          [
-            "J",
-            34,
-            27,
-            0.94
-          ],
-          [
-            "L",
-            22,
-            18,
-            0.94
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
-          ],
-          [
-            "K",
-            11,
-            4,
-            1.08
-          ],
-          [
-            "K",
-            34,
-            27,
-            1.13
-          ],
-          [
-            "M",
-            30,
-            21,
-            1.36
-          ],
-          [
-            "M",
-            8,
-            4,
-            1.39
-          ]
-        ]
-      }
-    },
     "575744": {
       "movieId": 6323,
       "title": "Las nuevas desventuras de Cliff Booth",
@@ -1306,9 +1108,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-09T16:51:37.163Z",
-        "occupancy": 34,
-        "free": 237,
+        "checkedAt": "2026-12-09T18:56:39.852Z",
+        "occupancy": 37,
+        "free": 226,
         "total": 358,
         "full": false,
         "best": [
@@ -1342,12 +1144,6 @@
             0.58
           ],
           [
-            "K",
-            17,
-            17,
-            0.58
-          ],
-          [
             "F",
             12,
             9,
@@ -1362,8 +1158,8 @@
           [
             "F",
             23,
-            19,
-            0.65
+            21,
+            0.69
           ],
           [
             "I",
@@ -1390,6 +1186,12 @@
             0.74
           ],
           [
+            "J",
+            11,
+            11,
+            0.75
+          ],
+          [
             "I",
             34,
             29,
@@ -1399,12 +1201,6 @@
             "G",
             30,
             30,
-            0.9
-          ],
-          [
-            "J",
-            11,
-            4,
             0.9
           ],
           [
@@ -1424,6 +1220,12 @@
             28,
             24,
             0.95
+          ],
+          [
+            "J",
+            8,
+            4,
+            0.96
           ],
           [
             "J",
@@ -1451,15 +1253,15 @@
           ],
           [
             "K",
-            11,
-            4,
-            1.08
+            34,
+            29,
+            1.17
           ],
           [
             "K",
-            34,
-            27,
-            1.13
+            7,
+            4,
+            1.17
           ],
           [
             "M",
