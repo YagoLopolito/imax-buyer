@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-09T01:08:41.140Z",
+    "at": "2026-12-09T01:38:41.011Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 42128,
-    "requests": 57
+    "durationMs": 22507,
+    "requests": 41
   },
-  "lastChangeAt": "2026-12-08T22:47:56.827Z",
+  "lastChangeAt": "2026-12-09T01:38:41.011Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-09T01:08:41.140Z"
+      "lastSeen": "2026-12-09T01:38:41.011Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T01:08:41.140Z"
+      "lastSeen": "2026-12-09T01:38:41.011Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-09T01:08:41.140Z"
+      "lastSeen": "2026-12-09T01:38:41.011Z"
     },
     "6323": {
       "movieId": 6323,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T01:08:41.140Z"
+      "lastSeen": "2026-12-09T01:38:41.011Z"
     },
     "6362": {
       "movieId": 6362,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T01:08:41.140Z"
+      "lastSeen": "2026-12-09T01:38:41.011Z"
     },
     "6363": {
       "movieId": 6363,
@@ -66,7 +66,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T01:08:41.140Z"
+      "lastSeen": "2026-12-09T01:38:41.011Z"
     }
   },
   "showtimes": {
@@ -1085,210 +1085,6 @@
         ]
       }
     },
-    "575736": {
-      "movieId": 6291,
-      "title": "Los Juegos del Hambre: amanecer en la cosecha",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-08",
-      "billboardDate": "2026-12-08",
-      "time": "22:35",
-      "lateNight": false,
-      "performanceId": 575736,
-      "showId": "87722A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6291&perf=575736&cinema=18&date=2026-12-08&show=87722A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-05T11:10:53.149Z",
-      "seats": {
-        "checkedAt": "2026-12-08T23:38:13.683Z",
-        "occupancy": 5,
-        "free": 340,
-        "total": 358,
-        "full": false,
-        "best": [
-          "H-18",
-          "H-17"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            19,
-            11,
-            0.15
-          ],
-          [
-            "G",
-            24,
-            10,
-            0.24
-          ],
-          [
-            "H",
-            25,
-            21,
-            0.28
-          ],
-          [
-            "I",
-            17,
-            12,
-            0.32
-          ],
-          [
-            "I",
-            26,
-            20,
-            0.34
-          ],
-          [
-            "F",
-            23,
-            9,
-            0.43
-          ],
-          [
-            "J",
-            17,
-            12,
-            0.51
-          ],
-          [
-            "J",
-            26,
-            22,
-            0.57
-          ],
-          [
-            "H",
-            10,
-            4,
-            0.58
-          ],
-          [
-            "H",
-            32,
-            26,
-            0.62
-          ],
-          [
-            "K",
-            17,
-            12,
-            0.69
-          ],
-          [
-            "I",
-            11,
-            4,
-            0.71
-          ],
-          [
-            "K",
-            26,
-            20,
-            0.71
-          ],
-          [
-            "G",
-            9,
-            4,
-            0.74
-          ],
-          [
-            "I",
-            34,
-            27,
-            0.76
-          ],
-          [
-            "G",
-            30,
-            25,
-            0.79
-          ],
-          [
-            "J",
-            28,
-            27,
-            0.81
-          ],
-          [
-            "L",
-            15,
-            8,
-            0.83
-          ],
-          [
-            "J",
-            11,
-            4,
-            0.9
-          ],
-          [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
-          ],
-          [
-            "L",
-            22,
-            19,
-            0.96
-          ],
-          [
-            "M",
-            18,
-            17,
-            0.97
-          ],
-          [
-            "J",
-            34,
-            31,
-            1.03
-          ],
-          [
-            "M",
-            14,
-            9,
-            1.06
-          ],
-          [
-            "K",
-            11,
-            4,
-            1.08
-          ],
-          [
-            "K",
-            34,
-            27,
-            1.13
-          ],
-          [
-            "M",
-            30,
-            21,
-            1.36
-          ],
-          [
-            "M",
-            8,
-            4,
-            1.39
-          ]
-        ]
-      }
-    },
     "575743": {
       "movieId": 6291,
       "title": "Los Juegos del Hambre: amanecer en la cosecha",
@@ -1305,7 +1101,7 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-08T23:38:20.157Z",
+        "checkedAt": "2026-12-09T01:38:56.098Z",
         "occupancy": 2,
         "free": 350,
         "total": 358,
