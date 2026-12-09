@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-09T15:35:43.859Z",
+    "at": "2026-12-09T15:45:43.825Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 46201,
-    "requests": 57
+    "durationMs": 108271,
+    "requests": 97
   },
-  "lastChangeAt": "2026-12-09T01:38:41.011Z",
+  "lastChangeAt": "2026-12-09T15:45:43.825Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-09T15:35:43.859Z"
+      "lastSeen": "2026-12-09T15:45:43.825Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T15:35:43.859Z"
+      "lastSeen": "2026-12-09T15:45:43.825Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-09T15:35:43.859Z"
+      "lastSeen": "2026-12-09T15:45:43.825Z"
     },
     "6323": {
       "movieId": 6323,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T15:35:43.859Z"
+      "lastSeen": "2026-12-09T15:45:43.825Z"
     },
     "6362": {
       "movieId": 6362,
@@ -57,7 +57,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T15:35:43.859Z"
+      "lastSeen": "2026-12-09T15:45:43.825Z"
     },
     "6363": {
       "movieId": 6363,
@@ -66,7 +66,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-09T15:35:43.859Z"
+      "lastSeen": "2026-12-09T15:45:43.825Z"
     }
   },
   "showtimes": {
@@ -4500,6 +4500,2528 @@
           ]
         ]
       }
+    },
+    "576618": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-25",
+      "billboardDate": "2026-12-25",
+      "time": "19:10",
+      "lateNight": false,
+      "performanceId": 576618,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576618&cinema=18&date=2026-12-25&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:05.862Z",
+        "occupancy": 1,
+        "free": 356,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "J",
+            18,
+            12,
+            0.48
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "J",
+            26,
+            21,
+            0.55
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576619": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-25",
+      "billboardDate": "2026-12-25",
+      "time": "22:20",
+      "lateNight": false,
+      "performanceId": 576619,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576619&cinema=18&date=2026-12-25&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:12.262Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576620": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-26",
+      "billboardDate": "2026-12-26",
+      "time": "12:45",
+      "lateNight": false,
+      "performanceId": 576620,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576620&cinema=18&date=2026-12-26&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:16.761Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576621": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-26",
+      "billboardDate": "2026-12-26",
+      "time": "16:10",
+      "lateNight": false,
+      "performanceId": 576621,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576621&cinema=18&date=2026-12-26&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:22.217Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576622": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-26",
+      "billboardDate": "2026-12-26",
+      "time": "19:25",
+      "lateNight": false,
+      "performanceId": 576622,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576622&cinema=18&date=2026-12-26&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:28.519Z",
+        "occupancy": 0,
+        "free": 355,
+        "total": 355,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "I",
+            17,
+            12,
+            0.32
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "I",
+            26,
+            21,
+            0.37
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576623": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-26",
+      "billboardDate": "2026-12-26",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 576623,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576623&cinema=18&date=2026-12-26&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:34.048Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576624": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-27",
+      "billboardDate": "2026-12-27",
+      "time": "12:45",
+      "lateNight": false,
+      "performanceId": 576624,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576624&cinema=18&date=2026-12-27&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:40.465Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576625": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-27",
+      "billboardDate": "2026-12-27",
+      "time": "16:10",
+      "lateNight": false,
+      "performanceId": 576625,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576625&cinema=18&date=2026-12-27&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:46.107Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576626": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-27",
+      "billboardDate": "2026-12-27",
+      "time": "19:25",
+      "lateNight": false,
+      "performanceId": 576626,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576626&cinema=18&date=2026-12-27&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:51.618Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576627": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-27",
+      "billboardDate": "2026-12-27",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 576627,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576627&cinema=18&date=2026-12-27&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:46:57.103Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576629": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-28",
+      "billboardDate": "2026-12-28",
+      "time": "16:10",
+      "lateNight": false,
+      "performanceId": 576629,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576629&cinema=18&date=2026-12-28&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:47:02.747Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576630": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-28",
+      "billboardDate": "2026-12-28",
+      "time": "19:25",
+      "lateNight": false,
+      "performanceId": 576630,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576630&cinema=18&date=2026-12-28&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:47:08.374Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576631": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-28",
+      "billboardDate": "2026-12-28",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 576631,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576631&cinema=18&date=2026-12-28&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:47:13.944Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576633": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-29",
+      "billboardDate": "2026-12-29",
+      "time": "16:10",
+      "lateNight": false,
+      "performanceId": 576633,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576633&cinema=18&date=2026-12-29&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:47:19.461Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576634": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-29",
+      "billboardDate": "2026-12-29",
+      "time": "19:25",
+      "lateNight": false,
+      "performanceId": 576634,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576634&cinema=18&date=2026-12-29&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z",
+      "seats": {
+        "checkedAt": "2026-12-09T15:47:25.057Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
+    "576635": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-29",
+      "billboardDate": "2026-12-29",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 576635,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576635&cinema=18&date=2026-12-29&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z"
+    },
+    "576636": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-30",
+      "billboardDate": "2026-12-30",
+      "time": "12:45",
+      "lateNight": false,
+      "performanceId": 576636,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576636&cinema=18&date=2026-12-30&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z"
+    },
+    "576637": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-30",
+      "billboardDate": "2026-12-30",
+      "time": "16:10",
+      "lateNight": false,
+      "performanceId": 576637,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576637&cinema=18&date=2026-12-30&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z"
+    },
+    "576638": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-30",
+      "billboardDate": "2026-12-30",
+      "time": "19:25",
+      "lateNight": false,
+      "performanceId": 576638,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576638&cinema=18&date=2026-12-30&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z"
+    },
+    "576639": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2026-12-30",
+      "billboardDate": "2026-12-30",
+      "time": "22:35",
+      "lateNight": false,
+      "performanceId": 576639,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576639&cinema=18&date=2026-12-30&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-09T15:45:43.825Z"
     }
   },
   "seenPerformances": {
@@ -4578,7 +7100,27 @@
     "576171": "2026-12-14",
     "576172": "2026-12-14",
     "576231": "2026-12-14",
-    "576232": "2026-12-14"
+    "576232": "2026-12-14",
+    "576618": "2026-12-25",
+    "576619": "2026-12-25",
+    "576620": "2026-12-26",
+    "576621": "2026-12-26",
+    "576622": "2026-12-26",
+    "576623": "2026-12-26",
+    "576624": "2026-12-27",
+    "576625": "2026-12-27",
+    "576626": "2026-12-27",
+    "576627": "2026-12-27",
+    "576629": "2026-12-28",
+    "576630": "2026-12-28",
+    "576631": "2026-12-28",
+    "576633": "2026-12-29",
+    "576634": "2026-12-29",
+    "576635": "2026-12-29",
+    "576636": "2026-12-30",
+    "576637": "2026-12-30",
+    "576638": "2026-12-30",
+    "576639": "2026-12-30"
   },
   "notified": [
     "NEW_SHOWTIMES:6362:a6135f99a2b2",
@@ -4590,7 +7132,8 @@
     "NEW_SHOWTIMES:6363:fd4668535e26",
     "NEW_SHOWTIMES:6291:04e054a33647",
     "NEW_SHOWTIMES:6362:7643638d087d",
-    "NEW_SHOWTIMES:6363:b77c9310c6d0"
+    "NEW_SHOWTIMES:6363:b77c9310c6d0",
+    "NEW_SHOWTIMES:6079:6e8079f618d2"
   ],
   "pending": [],
   "muted": {},
