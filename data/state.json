@@ -1,13 +1,15 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-10T01:37:16.998Z",
+    "at": "2026-12-10T01:42:17.578Z",
     "ok": true,
-    "warnings": [],
-    "durationMs": 38760,
-    "requests": 49
+    "warnings": [
+      "\"Las nuevas desventuras de Cliff Booth\" figura como IMAX en la home pero la API no tiene funciones"
+    ],
+    "durationMs": 28079,
+    "requests": 41
   },
-  "lastChangeAt": "2026-12-10T01:37:16.998Z",
+  "lastChangeAt": "2026-12-10T01:42:17.578Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-10T01:37:16.998Z"
+      "lastSeen": "2026-12-10T01:42:17.578Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +32,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-10T01:37:16.998Z"
+      "lastSeen": "2026-12-10T01:42:17.578Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,16 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-10T01:37:16.998Z"
-    },
-    "6323": {
-      "movieId": 6323,
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "poster": "https://static.voyalcine.net/Uploads/i6323.jpg",
-      "presale": false,
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
-      "firstSeen": "",
-      "lastSeen": "2026-12-10T01:37:16.998Z"
+      "lastSeen": "2026-12-10T01:42:17.578Z"
     },
     "6362": {
       "movieId": 6362,
@@ -57,7 +50,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-10T01:37:16.998Z"
+      "lastSeen": "2026-12-10T01:42:17.578Z"
     },
     "6363": {
       "movieId": 6363,
@@ -66,7 +59,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-10T01:37:16.998Z"
+      "lastSeen": "2026-12-10T01:42:17.578Z"
     }
   },
   "showtimes": {
@@ -424,7 +417,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-09T23:37:42.318Z",
+        "checkedAt": "2026-12-10T01:42:31.539Z",
         "occupancy": 94,
         "free": 23,
         "total": 358,
@@ -450,7 +443,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-09T23:37:49.730Z",
+        "checkedAt": "2026-12-10T01:42:39.616Z",
         "occupancy": 91,
         "free": 33,
         "total": 358,
@@ -1114,150 +1107,6 @@
             19,
             19,
             1.04
-          ]
-        ]
-      }
-    },
-    "575744": {
-      "movieId": 6323,
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-09",
-      "billboardDate": "2026-12-09",
-      "time": "22:35",
-      "lateNight": false,
-      "performanceId": 575744,
-      "showId": "87740A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6323&perf=575744&cinema=18&date=2026-12-09&show=87740A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6323&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-10T01:07:32.165Z",
-        "occupancy": 50,
-        "free": 179,
-        "total": 358,
-        "full": false,
-        "best": [
-          "H-8",
-          "H-7"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            8,
-            4,
-            0.62
-          ],
-          [
-            "F",
-            21,
-            21,
-            0.65
-          ],
-          [
-            "F",
-            9,
-            9,
-            0.69
-          ],
-          [
-            "H",
-            32,
-            29,
-            0.69
-          ],
-          [
-            "I",
-            29,
-            29,
-            0.69
-          ],
-          [
-            "G",
-            27,
-            26,
-            0.74
-          ],
-          [
-            "G",
-            9,
-            4,
-            0.74
-          ],
-          [
-            "I",
-            5,
-            4,
-            0.84
-          ],
-          [
-            "J",
-            29,
-            29,
-            0.88
-          ],
-          [
-            "I",
-            34,
-            33,
-            0.89
-          ],
-          [
-            "G",
-            30,
-            30,
-            0.9
-          ],
-          [
-            "J",
-            8,
-            7,
-            0.9
-          ],
-          [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
-          ],
-          [
-            "J",
-            32,
-            32,
-            1.01
-          ],
-          [
-            "J",
-            4,
-            4,
-            1.05
-          ],
-          [
-            "J",
-            34,
-            34,
-            1.09
-          ],
-          [
-            "K",
-            7,
-            5,
-            1.15
-          ],
-          [
-            "M",
-            25,
-            25,
-            1.34
           ]
         ]
       }
