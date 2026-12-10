@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-10T01:52:17.523Z",
+    "at": "2026-12-10T01:57:16.852Z",
     "ok": true,
     "warnings": [
       "\"Las nuevas desventuras de Cliff Booth\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 55061,
-    "requests": 57
+    "durationMs": 32533,
+    "requests": 41
   },
   "lastChangeAt": "2026-12-10T01:42:17.578Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-10T01:52:17.523Z"
+      "lastSeen": "2026-12-10T01:57:16.852Z"
     },
     "6079": {
       "movieId": 6079,
@@ -32,7 +32,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-10T01:52:17.523Z"
+      "lastSeen": "2026-12-10T01:57:16.852Z"
     },
     "6291": {
       "movieId": 6291,
@@ -41,7 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-10T01:52:17.523Z"
+      "lastSeen": "2026-12-10T01:57:16.852Z"
     },
     "6362": {
       "movieId": 6362,
@@ -50,7 +50,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-10T01:52:17.523Z"
+      "lastSeen": "2026-12-10T01:57:16.852Z"
     },
     "6363": {
       "movieId": 6363,
@@ -59,7 +59,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-10T01:52:17.523Z"
+      "lastSeen": "2026-12-10T01:57:16.852Z"
     }
   },
   "showtimes": {
@@ -710,7 +710,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-09T23:52:35.872Z",
+        "checkedAt": "2026-12-10T01:57:35.800Z",
         "occupancy": 89,
         "free": 40,
         "total": 358,
@@ -736,7 +736,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-09T23:52:43.442Z",
+        "checkedAt": "2026-12-10T01:57:43.514Z",
         "occupancy": 86,
         "free": 51,
         "total": 356,
