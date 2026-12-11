@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-11T23:29:18.712Z",
+    "at": "2026-12-11T23:34:19.087Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 30594,
-    "requests": 44
+    "durationMs": 43795,
+    "requests": 52
   },
   "lastChangeAt": "2026-12-11T22:04:18.829Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-11T23:29:18.712Z"
+      "lastSeen": "2026-12-11T23:34:19.087Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T23:29:18.712Z"
+      "lastSeen": "2026-12-11T23:34:19.087Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-11T23:29:18.712Z"
+      "lastSeen": "2026-12-11T23:34:19.087Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T23:29:18.712Z"
+      "lastSeen": "2026-12-11T23:34:19.087Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T23:29:18.712Z"
+      "lastSeen": "2026-12-11T23:34:19.087Z"
     }
   },
   "showtimes": {
@@ -4176,7 +4176,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T21:29:35.519Z",
+        "checkedAt": "2026-12-11T23:34:34.075Z",
         "occupancy": 42,
         "free": 206,
         "total": 358,
@@ -4332,9 +4332,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T21:29:41.885Z",
-        "occupancy": 59,
-        "free": 145,
+        "checkedAt": "2026-12-11T23:34:41.039Z",
+        "occupancy": 61,
+        "free": 141,
         "total": 358,
         "full": false,
         "best": [
@@ -4428,12 +4428,6 @@
             1.17
           ],
           [
-            "K",
-            4,
-            4,
-            1.23
-          ],
-          [
             "M",
             30,
             29,
@@ -4458,7 +4452,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T21:29:46.907Z",
+        "checkedAt": "2026-12-11T23:34:46.463Z",
         "occupancy": 63,
         "free": 131,
         "total": 358,
@@ -4566,7 +4560,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T21:29:52.045Z",
+        "checkedAt": "2026-12-11T23:34:51.937Z",
         "occupancy": 38,
         "free": 223,
         "total": 358,
@@ -4734,9 +4728,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T21:29:56.893Z",
+        "checkedAt": "2026-12-11T23:34:57.403Z",
         "occupancy": 23,
-        "free": 277,
+        "free": 275,
         "total": 358,
         "full": false,
         "best": [
@@ -4782,12 +4776,6 @@
             0.46
           ],
           [
-            "J",
-            14,
-            12,
-            0.57
-          ],
-          [
             "F",
             14,
             9,
@@ -4804,6 +4792,12 @@
             23,
             17,
             0.6
+          ],
+          [
+            "J",
+            12,
+            12,
+            0.61
           ],
           [
             "H",
