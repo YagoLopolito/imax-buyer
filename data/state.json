@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-11T21:24:19.249Z",
+    "at": "2026-12-11T21:29:19.448Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 40052,
-    "requests": 44
+    "durationMs": 42270,
+    "requests": 52
   },
   "lastChangeAt": "2026-12-11T18:43:35.068Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-11T21:24:19.249Z"
+      "lastSeen": "2026-12-11T21:29:19.448Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T21:24:19.249Z"
+      "lastSeen": "2026-12-11T21:29:19.448Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-11T21:24:19.249Z"
+      "lastSeen": "2026-12-11T21:29:19.448Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T21:24:19.249Z"
+      "lastSeen": "2026-12-11T21:29:19.448Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T21:24:19.249Z"
+      "lastSeen": "2026-12-11T21:29:19.448Z"
     }
   },
   "showtimes": {
@@ -4242,7 +4242,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T19:24:36.164Z",
+        "checkedAt": "2026-12-11T21:29:35.519Z",
         "occupancy": 42,
         "free": 206,
         "total": 358,
@@ -4398,9 +4398,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T19:24:42.740Z",
+        "checkedAt": "2026-12-11T21:29:41.885Z",
         "occupancy": 59,
-        "free": 147,
+        "free": 145,
         "total": 358,
         "full": false,
         "best": [
@@ -4500,12 +4500,6 @@
             1.23
           ],
           [
-            "K",
-            34,
-            33,
-            1.26
-          ],
-          [
             "M",
             30,
             29,
@@ -4530,7 +4524,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T19:24:47.577Z",
+        "checkedAt": "2026-12-11T21:29:46.907Z",
         "occupancy": 63,
         "free": 131,
         "total": 358,
@@ -4638,7 +4632,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T19:24:52.626Z",
+        "checkedAt": "2026-12-11T21:29:52.045Z",
         "occupancy": 38,
         "free": 223,
         "total": 358,
@@ -4806,9 +4800,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-11T19:24:57.262Z",
-        "occupancy": 22,
-        "free": 279,
+        "checkedAt": "2026-12-11T21:29:56.893Z",
+        "occupancy": 23,
+        "free": 277,
         "total": 358,
         "full": false,
         "best": [
@@ -4890,6 +4884,12 @@
             0.71
           ],
           [
+            "K",
+            14,
+            14,
+            0.71
+          ],
+          [
             "G",
             9,
             4,
@@ -4899,12 +4899,6 @@
             "I",
             34,
             27,
-            0.76
-          ],
-          [
-            "K",
-            14,
-            12,
             0.76
           ],
           [
