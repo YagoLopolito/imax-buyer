@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-11T15:23:35.572Z",
+    "at": "2026-12-11T15:33:34.874Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 54676,
-    "requests": 56
+    "durationMs": 27101,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-11T01:40:57.299Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-11T15:23:35.572Z"
+      "lastSeen": "2026-12-11T15:33:34.874Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T15:23:35.572Z"
+      "lastSeen": "2026-12-11T15:33:34.874Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-11T15:23:35.572Z"
+      "lastSeen": "2026-12-11T15:33:34.874Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T15:23:35.572Z"
+      "lastSeen": "2026-12-11T15:33:34.874Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T15:23:35.572Z"
+      "lastSeen": "2026-12-11T15:33:34.874Z"
     }
   },
   "showtimes": {
@@ -1853,7 +1853,7 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-11T13:28:50.289Z",
+        "checkedAt": "2026-12-11T15:33:51.020Z",
         "occupancy": 5,
         "free": 339,
         "total": 358,
@@ -2051,14 +2051,14 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-11T13:28:57.265Z",
-        "occupancy": 41,
-        "free": 211,
+        "checkedAt": "2026-12-11T15:33:57.241Z",
+        "occupancy": 45,
+        "free": 196,
         "total": 358,
         "full": false,
         "best": [
-          "H-9",
-          "H-8"
+          "H-29",
+          "H-28"
         ],
         "fromRow": "F",
         "runs": [
@@ -2093,18 +2093,6 @@
             0.56
           ],
           [
-            "H",
-            9,
-            4,
-            0.6
-          ],
-          [
-            "F",
-            12,
-            9,
-            0.62
-          ],
-          [
             "K",
             21,
             21,
@@ -2112,27 +2100,15 @@
           ],
           [
             "H",
+            7,
+            4,
+            0.65
+          ],
+          [
+            "H",
             32,
             28,
             0.67
-          ],
-          [
-            "F",
-            23,
-            22,
-            0.71
-          ],
-          [
-            "K",
-            24,
-            24,
-            0.76
-          ],
-          [
-            "I",
-            8,
-            4,
-            0.78
           ],
           [
             "K",
@@ -2145,6 +2121,12 @@
             6,
             4,
             0.81
+          ],
+          [
+            "I",
+            6,
+            4,
+            0.82
           ],
           [
             "G",
@@ -2209,8 +2191,8 @@
           [
             "K",
             34,
-            31,
-            1.21
+            33,
+            1.26
           ],
           [
             "M",
@@ -2223,12 +2205,6 @@
             6,
             6,
             1.39
-          ],
-          [
-            "M",
-            30,
-            29,
-            1.54
           ]
         ]
       }
