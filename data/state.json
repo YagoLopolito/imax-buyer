@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-11T21:54:19.292Z",
+    "at": "2026-12-11T22:04:18.829Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 54761,
-    "requests": 56
+    "durationMs": 14959,
+    "requests": 29
   },
-  "lastChangeAt": "2026-12-11T18:43:35.068Z",
+  "lastChangeAt": "2026-12-11T22:04:18.829Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-11T21:54:19.292Z"
+      "lastSeen": "2026-12-11T22:04:18.829Z"
     },
     "6079": {
       "movieId": 6079,
@@ -30,7 +30,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T21:54:19.292Z"
+      "lastSeen": "2026-12-11T22:04:18.829Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-11T21:54:19.292Z"
+      "lastSeen": "2026-12-11T22:04:18.829Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T21:54:19.292Z"
+      "lastSeen": "2026-12-11T22:04:18.829Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +57,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-11T21:54:19.292Z"
+      "lastSeen": "2026-12-11T22:04:18.829Z"
     }
   },
   "showtimes": {
@@ -844,66 +844,6 @@
         "best": [],
         "fromRow": "F",
         "runs": []
-      }
-    },
-    "575702": {
-      "movieId": 6363,
-      "title": "Duna: parte dos (2024)",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-11",
-      "billboardDate": "2026-12-11",
-      "time": "19:00",
-      "lateNight": false,
-      "performanceId": 575702,
-      "showId": "87775A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6363&perf=575702&cinema=18&date=2026-12-11&show=87775A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-11T20:19:30.508Z",
-        "occupancy": 73,
-        "free": 96,
-        "total": 358,
-        "full": false,
-        "best": [
-          "K-7",
-          "K-6"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "F",
-            4,
-            4,
-            0.99
-          ],
-          [
-            "M",
-            18,
-            18,
-            0.99
-          ],
-          [
-            "M",
-            13,
-            13,
-            0.99
-          ],
-          [
-            "K",
-            7,
-            6,
-            1.13
-          ],
-          [
-            "K",
-            33,
-            33,
-            1.23
-          ]
-        ]
       }
     },
     "575703": {
