@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-12T19:17:03.815Z",
+    "at": "2026-12-12T19:22:04.375Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 37386,
-    "requests": 48
+    "durationMs": 28306,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-12T18:47:03.747Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T19:17:03.815Z"
+      "lastSeen": "2026-12-12T19:22:04.375Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-12T19:17:03.815Z"
+      "lastSeen": "2026-12-12T19:22:04.375Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T19:17:03.815Z"
+      "lastSeen": "2026-12-12T19:22:04.375Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T19:17:03.815Z"
+      "lastSeen": "2026-12-12T19:22:04.375Z"
     }
   },
   "showtimes": {
@@ -198,7 +198,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-12T17:17:22.057Z",
+        "checkedAt": "2026-12-12T19:22:27.331Z",
         "occupancy": 90,
         "free": 36,
         "total": 358,
@@ -224,10 +224,10 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-12T17:17:15.214Z",
-        "occupancy": 86,
-        "free": 49,
-        "total": 358,
+        "checkedAt": "2026-12-12T19:22:20.444Z",
+        "occupancy": 87,
+        "free": 48,
+        "total": 357,
         "full": true,
         "best": [],
         "fromRow": "F",
