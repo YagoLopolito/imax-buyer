@@ -1,12 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-12T19:02:04.333Z",
+    "at": "2026-12-12T19:07:04.248Z",
     "ok": true,
-    "warnings": [
-      "\"La Odisea\" figura como IMAX en la home pero la API no tiene funciones"
-    ],
-    "durationMs": 24870,
+    "warnings": [],
+    "durationMs": 25138,
     "requests": 40
   },
   "lastChangeAt": "2026-12-12T18:47:03.747Z",
@@ -23,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T19:02:04.333Z"
+      "lastSeen": "2026-12-12T19:07:04.248Z"
     },
     "6291": {
       "movieId": 6291,
@@ -32,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-12T19:02:04.333Z"
+      "lastSeen": "2026-12-12T19:07:04.248Z"
     },
     "6362": {
       "movieId": 6362,
@@ -41,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T19:02:04.333Z"
+      "lastSeen": "2026-12-12T19:07:04.248Z"
     },
     "6363": {
       "movieId": 6363,
@@ -50,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T19:02:04.333Z"
+      "lastSeen": "2026-12-12T19:07:04.248Z"
     }
   },
   "showtimes": {
@@ -70,7 +68,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-12T17:06:27.979Z",
+        "checkedAt": "2026-12-12T19:07:24.020Z",
         "occupancy": 86,
         "free": 50,
         "total": 358,
@@ -784,7 +782,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-12T17:06:21.292Z",
+        "checkedAt": "2026-12-12T19:07:17.300Z",
         "occupancy": 84,
         "free": 58,
         "total": 358,
