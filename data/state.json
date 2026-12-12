@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-12T18:47:03.747Z",
+    "at": "2026-12-12T19:02:04.333Z",
     "ok": true,
     "warnings": [
       "\"La Odisea\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 11334,
-    "requests": 29
+    "durationMs": 24870,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-12T18:47:03.747Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T18:47:03.747Z"
+      "lastSeen": "2026-12-12T19:02:04.333Z"
     },
     "6291": {
       "movieId": 6291,
@@ -32,7 +32,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-12T18:47:03.747Z"
+      "lastSeen": "2026-12-12T19:02:04.333Z"
     },
     "6362": {
       "movieId": 6362,
@@ -41,7 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T18:47:03.747Z"
+      "lastSeen": "2026-12-12T19:02:04.333Z"
     },
     "6363": {
       "movieId": 6363,
@@ -50,7 +50,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T18:47:03.747Z"
+      "lastSeen": "2026-12-12T19:02:04.333Z"
     }
   },
   "showtimes": {
@@ -862,17 +862,23 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-12T17:01:27.693Z",
-        "occupancy": 59,
-        "free": 145,
+        "checkedAt": "2026-12-12T19:02:16.087Z",
+        "occupancy": 58,
+        "free": 149,
         "total": 358,
         "full": false,
         "best": [
-          "G-30",
-          "G-29"
+          "J-23",
+          "J-22"
         ],
         "fromRow": "F",
         "runs": [
+          [
+            "J",
+            23,
+            22,
+            0.51
+          ],
           [
             "F",
             19,
@@ -941,6 +947,12 @@
           ],
           [
             "K",
+            5,
+            4,
+            1.21
+          ],
+          [
+            "K",
             34,
             34,
             1.28
@@ -970,7 +982,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-12T17:01:34.652Z",
+        "checkedAt": "2026-12-12T19:02:23.164Z",
         "occupancy": 84,
         "free": 56,
         "total": 358,
