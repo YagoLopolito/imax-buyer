@@ -1,28 +1,21 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-12T18:32:03.944Z",
+    "at": "2026-12-12T18:47:03.747Z",
     "ok": true,
-    "warnings": [],
-    "durationMs": 40606,
-    "requests": 52
+    "warnings": [
+      "\"La Odisea\" figura como IMAX en la home pero la API no tiene funciones"
+    ],
+    "durationMs": 11334,
+    "requests": 29
   },
-  "lastChangeAt": "2026-12-12T01:39:45.550Z",
+  "lastChangeAt": "2026-12-12T18:47:03.747Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
     "consecutiveFailures": 0
   },
   "movies": {
-    "5875": {
-      "movieId": 5875,
-      "title": "La Odisea",
-      "poster": "https://static.voyalcine.net/Uploads/i5875.jpg",
-      "presale": false,
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
-      "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-12T18:32:03.944Z"
-    },
     "6079": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -30,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T18:32:03.944Z"
+      "lastSeen": "2026-12-12T18:47:03.747Z"
     },
     "6291": {
       "movieId": 6291,
@@ -39,7 +32,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-12T18:32:03.944Z"
+      "lastSeen": "2026-12-12T18:47:03.747Z"
     },
     "6362": {
       "movieId": 6362,
@@ -48,7 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T18:32:03.944Z"
+      "lastSeen": "2026-12-12T18:47:03.747Z"
     },
     "6363": {
       "movieId": 6363,
@@ -57,7 +50,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-12T18:32:03.944Z"
+      "lastSeen": "2026-12-12T18:47:03.747Z"
     }
   },
   "showtimes": {
@@ -1715,156 +1708,6 @@
             30,
             27,
             1.49
-          ]
-        ]
-      }
-    },
-    "576166": {
-      "movieId": 5875,
-      "title": "La Odisea",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-12",
-      "billboardDate": "2026-12-12",
-      "time": "15:40",
-      "lateNight": false,
-      "performanceId": 576166,
-      "showId": "86868A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=5875&perf=576166&cinema=18&date=2026-12-12&show=86868A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=5875&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-05T11:10:53.149Z",
-      "seats": {
-        "checkedAt": "2026-12-12T18:22:18.269Z",
-        "occupancy": 54,
-        "free": 165,
-        "total": 358,
-        "full": false,
-        "best": [
-          "H-7",
-          "H-6"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            21,
-            21,
-            0.19
-          ],
-          [
-            "G",
-            18,
-            18,
-            0.29
-          ],
-          [
-            "F",
-            14,
-            14,
-            0.47
-          ],
-          [
-            "H",
-            7,
-            4,
-            0.65
-          ],
-          [
-            "F",
-            9,
-            9,
-            0.69
-          ],
-          [
-            "H",
-            32,
-            30,
-            0.71
-          ],
-          [
-            "F",
-            23,
-            23,
-            0.73
-          ],
-          [
-            "I",
-            6,
-            4,
-            0.82
-          ],
-          [
-            "G",
-            30,
-            27,
-            0.83
-          ],
-          [
-            "G",
-            5,
-            4,
-            0.83
-          ],
-          [
-            "I",
-            34,
-            31,
-            0.84
-          ],
-          [
-            "F",
-            6,
-            4,
-            0.95
-          ],
-          [
-            "J",
-            7,
-            4,
-            0.98
-          ],
-          [
-            "F",
-            28,
-            28,
-            1.04
-          ],
-          [
-            "M",
-            11,
-            11,
-            1.08
-          ],
-          [
-            "J",
-            34,
-            34,
-            1.09
-          ],
-          [
-            "K",
-            5,
-            4,
-            1.21
-          ],
-          [
-            "K",
-            34,
-            33,
-            1.26
-          ],
-          [
-            "M",
-            4,
-            4,
-            1.47
-          ],
-          [
-            "M",
-            30,
-            30,
-            1.56
           ]
         ]
       }
