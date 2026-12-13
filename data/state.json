@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T21:00:07.530Z",
+    "at": "2026-12-13T21:05:07.712Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 55931,
-    "requests": 56
+    "durationMs": 36429,
+    "requests": 44
   },
   "lastChangeAt": "2026-12-13T18:25:07.611Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T21:00:07.530Z"
+      "lastSeen": "2026-12-13T21:05:07.712Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T21:00:07.530Z"
+      "lastSeen": "2026-12-13T21:05:07.712Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T21:00:07.530Z"
+      "lastSeen": "2026-12-13T21:05:07.712Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T21:00:07.530Z"
+      "lastSeen": "2026-12-13T21:05:07.712Z"
     }
   },
   "showtimes": {
@@ -4529,14 +4529,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-13T19:00:19.632Z",
-        "occupancy": 31,
-        "free": 248,
+        "checkedAt": "2026-12-13T21:05:25.348Z",
+        "occupancy": 32,
+        "free": 243,
         "total": 358,
         "full": false,
         "best": [
-          "G-23",
-          "G-22"
+          "H-27",
+          "H-26"
         ],
         "fromRow": "F",
         "runs": [
@@ -4554,15 +4554,15 @@
           ],
           [
             "G",
-            24,
-            22,
+            10,
+            10,
             0.5
           ],
           [
             "G",
-            10,
-            10,
-            0.5
+            24,
+            24,
+            0.55
           ],
           [
             "F",
@@ -4575,12 +4575,6 @@
             32,
             26,
             0.62
-          ],
-          [
-            "J",
-            26,
-            26,
-            0.66
           ],
           [
             "F",
@@ -4662,15 +4656,15 @@
           ],
           [
             "M",
-            30,
-            21,
-            1.36
-          ],
-          [
-            "M",
             8,
             4,
             1.39
+          ],
+          [
+            "M",
+            30,
+            23,
+            1.41
           ]
         ]
       }
@@ -4691,9 +4685,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-13T19:00:27.248Z",
-        "occupancy": 55,
-        "free": 162,
+        "checkedAt": "2026-12-13T21:05:32.892Z",
+        "occupancy": 56,
+        "free": 159,
         "total": 358,
         "full": false,
         "best": [
@@ -4770,6 +4764,12 @@
           ],
           [
             "M",
+            20,
+            20,
+            1.08
+          ],
+          [
+            "M",
             5,
             5,
             1.43
@@ -4793,9 +4793,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-13T19:00:32.977Z",
-        "occupancy": 54,
-        "free": 164,
+        "checkedAt": "2026-12-13T21:05:38.433Z",
+        "occupancy": 55,
+        "free": 162,
         "total": 358,
         "full": false,
         "best": [
@@ -4871,16 +4871,16 @@
             0.95
           ],
           [
-            "J",
-            6,
-            4,
-            1.01
-          ],
-          [
             "L",
             22,
             22,
             1.03
+          ],
+          [
+            "J",
+            4,
+            4,
+            1.05
           ]
         ]
       }
