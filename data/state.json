@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T19:10:07.330Z",
+    "at": "2026-12-13T19:15:07.471Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 20635,
+    "durationMs": 24994,
     "requests": 36
   },
   "lastChangeAt": "2026-12-13T18:25:07.611Z",
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:10:07.330Z"
+      "lastSeen": "2026-12-13T19:15:07.471Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T19:10:07.330Z"
+      "lastSeen": "2026-12-13T19:15:07.471Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:10:07.330Z"
+      "lastSeen": "2026-12-13T19:15:07.471Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:10:07.330Z"
+      "lastSeen": "2026-12-13T19:15:07.471Z"
     }
   },
   "showtimes": {
@@ -1840,7 +1840,7 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-13T17:10:20.491Z",
+        "checkedAt": "2026-12-13T19:15:25.014Z",
         "occupancy": 2,
         "free": 351,
         "total": 358,
