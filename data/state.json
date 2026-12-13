@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T05:48:29.941Z",
+    "at": "2026-12-13T05:53:30.321Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 34665,
-    "requests": 48
+    "durationMs": 27919,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-13T01:42:30.088Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T05:48:29.941Z"
+      "lastSeen": "2026-12-13T05:53:30.321Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T05:48:29.941Z"
+      "lastSeen": "2026-12-13T05:53:30.321Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T05:48:29.941Z"
+      "lastSeen": "2026-12-13T05:53:30.321Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T05:48:29.941Z"
+      "lastSeen": "2026-12-13T05:53:30.321Z"
     }
   },
   "showtimes": {
@@ -380,9 +380,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-13T03:52:54.649Z",
+        "checkedAt": "2026-12-13T05:53:52.750Z",
         "occupancy": 93,
-        "free": 26,
+        "free": 24,
         "total": 358,
         "full": true,
         "best": [],
@@ -791,7 +791,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-13T03:52:47.826Z",
+        "checkedAt": "2026-12-13T05:53:45.599Z",
         "occupancy": 93,
         "free": 26,
         "total": 358,
