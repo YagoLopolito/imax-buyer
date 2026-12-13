@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T21:20:49.575Z",
+    "at": "2026-12-13T21:45:49.091Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 27426,
-    "requests": 40
+    "durationMs": 24882,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-13T18:25:07.611Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T21:20:49.575Z"
+      "lastSeen": "2026-12-13T21:45:49.091Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T21:20:49.575Z"
+      "lastSeen": "2026-12-13T21:45:49.091Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T21:20:49.575Z"
+      "lastSeen": "2026-12-13T21:45:49.091Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T21:20:49.575Z"
+      "lastSeen": "2026-12-13T21:45:49.091Z"
     }
   },
   "showtimes": {
@@ -857,21 +857,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-13T19:45:24.872Z",
-        "occupancy": 87,
-        "free": 46,
+        "checkedAt": "2026-12-13T21:46:06.160Z",
+        "occupancy": 89,
+        "free": 41,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
-        "runs": [
-          [
-            "K",
-            18,
-            18,
-            0.54
-          ]
-        ]
+        "runs": []
       }
     },
     "575749": {
