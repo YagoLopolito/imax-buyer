@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T19:55:07.387Z",
+    "at": "2026-12-13T20:00:07.680Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 30000,
-    "requests": 40
+    "durationMs": 25400,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-13T18:25:07.611Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:55:07.387Z"
+      "lastSeen": "2026-12-13T20:00:07.680Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T19:55:07.387Z"
+      "lastSeen": "2026-12-13T20:00:07.680Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:55:07.387Z"
+      "lastSeen": "2026-12-13T20:00:07.680Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:55:07.387Z"
+      "lastSeen": "2026-12-13T20:00:07.680Z"
     }
   },
   "showtimes": {
@@ -900,9 +900,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-13T17:55:21.559Z",
-        "occupancy": 61,
-        "free": 141,
+        "checkedAt": "2026-12-13T20:00:25.482Z",
+        "occupancy": 62,
+        "free": 137,
         "total": 358,
         "full": false,
         "best": [
@@ -982,12 +982,6 @@
             34,
             33,
             1.26
-          ],
-          [
-            "M",
-            7,
-            4,
-            1.41
           ]
         ]
       }
