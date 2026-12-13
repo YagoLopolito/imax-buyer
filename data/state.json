@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T01:22:29.634Z",
+    "at": "2026-12-13T01:27:29.926Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 24438,
-    "requests": 40
+    "durationMs": 17652,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-12T22:12:05.319Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T01:22:29.634Z"
+      "lastSeen": "2026-12-13T01:27:29.926Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T01:22:29.634Z"
+      "lastSeen": "2026-12-13T01:27:29.926Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T01:22:29.634Z"
+      "lastSeen": "2026-12-13T01:27:29.926Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T01:22:29.634Z"
+      "lastSeen": "2026-12-13T01:27:29.926Z"
     }
   },
   "showtimes": {
@@ -890,9 +890,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-12T23:22:46.270Z",
+        "checkedAt": "2026-12-13T01:27:40.260Z",
         "occupancy": 60,
-        "free": 143,
+        "free": 142,
         "total": 358,
         "full": false,
         "best": [
@@ -975,9 +975,9 @@
           ],
           [
             "M",
-            8,
+            7,
             4,
-            1.39
+            1.41
           ]
         ]
       }
