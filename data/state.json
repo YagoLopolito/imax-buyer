@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T00:27:30.388Z",
+    "at": "2026-12-13T00:37:30.367Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 31546,
-    "requests": 44
+    "durationMs": 24727,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-12T22:12:05.319Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T00:27:30.388Z"
+      "lastSeen": "2026-12-13T00:37:30.367Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T00:27:30.388Z"
+      "lastSeen": "2026-12-13T00:37:30.367Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T00:27:30.388Z"
+      "lastSeen": "2026-12-13T00:37:30.367Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T00:27:30.388Z"
+      "lastSeen": "2026-12-13T00:37:30.367Z"
     }
   },
   "showtimes": {
@@ -2023,14 +2023,14 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-12T22:37:19.703Z",
-        "occupancy": 13,
-        "free": 311,
+        "checkedAt": "2026-12-13T00:37:48.608Z",
+        "occupancy": 14,
+        "free": 307,
         "total": 358,
         "full": false,
         "best": [
-          "H-16",
-          "H-15"
+          "H-23",
+          "H-22"
         ],
         "fromRow": "F",
         "runs": [
@@ -2043,14 +2043,26 @@
           [
             "H",
             16,
-            11,
-            0.21
+            16,
+            0.1
           ],
           [
             "I",
             17,
             17,
             0.21
+          ],
+          [
+            "H",
+            13,
+            11,
+            0.28
+          ],
+          [
+            "G",
+            18,
+            18,
+            0.29
           ],
           [
             "H",
@@ -2083,16 +2095,16 @@
             0.4
           ],
           [
-            "G",
-            24,
-            18,
-            0.42
-          ],
-          [
             "F",
             23,
             9,
             0.43
+          ],
+          [
+            "G",
+            24,
+            21,
+            0.48
           ],
           [
             "H",
