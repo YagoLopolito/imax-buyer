@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T19:20:07.730Z",
+    "at": "2026-12-13T19:45:07.000Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 33316,
-    "requests": 40
+    "durationMs": 24949,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-13T18:25:07.611Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:20:07.730Z"
+      "lastSeen": "2026-12-13T19:45:07.000Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T19:20:07.730Z"
+      "lastSeen": "2026-12-13T19:45:07.000Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:20:07.730Z"
+      "lastSeen": "2026-12-13T19:45:07.000Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T19:20:07.730Z"
+      "lastSeen": "2026-12-13T19:45:07.000Z"
     }
   },
   "showtimes": {
@@ -860,14 +860,21 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-13T17:40:20.531Z",
+        "checkedAt": "2026-12-13T19:45:24.872Z",
         "occupancy": 87,
-        "free": 45,
+        "free": 46,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
-        "runs": []
+        "runs": [
+          [
+            "K",
+            18,
+            18,
+            0.54
+          ]
+        ]
       }
     },
     "575749": {
