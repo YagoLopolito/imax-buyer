@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T04:43:29.791Z",
+    "at": "2026-12-13T04:48:30.529Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 18434,
+    "durationMs": 19057,
     "requests": 36
   },
   "lastChangeAt": "2026-12-13T01:42:30.088Z",
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T04:43:29.791Z"
+      "lastSeen": "2026-12-13T04:48:30.529Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T04:43:29.791Z"
+      "lastSeen": "2026-12-13T04:48:30.529Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T04:43:29.791Z"
+      "lastSeen": "2026-12-13T04:48:30.529Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T04:43:29.791Z"
+      "lastSeen": "2026-12-13T04:48:30.529Z"
     }
   },
   "showtimes": {
@@ -2009,9 +2009,9 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-13T02:47:43.173Z",
-        "occupancy": 1,
-        "free": 355,
+        "checkedAt": "2026-12-13T04:48:42.866Z",
+        "occupancy": 2,
+        "free": 351,
         "total": 358,
         "full": false,
         "best": [
@@ -2057,12 +2057,6 @@
             0.43
           ],
           [
-            "K",
-            26,
-            12,
-            0.54
-          ],
-          [
             "H",
             10,
             4,
@@ -2081,10 +2075,22 @@
             0.71
           ],
           [
+            "K",
+            16,
+            12,
+            0.71
+          ],
+          [
             "L",
             22,
             8,
             0.72
+          ],
+          [
+            "K",
+            26,
+            21,
+            0.73
           ],
           [
             "G",
