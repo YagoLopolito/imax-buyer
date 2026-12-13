@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-13T00:37:30.367Z",
+    "at": "2026-12-13T00:42:29.774Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 24727,
-    "requests": 36
+    "durationMs": 26118,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-12T22:12:05.319Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T00:37:30.367Z"
+      "lastSeen": "2026-12-13T00:42:29.774Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-13T00:37:30.367Z"
+      "lastSeen": "2026-12-13T00:42:29.774Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T00:37:30.367Z"
+      "lastSeen": "2026-12-13T00:42:29.774Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-13T00:37:30.367Z"
+      "lastSeen": "2026-12-13T00:42:29.774Z"
     }
   },
   "showtimes": {
@@ -1603,7 +1603,7 @@
       "onSale": true,
       "firstSeen": "2026-12-04T16:48:23.352Z",
       "seats": {
-        "checkedAt": "2026-12-12T22:42:29.420Z",
+        "checkedAt": "2026-12-13T00:42:50.554Z",
         "occupancy": 22,
         "free": 279,
         "total": 358,
@@ -2263,7 +2263,7 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-12T22:42:23.227Z",
+        "checkedAt": "2026-12-13T00:42:43.993Z",
         "occupancy": 1,
         "free": 355,
         "total": 358,
