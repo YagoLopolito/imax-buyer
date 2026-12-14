@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T12:22:32.658Z",
+    "at": "2026-12-14T12:27:32.139Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 25979,
-    "requests": 40
+    "durationMs": 18605,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-14T01:40:49.152Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T12:22:32.658Z"
+      "lastSeen": "2026-12-14T12:27:32.139Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-14T12:22:32.658Z"
+      "lastSeen": "2026-12-14T12:27:32.139Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T12:22:32.658Z"
+      "lastSeen": "2026-12-14T12:27:32.139Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T12:22:32.658Z"
+      "lastSeen": "2026-12-14T12:27:32.139Z"
     }
   },
   "showtimes": {
@@ -850,9 +850,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T10:22:44.026Z",
+        "checkedAt": "2026-12-14T12:27:44.841Z",
         "occupancy": 63,
-        "free": 134,
+        "free": 132,
         "total": 358,
         "full": false,
         "best": [
@@ -861,12 +861,6 @@
         ],
         "fromRow": "F",
         "runs": [
-          [
-            "K",
-            19,
-            19,
-            0.54
-          ],
           [
             "H",
             4,
@@ -905,9 +899,9 @@
           ],
           [
             "F",
-            6,
+            5,
             4,
-            0.95
+            0.97
           ],
           [
             "F",
