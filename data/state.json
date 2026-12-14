@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T20:48:59.688Z",
+    "at": "2026-12-14T20:54:00.087Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 31061,
+    "durationMs": 39057,
     "requests": 43
   },
   "lastChangeAt": "2026-12-14T18:23:00.016Z",
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T20:48:59.688Z"
+      "lastSeen": "2026-12-14T20:54:00.087Z"
     },
     "6362": {
       "movieId": 6362,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T20:48:59.688Z"
+      "lastSeen": "2026-12-14T20:54:00.087Z"
     },
     "6363": {
       "movieId": 6363,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T20:48:59.688Z"
+      "lastSeen": "2026-12-14T20:54:00.087Z"
     }
   },
   "showtimes": {
@@ -267,7 +267,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T18:53:18.136Z",
+        "checkedAt": "2026-12-14T20:54:20.577Z",
         "occupancy": 92,
         "free": 30,
         "total": 358,
@@ -293,7 +293,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T18:53:30.296Z",
+        "checkedAt": "2026-12-14T20:54:33.344Z",
         "occupancy": 83,
         "free": 60,
         "total": 358,
@@ -1021,10 +1021,10 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T18:53:24.997Z",
+        "checkedAt": "2026-12-14T20:54:27.829Z",
         "occupancy": 61,
-        "free": 139,
-        "total": 358,
+        "free": 138,
+        "total": 357,
         "full": false,
         "best": [
           "G-5",
@@ -1097,12 +1097,6 @@
             5,
             4,
             1.21
-          ],
-          [
-            "M",
-            25,
-            25,
-            1.34
           ]
         ]
       }
