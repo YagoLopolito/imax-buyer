@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T18:58:00.220Z",
+    "at": "2026-12-14T19:03:00.570Z",
     "ok": true,
     "warnings": [
       "\"Los Juegos del Hambre: amanecer en la cosecha\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 36247,
-    "requests": 48
+    "durationMs": 34844,
+    "requests": 44
   },
   "lastChangeAt": "2026-12-14T18:23:00.016Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:58:00.220Z"
+      "lastSeen": "2026-12-14T19:03:00.570Z"
     },
     "6362": {
       "movieId": 6362,
@@ -32,7 +32,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:58:00.220Z"
+      "lastSeen": "2026-12-14T19:03:00.570Z"
     },
     "6363": {
       "movieId": 6363,
@@ -41,7 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:58:00.220Z"
+      "lastSeen": "2026-12-14T19:03:00.570Z"
     }
   },
   "showtimes": {
@@ -399,9 +399,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:58:13.371Z",
-        "occupancy": 95,
-        "free": 17,
+        "checkedAt": "2026-12-14T19:03:17.821Z",
+        "occupancy": 96,
+        "free": 16,
         "total": 358,
         "full": true,
         "best": [],
@@ -432,23 +432,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:58:19.378Z",
-        "occupancy": 92,
-        "free": 30,
+        "checkedAt": "2026-12-14T19:03:24.744Z",
+        "occupancy": 93,
+        "free": 25,
         "total": 358,
-        "full": false,
-        "best": [
-          "H-29",
-          "H-28"
-        ],
+        "full": true,
+        "best": [],
         "fromRow": "F",
         "runs": [
-          [
-            "H",
-            29,
-            28,
-            0.6
-          ],
           [
             "K",
             8,
@@ -819,7 +810,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:58:23.745Z",
+        "checkedAt": "2026-12-14T19:03:30.105Z",
         "occupancy": 94,
         "free": 21,
         "total": 358,
