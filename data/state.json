@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T18:23:00.016Z",
+    "at": "2026-12-14T18:28:00.332Z",
     "ok": true,
     "warnings": [
       "\"Los Juegos del Hambre: amanecer en la cosecha\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 11743,
-    "requests": 29
+    "durationMs": 26325,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-14T18:23:00.016Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:23:00.016Z"
+      "lastSeen": "2026-12-14T18:28:00.332Z"
     },
     "6362": {
       "movieId": 6362,
@@ -32,7 +32,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:23:00.016Z"
+      "lastSeen": "2026-12-14T18:28:00.332Z"
     },
     "6363": {
       "movieId": 6363,
@@ -41,7 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:23:00.016Z"
+      "lastSeen": "2026-12-14T18:28:00.332Z"
     }
   },
   "showtimes": {
@@ -61,7 +61,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:23:28.725Z",
+        "checkedAt": "2026-12-14T18:28:21.145Z",
         "occupancy": 86,
         "free": 49,
         "total": 358,
@@ -767,7 +767,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:23:21.966Z",
+        "checkedAt": "2026-12-14T18:28:13.711Z",
         "occupancy": 85,
         "free": 54,
         "total": 358,
