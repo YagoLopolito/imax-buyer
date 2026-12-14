@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T04:36:40.290Z",
+    "at": "2026-12-14T04:41:40.102Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 35838,
-    "requests": 48
+    "durationMs": 22745,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-14T01:40:49.152Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T04:36:40.290Z"
+      "lastSeen": "2026-12-14T04:41:40.102Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-14T04:36:40.290Z"
+      "lastSeen": "2026-12-14T04:41:40.102Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T04:36:40.290Z"
+      "lastSeen": "2026-12-14T04:41:40.102Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T04:36:40.290Z"
+      "lastSeen": "2026-12-14T04:41:40.102Z"
     }
   },
   "showtimes": {
@@ -498,7 +498,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T02:41:07.956Z",
+        "checkedAt": "2026-12-14T04:41:50.950Z",
         "occupancy": 93,
         "free": 25,
         "total": 358,
@@ -524,7 +524,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T02:41:15.492Z",
+        "checkedAt": "2026-12-14T04:41:57.543Z",
         "occupancy": 89,
         "free": 39,
         "total": 358,
