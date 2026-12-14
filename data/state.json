@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T18:43:00.024Z",
+    "at": "2026-12-14T18:47:59.819Z",
     "ok": true,
     "warnings": [
       "\"Los Juegos del Hambre: amanecer en la cosecha\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 41682,
+    "durationMs": 34653,
     "requests": 44
   },
   "lastChangeAt": "2026-12-14T18:23:00.016Z",
@@ -23,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:43:00.024Z"
+      "lastSeen": "2026-12-14T18:47:59.819Z"
     },
     "6362": {
       "movieId": 6362,
@@ -32,7 +32,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:43:00.024Z"
+      "lastSeen": "2026-12-14T18:47:59.819Z"
     },
     "6363": {
       "movieId": 6363,
@@ -41,7 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:43:00.024Z"
+      "lastSeen": "2026-12-14T18:47:59.819Z"
     }
   },
   "showtimes": {
@@ -191,7 +191,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:43:25.841Z",
+        "checkedAt": "2026-12-14T18:48:23.749Z",
         "occupancy": 91,
         "free": 34,
         "total": 358,
@@ -217,7 +217,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:43:19.459Z",
+        "checkedAt": "2026-12-14T18:48:16.818Z",
         "occupancy": 87,
         "free": 48,
         "total": 358,
@@ -243,9 +243,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:43:30.471Z",
+        "checkedAt": "2026-12-14T18:48:29.106Z",
         "occupancy": 94,
-        "free": 23,
+        "free": 21,
         "total": 358,
         "full": true,
         "best": [],
