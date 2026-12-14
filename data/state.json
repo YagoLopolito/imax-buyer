@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T18:53:00.572Z",
+    "at": "2026-12-14T18:58:00.220Z",
     "ok": true,
     "warnings": [
       "\"Los Juegos del Hambre: amanecer en la cosecha\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 35096,
-    "requests": 44
+    "durationMs": 36247,
+    "requests": 48
   },
   "lastChangeAt": "2026-12-14T18:23:00.016Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:53:00.572Z"
+      "lastSeen": "2026-12-14T18:58:00.220Z"
     },
     "6362": {
       "movieId": 6362,
@@ -32,7 +32,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:53:00.572Z"
+      "lastSeen": "2026-12-14T18:58:00.220Z"
     },
     "6363": {
       "movieId": 6363,
@@ -41,7 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:53:00.572Z"
+      "lastSeen": "2026-12-14T18:58:00.220Z"
     }
   },
   "showtimes": {
@@ -321,7 +321,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:53:13.886Z",
+        "checkedAt": "2026-12-14T18:58:13.588Z",
         "occupancy": 94,
         "free": 21,
         "total": 356,
@@ -347,7 +347,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:53:19.899Z",
+        "checkedAt": "2026-12-14T18:58:20.503Z",
         "occupancy": 96,
         "free": 16,
         "total": 358,
@@ -373,9 +373,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:53:28.799Z",
+        "checkedAt": "2026-12-14T18:58:31.084Z",
         "occupancy": 94,
-        "free": 22,
+        "free": 20,
         "total": 358,
         "full": true,
         "best": [],
@@ -793,7 +793,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:53:24.338Z",
+        "checkedAt": "2026-12-14T18:58:25.764Z",
         "occupancy": 93,
         "free": 24,
         "total": 358,
