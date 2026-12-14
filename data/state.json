@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T22:14:00.413Z",
+    "at": "2026-12-14T22:34:01.459Z",
     "ok": true,
     "warnings": [
       "\"Duna (2021)\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 19829,
-    "requests": 28
+    "durationMs": 34475,
+    "requests": 39
   },
   "lastChangeAt": "2026-12-14T22:14:00.413Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T22:14:00.413Z"
+      "lastSeen": "2026-12-14T22:34:01.459Z"
     },
     "6363": {
       "movieId": 6363,
@@ -32,7 +32,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T22:14:00.413Z"
+      "lastSeen": "2026-12-14T22:34:01.459Z"
     }
   },
   "showtimes": {
@@ -52,7 +52,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T20:29:22.654Z",
+        "checkedAt": "2026-12-14T22:34:30.469Z",
         "occupancy": 86,
         "free": 49,
         "total": 358,
@@ -759,14 +759,21 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T20:29:16.417Z",
+        "checkedAt": "2026-12-14T22:34:23.217Z",
         "occupancy": 85,
-        "free": 54,
+        "free": 55,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
-        "runs": []
+        "runs": [
+          [
+            "G",
+            13,
+            13,
+            0.37
+          ]
+        ]
       }
     },
     "575254": {
