@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T05:31:40.308Z",
+    "at": "2026-12-14T05:36:40.605Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 17066,
-    "requests": 36
+    "durationMs": 24134,
+    "requests": 40
   },
   "lastChangeAt": "2026-12-14T01:40:49.152Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T05:31:40.308Z"
+      "lastSeen": "2026-12-14T05:36:40.605Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-14T05:31:40.308Z"
+      "lastSeen": "2026-12-14T05:36:40.605Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T05:31:40.308Z"
+      "lastSeen": "2026-12-14T05:36:40.605Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T05:31:40.308Z"
+      "lastSeen": "2026-12-14T05:36:40.605Z"
     }
   },
   "showtimes": {
@@ -1683,7 +1683,7 @@
       "onSale": true,
       "firstSeen": "2026-12-04T16:58:22.793Z",
       "seats": {
-        "checkedAt": "2026-12-14T03:31:50.760Z",
+        "checkedAt": "2026-12-14T05:36:53.396Z",
         "occupancy": 18,
         "free": 292,
         "total": 358,
@@ -1935,9 +1935,9 @@
       "onSale": true,
       "firstSeen": "2026-12-04T17:03:22.946Z",
       "seats": {
-        "checkedAt": "2026-12-14T03:31:57.012Z",
+        "checkedAt": "2026-12-14T05:36:59.840Z",
         "occupancy": 50,
-        "free": 180,
+        "free": 178,
         "total": 358,
         "full": false,
         "best": [
@@ -1978,12 +1978,6 @@
           ],
           [
             "I",
-            34,
-            31,
-            0.84
-          ],
-          [
-            "I",
             5,
             4,
             0.84
@@ -1993,6 +1987,12 @@
             30,
             28,
             0.85
+          ],
+          [
+            "I",
+            34,
+            33,
+            0.89
           ],
           [
             "F",
