@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T23:19:01.450Z",
+    "at": "2026-12-14T23:24:01.484Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 31603,
-    "requests": 42
+    "durationMs": 44250,
+    "requests": 46
   },
   "lastChangeAt": "2026-12-14T22:14:00.413Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T23:19:01.450Z"
+      "lastSeen": "2026-12-14T23:24:01.484Z"
     },
     "6363": {
       "movieId": 6363,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T23:19:01.450Z"
+      "lastSeen": "2026-12-14T23:24:01.484Z"
     }
   },
   "showtimes": {
@@ -584,7 +584,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T21:19:22.858Z",
+        "checkedAt": "2026-12-14T23:24:29.359Z",
         "occupancy": 78,
         "free": 80,
         "total": 358,
@@ -610,7 +610,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T21:19:28.544Z",
+        "checkedAt": "2026-12-14T23:24:34.929Z",
         "occupancy": 89,
         "free": 38,
         "total": 356,
@@ -636,7 +636,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T21:19:34.118Z",
+        "checkedAt": "2026-12-14T23:24:40.316Z",
         "occupancy": 89,
         "free": 41,
         "total": 358,
@@ -1192,9 +1192,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T21:19:14.923Z",
-        "occupancy": 47,
-        "free": 189,
+        "checkedAt": "2026-12-14T23:24:21.949Z",
+        "occupancy": 48,
+        "free": 187,
         "total": 358,
         "full": false,
         "best": [
@@ -1222,16 +1222,16 @@
             0.69
           ],
           [
-            "I",
-            9,
-            4,
-            0.76
-          ],
-          [
             "G",
             7,
             4,
             0.79
+          ],
+          [
+            "I",
+            7,
+            4,
+            0.8
           ],
           [
             "G",
