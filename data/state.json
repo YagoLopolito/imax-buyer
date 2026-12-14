@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T17:43:00.007Z",
+    "at": "2026-12-14T17:53:00.162Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 37521,
-    "requests": 44
+    "durationMs": 20761,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-14T01:40:49.152Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T17:43:00.007Z"
+      "lastSeen": "2026-12-14T17:53:00.162Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-14T17:43:00.007Z"
+      "lastSeen": "2026-12-14T17:53:00.162Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T17:43:00.007Z"
+      "lastSeen": "2026-12-14T17:53:00.162Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T17:43:00.007Z"
+      "lastSeen": "2026-12-14T17:53:00.162Z"
     }
   },
   "showtimes": {
@@ -1488,9 +1488,9 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-14T15:48:23.678Z",
+        "checkedAt": "2026-12-14T17:53:14.670Z",
         "occupancy": 3,
-        "free": 347,
+        "free": 346,
         "total": 358,
         "full": false,
         "best": [
@@ -1591,7 +1591,7 @@
           ],
           [
             "L",
-            22,
+            14,
             11,
             0.79
           ],
@@ -1599,6 +1599,12 @@
             "J",
             11,
             4,
+            0.9
+          ],
+          [
+            "L",
+            22,
+            16,
             0.9
           ],
           [
