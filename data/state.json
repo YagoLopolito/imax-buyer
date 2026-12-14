@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T10:17:32.255Z",
+    "at": "2026-12-14T10:22:32.626Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 21419,
-    "requests": 40
+    "durationMs": 17299,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-14T01:40:49.152Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T10:17:32.255Z"
+      "lastSeen": "2026-12-14T10:22:32.626Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-14T10:17:32.255Z"
+      "lastSeen": "2026-12-14T10:22:32.626Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T10:17:32.255Z"
+      "lastSeen": "2026-12-14T10:22:32.626Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T10:17:32.255Z"
+      "lastSeen": "2026-12-14T10:22:32.626Z"
     }
   },
   "showtimes": {
@@ -850,9 +850,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T08:21:51.962Z",
+        "checkedAt": "2026-12-14T10:22:44.026Z",
         "occupancy": 63,
-        "free": 133,
+        "free": 134,
         "total": 358,
         "full": false,
         "best": [
@@ -861,6 +861,12 @@
         ],
         "fromRow": "F",
         "runs": [
+          [
+            "K",
+            19,
+            19,
+            0.54
+          ],
           [
             "H",
             4,
