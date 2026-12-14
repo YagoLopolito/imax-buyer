@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T18:38:00.248Z",
+    "at": "2026-12-14T18:43:00.024Z",
     "ok": true,
     "warnings": [
       "\"Los Juegos del Hambre: amanecer en la cosecha\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 21594,
-    "requests": 36
+    "durationMs": 41682,
+    "requests": 44
   },
   "lastChangeAt": "2026-12-14T18:23:00.016Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:38:00.248Z"
+      "lastSeen": "2026-12-14T18:43:00.024Z"
     },
     "6362": {
       "movieId": 6362,
@@ -32,7 +32,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:38:00.248Z"
+      "lastSeen": "2026-12-14T18:43:00.024Z"
     },
     "6363": {
       "movieId": 6363,
@@ -41,7 +41,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T18:38:00.248Z"
+      "lastSeen": "2026-12-14T18:43:00.024Z"
     }
   },
   "showtimes": {
@@ -139,9 +139,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:38:12.660Z",
+        "checkedAt": "2026-12-14T18:43:22.770Z",
         "occupancy": 84,
-        "free": 58,
+        "free": 56,
         "total": 358,
         "full": true,
         "best": [],
@@ -165,7 +165,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:38:19.966Z",
+        "checkedAt": "2026-12-14T18:43:30.031Z",
         "occupancy": 99,
         "free": 4,
         "total": 358,
@@ -923,7 +923,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T16:38:25.628Z",
+        "checkedAt": "2026-12-14T18:43:35.894Z",
         "occupancy": 61,
         "free": 140,
         "total": 358,
