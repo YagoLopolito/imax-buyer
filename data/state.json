@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-14T13:32:31.941Z",
+    "at": "2026-12-14T13:47:31.757Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 45131,
-    "requests": 52
+    "durationMs": 25160,
+    "requests": 36
   },
   "lastChangeAt": "2026-12-14T01:40:49.152Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T13:32:31.941Z"
+      "lastSeen": "2026-12-14T13:47:31.757Z"
     },
     "6291": {
       "movieId": 6291,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291&house_id=3250",
       "firstSeen": "2026-12-05T11:10:53.149Z",
-      "lastSeen": "2026-12-14T13:32:31.941Z"
+      "lastSeen": "2026-12-14T13:47:31.757Z"
     },
     "6362": {
       "movieId": 6362,
@@ -39,7 +39,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T13:32:31.941Z"
+      "lastSeen": "2026-12-14T13:47:31.757Z"
     },
     "6363": {
       "movieId": 6363,
@@ -48,7 +48,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-14T13:32:31.941Z"
+      "lastSeen": "2026-12-14T13:47:31.757Z"
     }
   },
   "showtimes": {
@@ -1516,22 +1516,28 @@
       "onSale": true,
       "firstSeen": "2026-12-05T11:10:53.149Z",
       "seats": {
-        "checkedAt": "2026-12-14T11:42:52.253Z",
+        "checkedAt": "2026-12-14T13:47:50.089Z",
         "occupancy": 3,
-        "free": 349,
+        "free": 347,
         "total": 358,
         "full": false,
         "best": [
-          "H-18",
-          "H-17"
+          "H-20",
+          "H-19"
         ],
         "fromRow": "F",
         "runs": [
           [
             "H",
-            25,
+            16,
             11,
-            0.06
+            0.21
+          ],
+          [
+            "H",
+            25,
+            19,
+            0.23
           ],
           [
             "G",
