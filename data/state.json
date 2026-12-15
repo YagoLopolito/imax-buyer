@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-15T01:04:01.524Z",
+    "at": "2026-12-15T01:09:01.197Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 32329,
-    "requests": 42
+    "durationMs": 40915,
+    "requests": 46
   },
   "lastChangeAt": "2026-12-14T22:14:00.413Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-15T01:04:01.524Z"
+      "lastSeen": "2026-12-15T01:09:01.197Z"
     },
     "6363": {
       "movieId": 6363,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-15T01:04:01.524Z"
+      "lastSeen": "2026-12-15T01:09:01.197Z"
     }
   },
   "showtimes": {
@@ -310,7 +310,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T23:04:21.972Z",
+        "checkedAt": "2026-12-15T01:09:17.656Z",
         "occupancy": 94,
         "free": 21,
         "total": 356,
@@ -336,7 +336,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T23:04:28.187Z",
+        "checkedAt": "2026-12-15T01:09:25.207Z",
         "occupancy": 96,
         "free": 16,
         "total": 358,
@@ -362,7 +362,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T23:04:37.076Z",
+        "checkedAt": "2026-12-15T01:09:36.419Z",
         "occupancy": 94,
         "free": 20,
         "total": 358,
@@ -783,14 +783,24 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T23:04:32.582Z",
+        "checkedAt": "2026-12-15T01:09:30.871Z",
         "occupancy": 93,
-        "free": 24,
+        "free": 26,
         "total": 358,
-        "full": true,
-        "best": [],
+        "full": false,
+        "best": [
+          "M-18",
+          "M-17"
+        ],
         "fromRow": "F",
-        "runs": []
+        "runs": [
+          [
+            "M",
+            18,
+            17,
+            0.97
+          ]
+        ]
       }
     },
     "575255": {
