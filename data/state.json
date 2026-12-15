@@ -1,15 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-15T03:30:01.860Z",
+    "at": "2026-12-15T03:35:01.805Z",
     "ok": true,
-    "warnings": [
-      "tree 6291 falló: Falló tras 4 intentos: The operation was aborted due to timeout",
-      "tree 6383 falló: Falló tras 4 intentos: The operation was aborted due to timeout",
-      "tree 6384 falló: Falló tras 4 intentos: The operation was aborted due to timeout"
-    ],
-    "durationMs": 274886,
-    "requests": 45
+    "warnings": [],
+    "durationMs": 59821,
+    "requests": 41
   },
   "lastChangeAt": "2026-12-15T01:40:02.575Z",
   "monitor": {
@@ -25,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-15T03:30:01.860Z"
+      "lastSeen": "2026-12-15T03:35:01.805Z"
     }
   },
   "showtimes": {
@@ -660,7 +656,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-15T01:30:24.220Z",
+        "checkedAt": "2026-12-15T03:35:52.546Z",
         "occupancy": 79,
         "free": 74,
         "total": 358,
@@ -686,7 +682,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-15T01:30:28.802Z",
+        "checkedAt": "2026-12-15T03:35:56.988Z",
         "occupancy": 90,
         "free": 35,
         "total": 358,
@@ -1291,14 +1287,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-15T01:30:18.046Z",
+        "checkedAt": "2026-12-15T03:35:46.511Z",
         "occupancy": 55,
-        "free": 162,
+        "free": 161,
         "total": 358,
         "full": false,
         "best": [
-          "H-31",
-          "H-30"
+          "H-5",
+          "H-4"
         ],
         "fromRow": "F",
         "runs": [
@@ -1323,8 +1319,8 @@
           [
             "H",
             32,
-            30,
-            0.71
+            31,
+            0.73
           ],
           [
             "G",
