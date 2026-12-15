@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-15T05:55:01.886Z",
+    "at": "2026-12-15T06:00:01.831Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 35876,
-    "requests": 45
+    "durationMs": 35920,
+    "requests": 41
   },
   "lastChangeAt": "2026-12-15T01:40:02.575Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-15T05:55:01.886Z"
+      "lastSeen": "2026-12-15T06:00:01.831Z"
     }
   },
   "showtimes": {
@@ -2694,14 +2694,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-15T03:55:13.850Z",
-        "occupancy": 44,
-        "free": 202,
+        "checkedAt": "2026-12-15T06:00:20.362Z",
+        "occupancy": 45,
+        "free": 198,
         "total": 358,
         "full": false,
         "best": [
-          "H-10",
-          "H-9"
+          "H-8",
+          "H-7"
         ],
         "fromRow": "F",
         "runs": [
@@ -2731,15 +2731,9 @@
           ],
           [
             "H",
-            10,
+            8,
             4,
-            0.58
-          ],
-          [
-            "F",
-            11,
-            9,
-            0.65
+            0.62
           ],
           [
             "H",
@@ -2752,6 +2746,12 @@
             25,
             25,
             0.68
+          ],
+          [
+            "F",
+            9,
+            9,
+            0.69
           ],
           [
             "G",
@@ -2850,10 +2850,10 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-15T03:55:20.893Z",
-        "occupancy": 63,
+        "checkedAt": "2026-12-15T06:00:27.226Z",
+        "occupancy": 64,
         "free": 130,
-        "total": 356,
+        "total": 358,
         "full": false,
         "best": [
           "H-32",
@@ -2862,10 +2862,10 @@
         "fromRow": "F",
         "runs": [
           [
-            "G",
-            24,
-            24,
-            0.55
+            "I",
+            26,
+            26,
+            0.47
           ],
           [
             "J",
@@ -2940,7 +2940,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-15T03:55:26.306Z",
+        "checkedAt": "2026-12-15T06:00:32.489Z",
         "occupancy": 56,
         "free": 157,
         "total": 358,
