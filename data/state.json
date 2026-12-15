@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-15T01:45:02.244Z",
+    "at": "2026-12-15T01:50:01.680Z",
     "ok": true,
     "warnings": [
       "\"Duna: parte dos (2024)\" figura como IMAX en la home pero la API no tiene funciones"
     ],
-    "durationMs": 36116,
-    "requests": 46
+    "durationMs": 30482,
+    "requests": 42
   },
   "lastChangeAt": "2026-12-15T01:40:02.575Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-15T01:45:02.244Z"
+      "lastSeen": "2026-12-15T01:50:01.680Z"
     }
   },
   "showtimes": {
@@ -2761,9 +2761,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-14T23:49:17.612Z",
-        "occupancy": 42,
-        "free": 208,
+        "checkedAt": "2026-12-15T01:50:16.447Z",
+        "occupancy": 44,
+        "free": 202,
         "total": 358,
         "full": false,
         "best": [
@@ -2807,12 +2807,6 @@
             11,
             9,
             0.65
-          ],
-          [
-            "F",
-            23,
-            20,
-            0.67
           ],
           [
             "H",
@@ -2894,9 +2888,9 @@
           ],
           [
             "M",
-            8,
+            6,
             4,
-            1.39
+            1.43
           ],
           [
             "M",
@@ -2923,7 +2917,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-14T23:49:24.819Z",
+        "checkedAt": "2026-12-15T01:50:22.770Z",
         "occupancy": 61,
         "free": 139,
         "total": 358,
@@ -3043,14 +3037,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-14T23:49:30.374Z",
-        "occupancy": 55,
-        "free": 161,
+        "checkedAt": "2026-12-15T01:50:27.479Z",
+        "occupancy": 56,
+        "free": 159,
         "total": 358,
         "full": false,
         "best": [
-          "H-31",
-          "H-30"
+          "H-5",
+          "H-4"
         ],
         "fromRow": "F",
         "runs": [
@@ -3105,8 +3099,8 @@
           [
             "H",
             32,
-            30,
-            0.71
+            32,
+            0.75
           ],
           [
             "G",
