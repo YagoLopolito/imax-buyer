@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-15T01:20:01.810Z",
+    "at": "2026-12-15T01:25:02.248Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 36397,
-    "requests": 42
+    "durationMs": 36412,
+    "requests": 46
   },
   "lastChangeAt": "2026-12-14T22:14:00.413Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-15T01:20:01.810Z"
+      "lastSeen": "2026-12-15T01:25:02.248Z"
     },
     "6363": {
       "movieId": 6363,
@@ -30,7 +30,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-15T01:20:01.810Z"
+      "lastSeen": "2026-12-15T01:25:02.248Z"
     }
   },
   "showtimes": {
@@ -590,7 +590,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T23:24:29.359Z",
+        "checkedAt": "2026-12-15T01:25:22.507Z",
         "occupancy": 78,
         "free": 80,
         "total": 358,
@@ -616,7 +616,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T23:24:34.929Z",
+        "checkedAt": "2026-12-15T01:25:28.023Z",
         "occupancy": 89,
         "free": 38,
         "total": 356,
@@ -642,7 +642,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T23:24:40.316Z",
+        "checkedAt": "2026-12-15T01:25:33.320Z",
         "occupancy": 89,
         "free": 41,
         "total": 358,
@@ -1211,14 +1211,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-14T23:24:21.949Z",
+        "checkedAt": "2026-12-15T01:25:15.509Z",
         "occupancy": 48,
-        "free": 187,
+        "free": 185,
         "total": 358,
         "full": false,
         "best": [
-          "H-29",
-          "H-28"
+          "H-7",
+          "H-6"
         ],
         "fromRow": "F",
         "runs": [
@@ -1229,16 +1229,16 @@
             0.65
           ],
           [
-            "H",
-            32,
-            28,
-            0.67
-          ],
-          [
             "F",
             9,
             9,
             0.69
+          ],
+          [
+            "H",
+            32,
+            30,
+            0.71
           ],
           [
             "G",
