@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-15T03:35:01.805Z",
+    "at": "2026-12-15T03:40:01.681Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 59821,
-    "requests": 41
+    "durationMs": 30467,
+    "requests": 45
   },
   "lastChangeAt": "2026-12-15T01:40:02.575Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-15T03:35:01.805Z"
+      "lastSeen": "2026-12-15T03:40:01.681Z"
     }
   },
   "showtimes": {
@@ -708,7 +708,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-15T01:35:14.604Z",
+        "checkedAt": "2026-12-15T03:40:12.179Z",
         "occupancy": 87,
         "free": 46,
         "total": 356,
@@ -1395,7 +1395,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-15T01:35:21.548Z",
+        "checkedAt": "2026-12-15T03:40:18.286Z",
         "occupancy": 62,
         "free": 135,
         "total": 358,
@@ -1497,14 +1497,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-15T01:35:26.369Z",
-        "occupancy": 62,
-        "free": 135,
+        "checkedAt": "2026-12-15T03:40:22.755Z",
+        "occupancy": 63,
+        "free": 133,
         "total": 358,
         "full": false,
         "best": [
-          "H-5",
-          "H-4"
+          "G-5",
+          "G-4"
         ],
         "fromRow": "F",
         "runs": [
@@ -1519,12 +1519,6 @@
             24,
             24,
             0.55
-          ],
-          [
-            "H",
-            5,
-            4,
-            0.69
           ],
           [
             "H",
@@ -1605,7 +1599,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-15T01:35:31.119Z",
+        "checkedAt": "2026-12-15T03:40:27.236Z",
         "occupancy": 59,
         "free": 146,
         "total": 358,
