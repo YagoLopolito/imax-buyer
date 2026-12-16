@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-16T15:03:06.424Z",
+    "at": "2026-12-16T15:48:05.987Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 5446,
-    "requests": 11
+    "durationMs": 22280,
+    "requests": 26
   },
-  "lastChangeAt": "2026-12-16T01:42:11.950Z",
+  "lastChangeAt": "2026-12-16T15:48:05.987Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": true,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-16T15:03:06.424Z"
+      "lastSeen": "2026-12-16T15:48:05.987Z"
     }
   },
   "showtimes": {
@@ -308,7 +308,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-16T13:43:12.358Z",
+        "checkedAt": "2026-12-16T15:48:11.486Z",
         "occupancy": 97,
         "free": 10,
         "total": 358,
@@ -334,9 +334,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-16T13:43:18.994Z",
-        "occupancy": 94,
-        "free": 20,
+        "checkedAt": "2026-12-16T15:48:18.032Z",
+        "occupancy": 95,
+        "free": 19,
         "total": 358,
         "full": true,
         "best": [],
@@ -679,7 +679,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-16T13:43:24.090Z",
+        "checkedAt": "2026-12-16T15:48:23.132Z",
         "occupancy": 94,
         "free": 21,
         "total": 358,
@@ -687,60 +687,6 @@
         "best": [],
         "fromRow": "F",
         "runs": []
-      }
-    },
-    "575749": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-16",
-      "billboardDate": "2026-12-16",
-      "time": "12:45",
-      "lateNight": false,
-      "performanceId": 575749,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=575749&cinema=18&date=2026-12-16&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-16T13:59:19.843Z",
-        "occupancy": 73,
-        "free": 98,
-        "total": 358,
-        "full": false,
-        "best": [
-          "G-5",
-          "G-4"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            4,
-            4,
-            0.71
-          ],
-          [
-            "G",
-            5,
-            4,
-            0.83
-          ],
-          [
-            "F",
-            5,
-            4,
-            0.97
-          ],
-          [
-            "F",
-            28,
-            26,
-            0.99
-          ]
-        ]
       }
     },
     "575750": {
