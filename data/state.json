@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-17T21:06:30.052Z",
+    "at": "2026-12-17T21:11:29.758Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 59508,
-    "requests": 54
+    "durationMs": 34216,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-17T19:16:30.099Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-17T21:06:30.052Z"
+      "lastSeen": "2026-12-17T21:11:29.758Z"
     }
   },
   "showtimes": {
@@ -93,9 +93,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-17T19:06:36.502Z",
+        "checkedAt": "2026-12-17T21:11:34.588Z",
         "occupancy": 88,
-        "free": 44,
+        "free": 42,
         "total": 358,
         "full": true,
         "best": [],
@@ -119,7 +119,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-17T19:06:43.453Z",
+        "checkedAt": "2026-12-17T21:11:41.616Z",
         "occupancy": 96,
         "free": 16,
         "total": 356,
@@ -145,9 +145,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-17T19:06:48.782Z",
+        "checkedAt": "2026-12-17T21:11:47.615Z",
         "occupancy": 98,
-        "free": 7,
+        "free": 6,
         "total": 358,
         "full": true,
         "best": [],
@@ -171,9 +171,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-17T19:06:59.488Z",
-        "occupancy": 96,
-        "free": 15,
+        "checkedAt": "2026-12-17T21:11:58.478Z",
+        "occupancy": 95,
+        "free": 17,
         "total": 358,
         "full": true,
         "best": [],
@@ -549,9 +549,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-17T19:06:54.159Z",
+        "checkedAt": "2026-12-17T21:11:53.049Z",
         "occupancy": 94,
-        "free": 23,
+        "free": 22,
         "total": 358,
         "full": true,
         "best": [],
