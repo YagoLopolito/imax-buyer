@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-17T15:00:40.477Z",
+    "at": "2026-12-17T15:55:40.092Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 15277,
-    "requests": 22
+    "durationMs": 5721,
+    "requests": 11
   },
-  "lastChangeAt": "2026-12-17T01:40:00.650Z",
+  "lastChangeAt": "2026-12-17T15:55:40.092Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-17T15:00:40.477Z"
+      "lastSeen": "2026-12-17T15:55:40.092Z"
     }
   },
   "showtimes": {
@@ -612,84 +612,6 @@
         "best": [],
         "fromRow": "F",
         "runs": []
-      }
-    },
-    "575750": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-17",
-      "billboardDate": "2026-12-17",
-      "time": "12:45",
-      "lateNight": false,
-      "performanceId": 575750,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=575750&cinema=18&date=2026-12-17&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-17T14:56:06.060Z",
-        "occupancy": 66,
-        "free": 123,
-        "total": 358,
-        "full": false,
-        "best": [
-          "I-5",
-          "I-4"
-        ],
-        "fromRow": "F",
-        "runs": [
-          [
-            "H",
-            32,
-            32,
-            0.75
-          ],
-          [
-            "I",
-            5,
-            4,
-            0.84
-          ],
-          [
-            "G",
-            4,
-            4,
-            0.85
-          ],
-          [
-            "G",
-            30,
-            30,
-            0.9
-          ],
-          [
-            "F",
-            25,
-            25,
-            0.91
-          ],
-          [
-            "F",
-            5,
-            4,
-            0.97
-          ],
-          [
-            "F",
-            28,
-            28,
-            1.04
-          ],
-          [
-            "J",
-            4,
-            4,
-            1.05
-          ]
-        ]
       }
     },
     "575751": {
