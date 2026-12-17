@@ -1,10 +1,10 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-17T22:52:31.834Z",
+    "at": "2026-12-17T22:57:32.536Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 69678,
+    "durationMs": 103659,
     "requests": 34
   },
   "lastChangeAt": "2026-12-17T22:32:32.267Z",
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-17T22:52:31.834Z"
+      "lastSeen": "2026-12-17T22:57:32.536Z"
     }
   },
   "showtimes": {
@@ -431,7 +431,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-17T20:56:36.566Z",
+        "checkedAt": "2026-12-17T22:58:48.272Z",
         "occupancy": 80,
         "free": 73,
         "total": 358,
@@ -457,7 +457,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-17T20:56:43.611Z",
+        "checkedAt": "2026-12-17T22:58:55.862Z",
         "occupancy": 91,
         "free": 32,
         "total": 358,
@@ -483,7 +483,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-17T20:56:48.489Z",
+        "checkedAt": "2026-12-17T22:59:01.334Z",
         "occupancy": 87,
         "free": 45,
         "total": 356,
@@ -850,9 +850,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-17T20:56:54.003Z",
-        "occupancy": 72,
-        "free": 99,
+        "checkedAt": "2026-12-17T22:59:06.331Z",
+        "occupancy": 73,
+        "free": 97,
         "total": 358,
         "full": true,
         "best": [],
@@ -895,24 +895,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-17T20:56:58.897Z",
+        "checkedAt": "2026-12-17T22:59:11.289Z",
         "occupancy": 74,
-        "free": 94,
+        "free": 92,
         "total": 358,
-        "full": false,
-        "best": [
-          "F-5",
-          "F-4"
-        ],
+        "full": true,
+        "best": [],
         "fromRow": "F",
-        "runs": [
-          [
-            "F",
-            5,
-            4,
-            0.97
-          ]
-        ]
+        "runs": []
       }
     },
     "576620": {
