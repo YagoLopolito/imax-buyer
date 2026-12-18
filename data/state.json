@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-18T23:34:56.976Z",
+    "at": "2026-12-18T23:39:57.102Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 24068,
-    "requests": 26
+    "durationMs": 36830,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-18T22:29:56.982Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-18T23:34:56.976Z"
+      "lastSeen": "2026-12-18T23:39:57.102Z"
     }
   },
   "showtimes": {
@@ -301,9 +301,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T21:35:03.996Z",
+        "checkedAt": "2026-12-18T23:40:04.685Z",
         "occupancy": 94,
-        "free": 23,
+        "free": 22,
         "total": 356,
         "full": true,
         "best": [],
@@ -327,9 +327,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T21:35:11.179Z",
-        "occupancy": 90,
-        "free": 36,
+        "checkedAt": "2026-12-18T23:40:12.127Z",
+        "occupancy": 92,
+        "free": 28,
         "total": 358,
         "full": true,
         "best": [],
@@ -353,7 +353,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T21:35:22.423Z",
+        "checkedAt": "2026-12-18T23:40:23.076Z",
         "occupancy": 82,
         "free": 66,
         "total": 358,
@@ -379,7 +379,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T21:35:27.820Z",
+        "checkedAt": "2026-12-18T23:40:28.470Z",
         "occupancy": 91,
         "free": 32,
         "total": 358,
@@ -625,21 +625,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T21:35:16.774Z",
-        "occupancy": 70,
-        "free": 108,
+        "checkedAt": "2026-12-18T23:40:17.632Z",
+        "occupancy": 71,
+        "free": 105,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
-        "runs": [
-          [
-            "G",
-            30,
-            30,
-            0.9
-          ]
-        ]
+        "runs": []
       }
     },
     "576618": {
