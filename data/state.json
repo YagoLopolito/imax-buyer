@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-18T13:13:46.455Z",
+    "at": "2026-12-18T13:18:45.817Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 24552,
-    "requests": 26
+    "durationMs": 33992,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-18T01:42:32.604Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-18T13:13:46.455Z"
+      "lastSeen": "2026-12-18T13:18:45.817Z"
     }
   },
   "showtimes": {
@@ -301,9 +301,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T11:13:50.239Z",
-        "occupancy": 93,
-        "free": 24,
+        "checkedAt": "2026-12-18T13:18:51.743Z",
+        "occupancy": 95,
+        "free": 19,
         "total": 358,
         "full": true,
         "best": [],
@@ -327,7 +327,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T11:14:02.389Z",
+        "checkedAt": "2026-12-18T13:19:03.941Z",
         "occupancy": 81,
         "free": 69,
         "total": 358,
@@ -353,7 +353,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T11:14:07.735Z",
+        "checkedAt": "2026-12-18T13:19:09.239Z",
         "occupancy": 94,
         "free": 23,
         "total": 356,
@@ -379,7 +379,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T11:14:13.097Z",
+        "checkedAt": "2026-12-18T13:19:14.517Z",
         "occupancy": 89,
         "free": 39,
         "total": 358,
@@ -639,9 +639,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T11:13:56.927Z",
-        "occupancy": 60,
-        "free": 142,
+        "checkedAt": "2026-12-18T13:18:58.629Z",
+        "occupancy": 61,
+        "free": 140,
         "total": 358,
         "full": false,
         "best": [
@@ -694,14 +694,14 @@
           ],
           [
             "F",
-            6,
-            4,
-            0.95
+            28,
+            26,
+            0.99
           ],
           [
             "F",
-            28,
-            26,
+            4,
+            4,
             0.99
           ],
           [
