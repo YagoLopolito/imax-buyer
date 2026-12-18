@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-18T15:44:09.318Z",
+    "at": "2026-12-18T15:49:09.386Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 28769,
-    "requests": 30
+    "durationMs": 4590,
+    "requests": 11
   },
-  "lastChangeAt": "2026-12-18T01:42:32.604Z",
+  "lastChangeAt": "2026-12-18T15:49:09.386Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-18T15:44:09.318Z"
+      "lastSeen": "2026-12-18T15:49:09.386Z"
     }
   },
   "showtimes": {
@@ -524,57 +524,6 @@
         "best": [],
         "fromRow": "F",
         "runs": []
-      }
-    },
-    "575751": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-18",
-      "billboardDate": "2026-12-18",
-      "time": "12:45",
-      "lateNight": false,
-      "performanceId": 575751,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=575751&cinema=18&date=2026-12-18&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-18T15:40:09.196Z",
-        "occupancy": 74,
-        "free": 93,
-        "total": 357,
-        "full": true,
-        "best": [],
-        "fromRow": "F",
-        "runs": [
-          [
-            "I",
-            8,
-            8,
-            0.69
-          ],
-          [
-            "F",
-            26,
-            26,
-            0.95
-          ],
-          [
-            "F",
-            4,
-            4,
-            0.99
-          ],
-          [
-            "F",
-            28,
-            28,
-            1.04
-          ]
-        ]
       }
     },
     "575752": {
