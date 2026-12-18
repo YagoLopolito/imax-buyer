@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-18T17:24:08.678Z",
+    "at": "2026-12-18T17:29:09.062Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 21951,
-    "requests": 26
+    "durationMs": 33828,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-18T15:49:09.386Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-18T17:24:08.678Z"
+      "lastSeen": "2026-12-18T17:29:09.062Z"
     }
   },
   "showtimes": {
@@ -353,7 +353,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T15:24:15.854Z",
+        "checkedAt": "2026-12-18T17:29:13.718Z",
         "occupancy": 94,
         "free": 23,
         "total": 356,
@@ -379,7 +379,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T15:24:22.742Z",
+        "checkedAt": "2026-12-18T17:29:20.683Z",
         "occupancy": 89,
         "free": 39,
         "total": 358,
@@ -405,9 +405,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T15:24:33.649Z",
+        "checkedAt": "2026-12-18T17:29:31.677Z",
         "occupancy": 81,
-        "free": 69,
+        "free": 68,
         "total": 358,
         "full": true,
         "best": [],
@@ -431,7 +431,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T15:24:39.033Z",
+        "checkedAt": "2026-12-18T17:29:37.275Z",
         "occupancy": 91,
         "free": 32,
         "total": 358,
@@ -677,9 +677,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T15:24:28.263Z",
+        "checkedAt": "2026-12-18T17:29:26.234Z",
         "occupancy": 68,
-        "free": 115,
+        "free": 114,
         "total": 358,
         "full": true,
         "best": [],
@@ -690,12 +690,6 @@
             30,
             30,
             0.9
-          ],
-          [
-            "F",
-            6,
-            6,
-            0.91
           ]
         ]
       }
