@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-18T19:44:09.154Z",
+    "at": "2026-12-18T19:49:08.664Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 28695,
-    "requests": 30
+    "durationMs": 60684,
+    "requests": 54
   },
   "lastChangeAt": "2026-12-18T19:19:17.329Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-18T19:44:09.154Z"
+      "lastSeen": "2026-12-18T19:49:08.664Z"
     }
   },
   "showtimes": {
@@ -1016,9 +1016,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:13.225Z",
+        "checkedAt": "2026-12-18T19:49:13.112Z",
         "occupancy": 72,
-        "free": 102,
+        "free": 100,
         "total": 358,
         "full": false,
         "best": [
@@ -1052,12 +1052,6 @@
             0.87
           ],
           [
-            "G",
-            30,
-            30,
-            0.9
-          ],
-          [
             "F",
             5,
             4,
@@ -1082,7 +1076,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:20.126Z",
+        "checkedAt": "2026-12-18T19:49:19.934Z",
         "occupancy": 60,
         "free": 143,
         "total": 358,
@@ -1172,7 +1166,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:25.468Z",
+        "checkedAt": "2026-12-18T19:49:25.317Z",
         "occupancy": 78,
         "free": 79,
         "total": 358,
@@ -1211,9 +1205,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:30.752Z",
-        "occupancy": 70,
-        "free": 106,
+        "checkedAt": "2026-12-18T19:49:31.394Z",
+        "occupancy": 71,
+        "free": 104,
         "total": 358,
         "full": false,
         "best": [
@@ -1253,10 +1247,10 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:36.176Z",
+        "checkedAt": "2026-12-18T19:49:36.875Z",
         "occupancy": 56,
         "free": 158,
-        "total": 356,
+        "total": 358,
         "full": false,
         "best": [
           "H-6",
@@ -1367,7 +1361,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:41.487Z",
+        "checkedAt": "2026-12-18T19:49:42.377Z",
         "occupancy": 75,
         "free": 91,
         "total": 358,
@@ -1406,7 +1400,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:46.774Z",
+        "checkedAt": "2026-12-18T19:49:47.756Z",
         "occupancy": 68,
         "free": 116,
         "total": 358,
@@ -1472,9 +1466,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:52.692Z",
-        "occupancy": 58,
-        "free": 149,
+        "checkedAt": "2026-12-18T19:49:53.285Z",
+        "occupancy": 59,
+        "free": 148,
         "total": 358,
         "full": false,
         "best": [
@@ -1562,9 +1556,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:44:58.051Z",
-        "occupancy": 77,
-        "free": 84,
+        "checkedAt": "2026-12-18T19:49:58.795Z",
+        "occupancy": 78,
+        "free": 78,
         "total": 358,
         "full": true,
         "best": [],
@@ -1595,9 +1589,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T17:45:03.534Z",
+        "checkedAt": "2026-12-18T19:50:04.401Z",
         "occupancy": 77,
-        "free": 83,
+        "free": 81,
         "total": 358,
         "full": true,
         "best": [],
