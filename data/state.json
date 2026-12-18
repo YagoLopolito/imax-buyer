@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-18T21:24:57.504Z",
+    "at": "2026-12-18T21:29:57.586Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 25073,
-    "requests": 22
+    "durationMs": 25795,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-18T19:19:17.329Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-18T21:24:57.504Z"
+      "lastSeen": "2026-12-18T21:29:57.586Z"
     }
   },
   "showtimes": {
@@ -282,7 +282,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T19:29:13.870Z",
+        "checkedAt": "2026-12-18T21:30:05.083Z",
         "occupancy": 94,
         "free": 21,
         "total": 360,
@@ -308,7 +308,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T19:29:28.302Z",
+        "checkedAt": "2026-12-18T21:30:17.875Z",
         "occupancy": 81,
         "free": 68,
         "total": 358,
@@ -556,14 +556,14 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T19:29:22.859Z",
-        "occupancy": 62,
-        "free": 135,
+        "checkedAt": "2026-12-18T21:30:12.382Z",
+        "occupancy": 64,
+        "free": 130,
         "total": 358,
         "full": false,
         "best": [
-          "H-31",
-          "H-30"
+          "H-5",
+          "H-4"
         ],
         "fromRow": "F",
         "runs": [
@@ -582,8 +582,8 @@
           [
             "H",
             32,
-            30,
-            0.71
+            32,
+            0.75
           ],
           [
             "G",
@@ -595,12 +595,6 @@
             "I",
             34,
             31,
-            0.84
-          ],
-          [
-            "K",
-            26,
-            26,
             0.84
           ],
           [
@@ -635,15 +629,15 @@
           ],
           [
             "K",
-            34,
-            32,
+            4,
+            4,
             1.23
           ],
           [
             "K",
-            4,
-            4,
-            1.23
+            34,
+            34,
+            1.28
           ]
         ]
       }
