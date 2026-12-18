@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-18T19:24:08.952Z",
+    "at": "2026-12-18T19:29:09.327Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 22360,
-    "requests": 22
+    "durationMs": 24343,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-18T19:19:17.329Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-18T19:24:08.952Z"
+      "lastSeen": "2026-12-18T19:29:09.327Z"
     }
   },
   "showtimes": {
@@ -282,10 +282,10 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T17:24:12.845Z",
-        "occupancy": 95,
-        "free": 19,
-        "total": 358,
+        "checkedAt": "2026-12-18T19:29:13.870Z",
+        "occupancy": 94,
+        "free": 21,
+        "total": 360,
         "full": true,
         "best": [],
         "fromRow": "F",
@@ -308,7 +308,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T17:24:25.146Z",
+        "checkedAt": "2026-12-18T19:29:28.302Z",
         "occupancy": 81,
         "free": 68,
         "total": 358,
@@ -556,9 +556,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-18T17:24:19.750Z",
+        "checkedAt": "2026-12-18T19:29:22.859Z",
         "occupancy": 62,
-        "free": 136,
+        "free": 135,
         "total": 358,
         "full": false,
         "best": [
@@ -598,16 +598,16 @@
             0.84
           ],
           [
+            "K",
+            26,
+            26,
+            0.84
+          ],
+          [
             "G",
             30,
             29,
             0.87
-          ],
-          [
-            "F",
-            28,
-            26,
-            0.99
           ],
           [
             "F",
@@ -620,6 +620,12 @@
             5,
             4,
             1.03
+          ],
+          [
+            "F",
+            28,
+            28,
+            1.04
           ],
           [
             "J",
