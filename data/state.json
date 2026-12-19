@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-19T22:22:20.176Z",
+    "at": "2026-12-19T22:27:20.157Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 27620,
-    "requests": 30
+    "durationMs": 32042,
+    "requests": 34
   },
-  "lastChangeAt": "2026-12-19T19:12:20.226Z",
+  "lastChangeAt": "2026-12-19T22:27:20.157Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -21,36 +21,10 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-19T22:22:20.176Z"
+      "lastSeen": "2026-12-19T22:27:20.157Z"
     }
   },
   "showtimes": {
-    "575070": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-19",
-      "billboardDate": "2026-12-19",
-      "time": "19:25",
-      "lateNight": false,
-      "performanceId": 575070,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=575070&cinema=18&date=2026-12-19&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-19T21:57:26.542Z",
-        "occupancy": 99,
-        "free": 3,
-        "total": 358,
-        "full": true,
-        "best": [],
-        "fromRow": "F",
-        "runs": []
-      }
-    },
     "575071": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -582,7 +556,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-19T20:22:26.461Z",
+        "checkedAt": "2026-12-19T22:27:28.452Z",
         "occupancy": 79,
         "free": 74,
         "total": 358,
@@ -608,9 +582,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-19T20:22:37.634Z",
+        "checkedAt": "2026-12-19T22:27:34.542Z",
         "occupancy": 77,
-        "free": 83,
+        "free": 82,
         "total": 358,
         "full": true,
         "best": [],
@@ -647,7 +621,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-19T20:22:43.818Z",
+        "checkedAt": "2026-12-19T22:27:38.938Z",
         "occupancy": 77,
         "free": 82,
         "total": 358,
@@ -686,20 +660,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-19T20:22:50.953Z",
-        "occupancy": 80,
-        "free": 73,
+        "checkedAt": "2026-12-19T22:27:43.314Z",
+        "occupancy": 81,
+        "free": 68,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
         "runs": [
-          [
-            "H",
-            25,
-            25,
-            0.36
-          ],
           [
             "F",
             11,
@@ -731,7 +699,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-19T20:22:57.054Z",
+        "checkedAt": "2026-12-19T22:27:47.680Z",
         "occupancy": 80,
         "free": 73,
         "total": 358,
