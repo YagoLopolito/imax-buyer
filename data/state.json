@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-19T01:54:57.041Z",
+    "at": "2026-12-19T01:59:56.960Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 28763,
-    "requests": 30
+    "durationMs": 52254,
+    "requests": 46
   },
   "lastChangeAt": "2026-12-19T01:39:57.586Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-19T01:54:57.041Z"
+      "lastSeen": "2026-12-19T01:59:56.960Z"
     }
   },
   "showtimes": {
@@ -944,7 +944,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T23:55:03.963Z",
+        "checkedAt": "2026-12-19T02:00:03.296Z",
         "occupancy": 73,
         "free": 95,
         "total": 358,
@@ -989,9 +989,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T23:55:11.165Z",
-        "occupancy": 61,
-        "free": 140,
+        "checkedAt": "2026-12-19T02:00:10.550Z",
+        "occupancy": 62,
+        "free": 136,
         "total": 358,
         "full": false,
         "best": [
@@ -1027,8 +1027,8 @@
           [
             "G",
             30,
-            27,
-            0.83
+            29,
+            0.87
           ],
           [
             "I",
@@ -1079,7 +1079,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T23:55:16.662Z",
+        "checkedAt": "2026-12-19T02:00:16.184Z",
         "occupancy": 78,
         "free": 79,
         "total": 358,
@@ -1118,7 +1118,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T23:55:22.112Z",
+        "checkedAt": "2026-12-19T02:00:21.693Z",
         "occupancy": 74,
         "free": 92,
         "total": 358,
@@ -1151,7 +1151,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T23:55:27.601Z",
+        "checkedAt": "2026-12-19T02:00:27.217Z",
         "occupancy": 57,
         "free": 154,
         "total": 358,
@@ -1265,14 +1265,29 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T23:55:33.305Z",
-        "occupancy": 75,
-        "free": 91,
+        "checkedAt": "2026-12-19T02:00:32.786Z",
+        "occupancy": 73,
+        "free": 97,
         "total": 358,
-        "full": true,
-        "best": [],
+        "full": false,
+        "best": [
+          "F-17",
+          "F-16"
+        ],
         "fromRow": "F",
         "runs": [
+          [
+            "F",
+            20,
+            16,
+            0.51
+          ],
+          [
+            "F",
+            13,
+            13,
+            0.51
+          ],
           [
             "I",
             29,
@@ -1304,7 +1319,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T23:55:38.824Z",
+        "checkedAt": "2026-12-19T02:00:38.347Z",
         "occupancy": 68,
         "free": 116,
         "total": 358,
@@ -1370,9 +1385,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-18T23:55:44.362Z",
-        "occupancy": 60,
-        "free": 143,
+        "checkedAt": "2026-12-19T02:00:43.801Z",
+        "occupancy": 61,
+        "free": 140,
         "total": 358,
         "full": false,
         "best": [
@@ -1406,12 +1421,6 @@
             0.83
           ],
           [
-            "F",
-            8,
-            4,
-            0.91
-          ],
-          [
             "I",
             34,
             34,
@@ -1422,6 +1431,12 @@
             28,
             24,
             0.95
+          ],
+          [
+            "F",
+            5,
+            4,
+            0.97
           ],
           [
             "J",
