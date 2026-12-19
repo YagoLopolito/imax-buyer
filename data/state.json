@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-19T18:11:55.502Z",
+    "at": "2026-12-19T18:16:55.551Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 21110,
-    "requests": 26
+    "durationMs": 29967,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-19T15:51:54.862Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-19T18:11:55.502Z"
+      "lastSeen": "2026-12-19T18:16:55.551Z"
     }
   },
   "showtimes": {
@@ -327,9 +327,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-19T16:12:01.314Z",
+        "checkedAt": "2026-12-19T18:17:00.286Z",
         "occupancy": 82,
-        "free": 66,
+        "free": 64,
         "total": 358,
         "full": true,
         "best": [],
@@ -353,9 +353,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-19T16:12:08.442Z",
-        "occupancy": 91,
-        "free": 32,
+        "checkedAt": "2026-12-19T18:17:06.873Z",
+        "occupancy": 92,
+        "free": 30,
         "total": 358,
         "full": true,
         "best": [],
@@ -379,7 +379,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-19T16:12:13.146Z",
+        "checkedAt": "2026-12-19T18:17:11.500Z",
         "occupancy": 87,
         "free": 45,
         "total": 356,
@@ -569,7 +569,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-19T16:12:17.864Z",
+        "checkedAt": "2026-12-19T18:17:16.200Z",
         "occupancy": 80,
         "free": 70,
         "total": 358,
@@ -602,9 +602,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-19T16:12:22.209Z",
+        "checkedAt": "2026-12-19T18:17:20.871Z",
         "occupancy": 78,
-        "free": 79,
+        "free": 77,
         "total": 358,
         "full": true,
         "best": [],
