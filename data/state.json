@@ -1,11 +1,11 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-20T23:15:45.041Z",
+    "at": "2026-12-20T23:20:44.737Z",
     "ok": true,
     "warnings": [],
-    "durationMs": 33637,
-    "requests": 38
+    "durationMs": 23556,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-20T22:30:02.585Z",
   "monitor": {
@@ -21,7 +21,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-20T23:15:45.041Z"
+      "lastSeen": "2026-12-20T23:20:44.737Z"
     }
   },
   "showtimes": {
@@ -1015,14 +1015,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-20T21:20:07.845Z",
-        "occupancy": 66,
-        "free": 122,
+        "checkedAt": "2026-12-20T23:20:50.351Z",
+        "occupancy": 67,
+        "free": 117,
         "total": 358,
         "full": false,
         "best": [
-          "G-5",
-          "G-4"
+          "F-27",
+          "F-26"
         ],
         "fromRow": "F",
         "runs": [
@@ -1031,12 +1031,6 @@
             4,
             4,
             0.71
-          ],
-          [
-            "G",
-            5,
-            4,
-            0.83
           ],
           [
             "I",
@@ -1075,7 +1069,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-20T21:20:15.043Z",
+        "checkedAt": "2026-12-20T23:20:57.546Z",
         "occupancy": 81,
         "free": 67,
         "total": 358,
@@ -1101,14 +1095,23 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-20T21:20:20.498Z",
+        "checkedAt": "2026-12-20T23:21:02.918Z",
         "occupancy": 80,
-        "free": 70,
+        "free": 72,
         "total": 358,
-        "full": true,
-        "best": [],
+        "full": false,
+        "best": [
+          "H-8",
+          "H-7"
+        ],
         "fromRow": "F",
         "runs": [
+          [
+            "H",
+            8,
+            7,
+            0.56
+          ],
           [
             "F",
             28,
