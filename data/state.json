@@ -1,15 +1,15 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-21T17:27:36.198Z",
+    "at": "2026-12-21T17:32:36.624Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 83491,
-    "requests": 74
+    "durationMs": 80765,
+    "requests": 70
   },
-  "lastChangeAt": "2026-12-21T17:27:36.198Z",
+  "lastChangeAt": "2026-12-21T17:32:36.624Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-21T17:27:36.198Z"
+      "lastSeen": "2026-12-21T17:32:36.624Z"
     }
   },
   "showtimes": {
@@ -128,9 +128,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T15:26:51.228Z",
+        "checkedAt": "2026-12-21T17:33:19.778Z",
         "occupancy": 96,
-        "free": 15,
+        "free": 14,
         "total": 356,
         "full": true,
         "best": [],
@@ -154,7 +154,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T15:26:57.153Z",
+        "checkedAt": "2026-12-21T17:33:25.283Z",
         "occupancy": 94,
         "free": 20,
         "total": 358,
@@ -180,7 +180,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T15:31:48.347Z",
+        "checkedAt": "2026-12-21T17:33:35.969Z",
         "occupancy": 84,
         "free": 59,
         "total": 358,
@@ -206,9 +206,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T15:31:54.369Z",
+        "checkedAt": "2026-12-21T17:33:41.698Z",
         "occupancy": 94,
-        "free": 23,
+        "free": 21,
         "total": 358,
         "full": true,
         "best": [],
@@ -232,7 +232,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T15:31:58.709Z",
+        "checkedAt": "2026-12-21T17:33:47.218Z",
         "occupancy": 90,
         "free": 37,
         "total": 356,
@@ -303,7 +303,7 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T15:27:01.429Z",
+        "checkedAt": "2026-12-21T17:33:30.622Z",
         "occupancy": 80,
         "free": 73,
         "total": 358,
@@ -329,7 +329,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-21T15:32:03.109Z",
+        "checkedAt": "2026-12-21T17:33:52.566Z",
         "occupancy": 87,
         "free": 48,
         "total": 358,
@@ -1226,7 +1226,153 @@
       "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576636&cinema=18&date=2026-12-30&show=87491A",
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
+      "firstSeen": "2026-12-21T17:27:36.198Z",
+      "seats": {
+        "checkedAt": "2026-12-21T17:32:43.447Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
     },
     "576637": {
       "movieId": 6079,
@@ -3447,22 +3593,6 @@
         ]
       }
     },
-    "576870": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2027-01-05",
-      "billboardDate": "2027-01-05",
-      "time": "12:45",
-      "lateNight": false,
-      "performanceId": 576870,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576870&cinema=18&date=2027-01-05&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
-    },
     "576871": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -3477,7 +3607,153 @@
       "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576871&cinema=18&date=2027-01-05&show=87491A",
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
+      "firstSeen": "2026-12-21T17:27:36.198Z",
+      "seats": {
+        "checkedAt": "2026-12-21T17:32:50.562Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
     },
     "576872": {
       "movieId": 6079,
@@ -3493,7 +3769,153 @@
       "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576872&cinema=18&date=2027-01-05&show=87491A",
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
+      "firstSeen": "2026-12-21T17:27:36.198Z",
+      "seats": {
+        "checkedAt": "2026-12-21T17:32:55.404Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
     },
     "576873": {
       "movieId": 6079,
@@ -3509,23 +3931,153 @@
       "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576873&cinema=18&date=2027-01-05&show=87491A",
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
-    },
-    "576874": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2027-01-06",
-      "billboardDate": "2027-01-06",
-      "time": "12:45",
-      "lateNight": false,
-      "performanceId": 576874,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576874&cinema=18&date=2027-01-06&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
+      "firstSeen": "2026-12-21T17:27:36.198Z",
+      "seats": {
+        "checkedAt": "2026-12-21T17:33:00.312Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
     },
     "576875": {
       "movieId": 6079,
@@ -3541,7 +4093,153 @@
       "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576875&cinema=18&date=2027-01-06&show=87491A",
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
+      "firstSeen": "2026-12-21T17:27:36.198Z",
+      "seats": {
+        "checkedAt": "2026-12-21T17:33:05.162Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
     },
     "576876": {
       "movieId": 6079,
@@ -3557,7 +4255,165 @@
       "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576876&cinema=18&date=2027-01-06&show=87491A",
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
+      "firstSeen": "2026-12-21T17:27:36.198Z",
+      "seats": {
+        "checkedAt": "2026-12-21T17:33:10.079Z",
+        "occupancy": 1,
+        "free": 352,
+        "total": 356,
+        "full": false,
+        "best": [
+          "H-21",
+          "H-20"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            15,
+            11,
+            0.23
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "H",
+            25,
+            20,
+            0.25
+          ],
+          [
+            "I",
+            17,
+            12,
+            0.32
+          ],
+          [
+            "I",
+            26,
+            20,
+            0.34
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
     },
     "576877": {
       "movieId": 6079,
@@ -3573,7 +4429,153 @@
       "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576877&cinema=18&date=2027-01-06&show=87491A",
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z"
+      "firstSeen": "2026-12-21T17:27:36.198Z",
+      "seats": {
+        "checkedAt": "2026-12-21T17:33:14.898Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
     }
   },
   "seenPerformances": {
