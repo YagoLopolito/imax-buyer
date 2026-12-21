@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-21T19:17:36.743Z",
+    "at": "2026-12-21T19:27:36.195Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 12294,
-    "requests": 11
+    "durationMs": 19591,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-21T19:17:36.743Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-21T19:17:36.743Z"
+      "lastSeen": "2026-12-21T19:27:36.195Z"
     }
   },
   "showtimes": {
@@ -43,19 +43,22 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T17:22:44.211Z",
-        "occupancy": 96,
-        "free": 14,
+        "checkedAt": "2026-12-21T19:27:40.832Z",
+        "occupancy": 97,
+        "free": 10,
         "total": 360,
-        "full": true,
-        "best": [],
+        "full": false,
+        "best": [
+          "L-12",
+          "L-11"
+        ],
         "fromRow": "F",
         "runs": [
           [
-            "F",
-            28,
-            28,
-            1.04
+            "L",
+            12,
+            11,
+            0.83
           ]
         ]
       }
@@ -76,9 +79,9 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T17:22:56.379Z",
+        "checkedAt": "2026-12-21T19:27:51.352Z",
         "occupancy": 83,
-        "free": 60,
+        "free": 62,
         "total": 358,
         "full": true,
         "best": [],
@@ -232,10 +235,10 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-21T17:22:50.835Z",
-        "occupancy": 74,
-        "free": 92,
-        "total": 356,
+        "checkedAt": "2026-12-21T19:27:46.961Z",
+        "occupancy": 75,
+        "free": 90,
+        "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
