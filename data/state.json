@@ -1,15 +1,15 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-22T18:39:36.202Z",
+    "at": "2026-12-22T19:14:35.788Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 17107,
-    "requests": 22
+    "durationMs": 8494,
+    "requests": 11
   },
-  "lastChangeAt": "2026-12-22T15:49:35.517Z",
+  "lastChangeAt": "2026-12-22T19:14:35.788Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -23,36 +23,10 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-22T18:39:36.202Z"
+      "lastSeen": "2026-12-22T19:14:35.788Z"
     }
   },
   "showtimes": {
-    "575078": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-22",
-      "billboardDate": "2026-12-22",
-      "time": "16:10",
-      "lateNight": false,
-      "performanceId": 575078,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=575078&cinema=18&date=2026-12-22&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "",
-      "seats": {
-        "checkedAt": "2026-12-22T18:04:41.179Z",
-        "occupancy": 85,
-        "free": 52,
-        "total": 358,
-        "full": true,
-        "best": [],
-        "fromRow": "F",
-        "runs": []
-      }
-    },
     "575079": {
       "movieId": 6079,
       "title": "Duna: parte tres",
