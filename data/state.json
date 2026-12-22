@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-21T23:58:05.489Z",
+    "at": "2026-12-22T00:03:05.193Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 40155,
-    "requests": 42
+    "durationMs": 32580,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-21T22:28:05.443Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-21T23:58:05.489Z"
+      "lastSeen": "2026-12-22T00:03:05.193Z"
     }
   },
   "showtimes": {
@@ -1121,7 +1121,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-21T21:58:09.644Z",
+        "checkedAt": "2026-12-22T00:03:12.971Z",
         "occupancy": 74,
         "free": 93,
         "total": 358,
@@ -1334,9 +1334,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-21T21:58:15.730Z",
-        "occupancy": 71,
-        "free": 103,
+        "checkedAt": "2026-12-22T00:03:20.336Z",
+        "occupancy": 72,
+        "free": 101,
         "total": 358,
         "full": false,
         "best": [
@@ -1376,7 +1376,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-21T21:58:20.079Z",
+        "checkedAt": "2026-12-22T00:03:26.236Z",
         "occupancy": 82,
         "free": 63,
         "total": 358,
@@ -1402,9 +1402,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-21T21:58:24.601Z",
-        "occupancy": 82,
-        "free": 63,
+        "checkedAt": "2026-12-22T00:03:32.181Z",
+        "occupancy": 83,
+        "free": 62,
         "total": 358,
         "full": true,
         "best": [],
@@ -5181,11 +5181,8 @@
     "575703": "2026-12-12",
     "575704": "2026-12-13",
     "575725": "2026-12-08",
-    "575727": "2026-12-07",
     "575735": "2026-12-08",
     "575736": "2026-12-08",
-    "575741": "2026-12-07",
-    "575742": "2026-12-07",
     "575743": "2026-12-09",
     "575744": "2026-12-09",
     "575749": "2026-12-16",
