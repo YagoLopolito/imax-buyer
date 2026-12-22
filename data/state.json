@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-22T05:43:30.184Z",
+    "at": "2026-12-22T05:53:30.363Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 13700,
-    "requests": 22
+    "durationMs": 26535,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-21T22:28:05.443Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-22T05:43:30.184Z"
+      "lastSeen": "2026-12-22T05:53:30.363Z"
     }
   },
   "showtimes": {
@@ -556,7 +556,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-22T03:48:36.171Z",
+        "checkedAt": "2026-12-22T05:53:34.403Z",
         "occupancy": 6,
         "free": 338,
         "total": 358,
@@ -864,7 +864,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-22T03:48:43.329Z",
+        "checkedAt": "2026-12-22T05:53:40.034Z",
         "occupancy": 1,
         "free": 356,
         "total": 358,
@@ -1472,9 +1472,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-22T03:48:49.022Z",
+        "checkedAt": "2026-12-22T05:53:44.274Z",
         "occupancy": 17,
-        "free": 298,
+        "free": 296,
         "total": 358,
         "full": false,
         "best": [
@@ -1598,16 +1598,16 @@
             0.94
           ],
           [
+            "L",
+            20,
+            20,
+            0.94
+          ],
+          [
             "F",
             28,
             24,
             0.95
-          ],
-          [
-            "L",
-            22,
-            20,
-            0.98
           ],
           [
             "M",
@@ -1664,14 +1664,14 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-22T03:48:53.750Z",
-        "occupancy": 5,
-        "free": 340,
+        "checkedAt": "2026-12-22T05:53:48.478Z",
+        "occupancy": 6,
+        "free": 338,
         "total": 358,
         "full": false,
         "best": [
-          "H-16",
-          "H-15"
+          "H-20",
+          "H-19"
         ],
         "fromRow": "F",
         "runs": [
@@ -1682,16 +1682,16 @@
             0.21
           ],
           [
+            "H",
+            25,
+            19,
+            0.23
+          ],
+          [
             "G",
             24,
             10,
             0.24
-          ],
-          [
-            "H",
-            25,
-            21,
-            0.28
           ],
           [
             "I",
@@ -1718,16 +1718,16 @@
             0.53
           ],
           [
-            "J",
-            26,
-            21,
-            0.55
-          ],
-          [
             "H",
             10,
             4,
             0.58
+          ],
+          [
+            "J",
+            26,
+            23,
+            0.59
           ],
           [
             "H",
@@ -1784,12 +1784,6 @@
             0.9
           ],
           [
-            "L",
-            22,
-            16,
-            0.9
-          ],
-          [
             "F",
             8,
             4,
@@ -1799,6 +1793,12 @@
             "J",
             34,
             27,
+            0.94
+          ],
+          [
+            "L",
+            22,
+            18,
             0.94
           ],
           [
@@ -1862,28 +1862,28 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-22T03:48:58.420Z",
-        "occupancy": 16,
-        "free": 302,
+        "checkedAt": "2026-12-22T05:53:52.674Z",
+        "occupancy": 17,
+        "free": 298,
         "total": 358,
         "full": false,
         "best": [
-          "H-16",
-          "H-15"
+          "H-24",
+          "H-23"
         ],
         "fromRow": "F",
         "runs": [
-          [
-            "H",
-            16,
-            14,
-            0.15
-          ],
           [
             "I",
             18,
             18,
             0.17
+          ],
+          [
+            "H",
+            14,
+            14,
+            0.19
           ],
           [
             "H",
@@ -1899,14 +1899,14 @@
           ],
           [
             "I",
-            15,
-            12,
-            0.37
+            26,
+            23,
+            0.41
           ],
           [
             "I",
-            26,
-            23,
+            13,
+            12,
             0.41
           ],
           [
