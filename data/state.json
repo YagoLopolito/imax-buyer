@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-23T23:22:21.738Z",
+    "at": "2026-12-23T23:27:21.741Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 38693,
-    "requests": 38
+    "durationMs": 31110,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-23T22:32:22.348Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-23T23:22:21.738Z"
+      "lastSeen": "2026-12-23T23:27:21.741Z"
     }
   },
   "showtimes": {
@@ -43,14 +43,21 @@
       "onSale": true,
       "firstSeen": "",
       "seats": {
-        "checkedAt": "2026-12-23T21:22:35.902Z",
-        "occupancy": 95,
-        "free": 19,
+        "checkedAt": "2026-12-23T23:27:32.250Z",
+        "occupancy": 94,
+        "free": 20,
         "total": 356,
         "full": true,
         "best": [],
         "fromRow": "F",
-        "runs": []
+        "runs": [
+          [
+            "M",
+            30,
+            30,
+            1.56
+          ]
+        ]
       }
     },
     "576618": {
@@ -69,7 +76,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-23T21:22:40.423Z",
+        "checkedAt": "2026-12-23T23:27:39.211Z",
         "occupancy": 88,
         "free": 42,
         "total": 358,
@@ -95,7 +102,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-23T21:22:44.863Z",
+        "checkedAt": "2026-12-23T23:27:43.732Z",
         "occupancy": 84,
         "free": 57,
         "total": 358,
@@ -121,9 +128,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-23T21:22:49.274Z",
-        "occupancy": 84,
-        "free": 56,
+        "checkedAt": "2026-12-23T23:27:48.334Z",
+        "occupancy": 85,
+        "free": 55,
         "total": 358,
         "full": true,
         "best": [],
