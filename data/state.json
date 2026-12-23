@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-23T14:46:56.056Z",
+    "at": "2026-12-23T14:51:56.373Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 16453,
-    "requests": 22
+    "durationMs": 24502,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-23T01:40:40.715Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-23T14:46:56.056Z"
+      "lastSeen": "2026-12-23T14:51:56.373Z"
     }
   },
   "showtimes": {
@@ -1390,9 +1390,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T12:47:00.030Z",
-        "occupancy": 29,
-        "free": 254,
+        "checkedAt": "2026-12-23T14:52:00.681Z",
+        "occupancy": 31,
+        "free": 247,
         "total": 358,
         "full": false,
         "best": [
@@ -1492,21 +1492,9 @@
             0.91
           ],
           [
-            "M",
-            15,
-            15,
-            0.91
-          ],
-          [
             "J",
             34,
             27,
-            0.94
-          ],
-          [
-            "L",
-            20,
-            20,
             0.94
           ],
           [
@@ -1514,12 +1502,6 @@
             28,
             24,
             0.95
-          ],
-          [
-            "M",
-            18,
-            18,
-            0.99
           ],
           [
             "K",
@@ -1530,8 +1512,8 @@
           [
             "K",
             34,
-            27,
-            1.13
+            31,
+            1.21
           ],
           [
             "M",
@@ -1564,9 +1546,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T12:47:06.410Z",
-        "occupancy": 27,
-        "free": 260,
+        "checkedAt": "2026-12-23T14:52:06.600Z",
+        "occupancy": 28,
+        "free": 258,
         "total": 358,
         "full": false,
         "best": [
@@ -1624,16 +1606,16 @@
             0.58
           ],
           [
-            "F",
-            23,
-            17,
-            0.6
-          ],
-          [
             "H",
             32,
             26,
             0.62
+          ],
+          [
+            "F",
+            23,
+            19,
+            0.65
           ],
           [
             "I",
@@ -1726,9 +1708,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T12:47:10.851Z",
-        "occupancy": 32,
-        "free": 242,
+        "checkedAt": "2026-12-23T14:52:11.042Z",
+        "occupancy": 33,
+        "free": 240,
         "total": 358,
         "full": false,
         "best": [
@@ -1745,9 +1727,9 @@
           ],
           [
             "G",
-            24,
             22,
-            0.5
+            22,
+            0.46
           ],
           [
             "H",
@@ -1864,14 +1846,14 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T12:47:15.797Z",
-        "occupancy": 42,
-        "free": 209,
+        "checkedAt": "2026-12-23T14:52:15.967Z",
+        "occupancy": 44,
+        "free": 201,
         "total": 358,
         "full": false,
         "best": [
-          "H-10",
-          "H-9"
+          "H-8",
+          "H-7"
         ],
         "fromRow": "F",
         "runs": [
@@ -1895,9 +1877,9 @@
           ],
           [
             "H",
-            10,
+            8,
             4,
-            0.58
+            0.62
           ],
           [
             "F",
@@ -1942,18 +1924,6 @@
             0.91
           ],
           [
-            "J",
-            34,
-            27,
-            0.94
-          ],
-          [
-            "J",
-            9,
-            4,
-            0.94
-          ],
-          [
             "L",
             9,
             9,
@@ -1964,6 +1934,18 @@
             28,
             24,
             0.95
+          ],
+          [
+            "J",
+            7,
+            4,
+            0.98
+          ],
+          [
+            "J",
+            34,
+            31,
+            1.03
           ],
           [
             "K",
