@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-23T23:33:38.298Z",
+    "at": "2026-12-23T23:38:37.429Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 39248,
-    "requests": 42
+    "durationMs": 13692,
+    "requests": 18
   },
   "lastChangeAt": "2026-12-23T22:32:22.348Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-23T23:33:38.298Z"
+      "lastSeen": "2026-12-23T23:38:37.429Z"
     }
   },
   "showtimes": {
@@ -1244,7 +1244,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-23T21:37:27.594Z",
+        "checkedAt": "2026-12-23T23:38:44.916Z",
         "occupancy": 84,
         "free": 56,
         "total": 358,
