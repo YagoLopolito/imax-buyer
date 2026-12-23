@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-23T22:32:22.348Z",
+    "at": "2026-12-23T23:02:22.681Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 13774,
-    "requests": 11
+    "durationMs": 23791,
+    "requests": 22
   },
   "lastChangeAt": "2026-12-23T22:32:22.348Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-23T22:32:22.348Z"
+      "lastSeen": "2026-12-23T23:02:22.681Z"
     }
   },
   "showtimes": {
@@ -350,7 +350,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T20:57:30.917Z",
+        "checkedAt": "2026-12-23T23:02:35.638Z",
         "occupancy": 23,
         "free": 276,
         "total": 358,
@@ -645,27 +645,27 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T20:57:37.170Z",
+        "checkedAt": "2026-12-23T23:02:41.961Z",
         "occupancy": 7,
         "free": 334,
         "total": 358,
         "full": false,
         "best": [
-          "H-16",
-          "H-15"
+          "H-21",
+          "H-20"
         ],
         "fromRow": "F",
         "runs": [
           [
             "H",
-            16,
-            11,
-            0.21
+            25,
+            20,
+            0.25
           ],
           [
             "H",
-            25,
-            20,
+            14,
+            11,
             0.25
           ],
           [
@@ -766,12 +766,6 @@
           ],
           [
             "L",
-            20,
-            16,
-            0.85
-          ],
-          [
-            "L",
             13,
             8,
             0.88
@@ -780,6 +774,12 @@
             "J",
             11,
             4,
+            0.9
+          ],
+          [
+            "L",
+            22,
+            16,
             0.9
           ],
           [
