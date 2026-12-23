@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-23T01:40:40.715Z",
+    "at": "2026-12-23T02:25:40.647Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 6690,
-    "requests": 11
+    "durationMs": 18275,
+    "requests": 22
   },
   "lastChangeAt": "2026-12-23T01:40:40.715Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-23T01:40:40.715Z"
+      "lastSeen": "2026-12-23T02:25:40.647Z"
     }
   },
   "showtimes": {
@@ -435,9 +435,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T00:25:02.769Z",
-        "occupancy": 17,
-        "free": 296,
+        "checkedAt": "2026-12-23T02:25:46.386Z",
+        "occupancy": 18,
+        "free": 294,
         "total": 358,
         "full": false,
         "best": [
@@ -459,28 +459,22 @@
             0.3
           ],
           [
-            "J",
-            18,
-            18,
-            0.35
-          ],
-          [
             "G",
             14,
             10,
             0.42
           ],
           [
-            "G",
-            24,
-            19,
-            0.44
-          ],
-          [
             "I",
             26,
             25,
             0.45
+          ],
+          [
+            "G",
+            24,
+            20,
+            0.46
           ],
           [
             "J",
@@ -743,9 +737,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T00:25:08.712Z",
+        "checkedAt": "2026-12-23T02:25:53.441Z",
         "occupancy": 4,
-        "free": 345,
+        "free": 343,
         "total": 358,
         "full": false,
         "best": [
@@ -803,12 +797,6 @@
             0.48
           ],
           [
-            "K",
-            26,
-            12,
-            0.54
-          ],
-          [
             "J",
             26,
             21,
@@ -827,9 +815,21 @@
             0.62
           ],
           [
+            "K",
+            26,
+            19,
+            0.69
+          ],
+          [
             "I",
             11,
             4,
+            0.71
+          ],
+          [
+            "K",
+            16,
+            12,
             0.71
           ],
           [
