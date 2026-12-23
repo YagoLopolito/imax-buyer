@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-23T02:30:41.640Z",
+    "at": "2026-12-23T02:35:41.615Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 39685,
-    "requests": 42
+    "durationMs": 35725,
+    "requests": 38
   },
   "lastChangeAt": "2026-12-23T01:40:40.715Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-23T02:30:41.640Z"
+      "lastSeen": "2026-12-23T02:35:41.615Z"
     }
   },
   "showtimes": {
@@ -2527,9 +2527,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T00:35:02.210Z",
-        "occupancy": 33,
-        "free": 240,
+        "checkedAt": "2026-12-23T02:35:46.431Z",
+        "occupancy": 34,
+        "free": 238,
         "total": 358,
         "full": false,
         "best": [
@@ -2538,12 +2538,6 @@
         ],
         "fromRow": "F",
         "runs": [
-          [
-            "G",
-            11,
-            10,
-            0.48
-          ],
           [
             "H",
             10,
@@ -2677,7 +2671,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T00:35:08.403Z",
+        "checkedAt": "2026-12-23T02:35:52.898Z",
         "occupancy": 39,
         "free": 220,
         "total": 358,
@@ -2809,9 +2803,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T00:35:13.179Z",
-        "occupancy": 19,
-        "free": 289,
+        "checkedAt": "2026-12-23T02:35:57.742Z",
+        "occupancy": 21,
+        "free": 283,
         "total": 358,
         "full": false,
         "best": [
@@ -2863,12 +2857,6 @@
             0.58
           ],
           [
-            "J",
-            13,
-            12,
-            0.59
-          ],
-          [
             "F",
             23,
             17,
@@ -2891,12 +2879,6 @@
             11,
             4,
             0.71
-          ],
-          [
-            "K",
-            15,
-            12,
-            0.73
           ],
           [
             "G",
@@ -3007,9 +2989,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T00:35:17.930Z",
+        "checkedAt": "2026-12-23T02:36:02.660Z",
         "occupancy": 14,
-        "free": 309,
+        "free": 307,
         "total": 358,
         "full": false,
         "best": [
@@ -3056,9 +3038,9 @@
           ],
           [
             "J",
-            16,
+            14,
             12,
-            0.53
+            0.57
           ],
           [
             "F",
@@ -3229,9 +3211,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T00:35:22.658Z",
-        "occupancy": 36,
-        "free": 229,
+        "checkedAt": "2026-12-23T02:36:07.640Z",
+        "occupancy": 37,
+        "free": 227,
         "total": 358,
         "full": false,
         "best": [
@@ -3349,12 +3331,6 @@
             0.98
           ],
           [
-            "M",
-            10,
-            9,
-            1.15
-          ],
-          [
             "K",
             5,
             4,
@@ -3397,9 +3373,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T00:35:27.355Z",
-        "occupancy": 20,
-        "free": 286,
+        "checkedAt": "2026-12-23T02:36:12.483Z",
+        "occupancy": 22,
+        "free": 280,
         "total": 358,
         "full": false,
         "best": [
@@ -3572,15 +3548,15 @@
           ],
           [
             "M",
-            30,
-            21,
-            1.36
-          ],
-          [
-            "M",
             8,
             4,
             1.39
+          ],
+          [
+            "M",
+            30,
+            27,
+            1.49
           ]
         ]
       }
