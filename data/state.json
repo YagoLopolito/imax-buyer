@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-24T21:54:57.545Z",
+    "at": "2026-12-24T21:55:56.100Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 33828,
-    "requests": 34
+    "durationMs": 26562,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-24T21:54:57.545Z"
+      "lastSeen": "2026-12-24T21:55:56.100Z"
     }
   },
   "showtimes": {
@@ -945,9 +945,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-24T19:55:02.585Z",
-        "occupancy": 23,
-        "free": 277,
+        "checkedAt": "2026-12-24T21:56:00.462Z",
+        "occupancy": 24,
+        "free": 273,
         "total": 358,
         "full": false,
         "best": [
@@ -1033,12 +1033,6 @@
             34,
             27,
             0.76
-          ],
-          [
-            "K",
-            26,
-            23,
-            0.78
           ],
           [
             "G",
@@ -3173,9 +3167,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-24T19:55:10.109Z",
-        "occupancy": 18,
-        "free": 293,
+        "checkedAt": "2026-12-24T21:56:07.723Z",
+        "occupancy": 19,
+        "free": 291,
         "total": 358,
         "full": false,
         "best": [
@@ -3209,16 +3203,16 @@
             0.41
           ],
           [
-            "G",
-            14,
-            10,
-            0.42
-          ],
-          [
             "F",
             23,
             9,
             0.43
+          ],
+          [
+            "G",
+            12,
+            10,
+            0.46
           ],
           [
             "G",
@@ -3383,9 +3377,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-24T19:55:15.199Z",
+        "checkedAt": "2026-12-24T21:56:12.736Z",
         "occupancy": 40,
-        "free": 216,
+        "free": 214,
         "total": 358,
         "full": false,
         "best": [
@@ -3467,16 +3461,16 @@
             0.91
           ],
           [
-            "J",
-            34,
-            27,
-            0.94
-          ],
-          [
             "F",
             28,
             24,
             0.95
+          ],
+          [
+            "J",
+            34,
+            29,
+            0.98
           ],
           [
             "J",
@@ -3527,23 +3521,17 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-24T19:55:20.336Z",
-        "occupancy": 24,
-        "free": 273,
+        "checkedAt": "2026-12-24T21:56:17.691Z",
+        "occupancy": 27,
+        "free": 262,
         "total": 358,
         "full": false,
         "best": [
-          "H-12",
-          "H-11"
+          "H-10",
+          "H-9"
         ],
         "fromRow": "F",
         "runs": [
-          [
-            "H",
-            12,
-            11,
-            0.3
-          ],
           [
             "H",
             25,
@@ -3581,28 +3569,22 @@
             0.5
           ],
           [
+            "F",
+            18,
+            18,
+            0.51
+          ],
+          [
             "H",
             10,
             4,
             0.58
           ],
           [
-            "J",
-            13,
-            12,
-            0.59
-          ],
-          [
             "F",
             13,
             9,
             0.6
-          ],
-          [
-            "F",
-            23,
-            18,
-            0.62
           ],
           [
             "H",
@@ -3615,6 +3597,12 @@
             11,
             4,
             0.71
+          ],
+          [
+            "F",
+            23,
+            23,
+            0.73
           ],
           [
             "G",
