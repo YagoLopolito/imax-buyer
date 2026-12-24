@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-24T07:34:02.958Z",
+    "at": "2026-12-24T07:39:02.663Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 38663,
-    "requests": 38
+    "durationMs": 29011,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-24T07:34:02.958Z"
+      "lastSeen": "2026-12-24T07:39:02.663Z"
     }
   },
   "showtimes": {
@@ -43,7 +43,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-24T05:34:15.105Z",
+        "checkedAt": "2026-12-24T07:39:15.979Z",
         "occupancy": 88,
         "free": 42,
         "total": 358,
@@ -69,7 +69,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-24T05:34:20.137Z",
+        "checkedAt": "2026-12-24T07:39:21.064Z",
         "occupancy": 85,
         "free": 52,
         "total": 358,
@@ -95,7 +95,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-24T05:34:25.194Z",
+        "checkedAt": "2026-12-24T07:39:26.110Z",
         "occupancy": 85,
         "free": 55,
         "total": 358,
@@ -4166,9 +4166,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-24T05:34:08.139Z",
+        "checkedAt": "2026-12-24T07:39:09.170Z",
         "occupancy": 31,
-        "free": 247,
+        "free": 246,
         "total": 358,
         "full": false,
         "best": [
@@ -4242,12 +4242,6 @@
             34,
             29,
             0.8
-          ],
-          [
-            "L",
-            12,
-            12,
-            0.81
           ],
           [
             "J",
