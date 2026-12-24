@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-24T23:20:55.390Z",
+    "at": "2026-12-24T23:40:55.654Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 11621,
-    "requests": 11
+    "durationMs": 17357,
+    "requests": 22
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-24T23:20:55.390Z"
+      "lastSeen": "2026-12-24T23:40:55.654Z"
     }
   },
   "showtimes": {
@@ -317,9 +317,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-24T21:40:02.252Z",
-        "occupancy": 26,
-        "free": 264,
+        "checkedAt": "2026-12-24T23:41:00.019Z",
+        "occupancy": 27,
+        "free": 262,
         "total": 358,
         "full": false,
         "best": [
@@ -443,16 +443,16 @@
             0.91
           ],
           [
+            "L",
+            20,
+            20,
+            0.94
+          ],
+          [
             "F",
             28,
             24,
             0.95
-          ],
-          [
-            "L",
-            22,
-            20,
-            0.98
           ],
           [
             "J",
@@ -594,23 +594,17 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-24T21:40:09.735Z",
-        "occupancy": 13,
-        "free": 313,
+        "checkedAt": "2026-12-24T23:41:07.502Z",
+        "occupancy": 15,
+        "free": 304,
         "total": 358,
         "full": false,
         "best": [
-          "H-14",
-          "H-13"
+          "H-23",
+          "H-22"
         ],
         "fromRow": "F",
         "runs": [
-          [
-            "H",
-            14,
-            11,
-            0.25
-          ],
           [
             "H",
             25,
@@ -643,9 +637,9 @@
           ],
           [
             "G",
-            14,
+            12,
             10,
-            0.42
+            0.46
           ],
           [
             "G",
@@ -664,12 +658,6 @@
             14,
             12,
             0.57
-          ],
-          [
-            "F",
-            14,
-            9,
-            0.58
           ],
           [
             "H",
@@ -694,6 +682,12 @@
             21,
             21,
             0.63
+          ],
+          [
+            "F",
+            11,
+            9,
+            0.65
           ],
           [
             "I",
