@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-24T00:43:37.696Z",
+    "at": "2026-12-24T01:03:37.689Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 6215,
-    "requests": 11
+    "durationMs": 15740,
+    "requests": 22
   },
   "lastChangeAt": "2026-12-23T22:32:22.348Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-24T00:43:37.696Z"
+      "lastSeen": "2026-12-24T01:03:37.689Z"
     }
   },
   "showtimes": {
@@ -350,9 +350,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T23:02:35.638Z",
-        "occupancy": 23,
-        "free": 276,
+        "checkedAt": "2026-12-24T01:03:42.468Z",
+        "occupancy": 24,
+        "free": 273,
         "total": 358,
         "full": false,
         "best": [
@@ -494,12 +494,6 @@
             0.91
           ],
           [
-            "J",
-            34,
-            27,
-            0.94
-          ],
-          [
             "F",
             28,
             24,
@@ -510,6 +504,12 @@
             22,
             20,
             0.98
+          ],
+          [
+            "J",
+            34,
+            30,
+            1.01
           ],
           [
             "K",
@@ -645,9 +645,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-23T23:02:41.961Z",
+        "checkedAt": "2026-12-24T01:03:48.884Z",
         "occupancy": 7,
-        "free": 334,
+        "free": 332,
         "total": 358,
         "full": false,
         "best": [
@@ -765,12 +765,6 @@
             0.79
           ],
           [
-            "L",
-            13,
-            8,
-            0.88
-          ],
-          [
             "J",
             11,
             4,
@@ -787,6 +781,12 @@
             8,
             4,
             0.91
+          ],
+          [
+            "L",
+            11,
+            8,
+            0.92
           ],
           [
             "M",
