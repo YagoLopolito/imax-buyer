@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T02:05:56.668Z",
+    "at": "2026-12-25T02:10:55.854Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 28553,
+    "durationMs": 26712,
     "requests": 30
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T02:05:56.668Z"
+      "lastSeen": "2026-12-25T02:10:55.854Z"
     }
   },
   "showtimes": {
@@ -43,7 +43,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T00:06:17.233Z",
+        "checkedAt": "2026-12-25T02:11:17.443Z",
         "occupancy": 92,
         "free": 30,
         "total": 358,
@@ -3662,7 +3662,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T00:06:00.340Z",
+        "checkedAt": "2026-12-25T02:11:00.127Z",
         "occupancy": 22,
         "free": 279,
         "total": 358,
@@ -3854,7 +3854,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T00:06:07.084Z",
+        "checkedAt": "2026-12-25T02:11:07.017Z",
         "occupancy": 46,
         "free": 193,
         "total": 358,
@@ -3998,9 +3998,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T00:06:12.203Z",
+        "checkedAt": "2026-12-25T02:11:12.239Z",
         "occupancy": 36,
-        "free": 230,
+        "free": 228,
         "total": 358,
         "full": false,
         "best": [
@@ -4101,15 +4101,15 @@
           ],
           [
             "K",
-            34,
-            27,
-            1.13
-          ],
-          [
-            "K",
             8,
             4,
             1.15
+          ],
+          [
+            "K",
+            34,
+            29,
+            1.17
           ],
           [
             "M",
