@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T02:20:55.937Z",
+    "at": "2026-12-25T02:25:56.427Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 29319,
+    "durationMs": 28912,
     "requests": 30
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T02:20:55.937Z"
+      "lastSeen": "2026-12-25T02:25:56.427Z"
     }
   },
   "showtimes": {
@@ -502,7 +502,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T00:21:02.847Z",
+        "checkedAt": "2026-12-25T02:26:01.232Z",
         "occupancy": 75,
         "free": 89,
         "total": 358,
@@ -528,7 +528,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T00:21:10.152Z",
+        "checkedAt": "2026-12-25T02:26:08.461Z",
         "occupancy": 85,
         "free": 52,
         "total": 358,
@@ -561,7 +561,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T00:21:15.686Z",
+        "checkedAt": "2026-12-25T02:26:14.117Z",
         "occupancy": 80,
         "free": 70,
         "total": 358,
@@ -803,20 +803,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T00:21:21.338Z",
-        "occupancy": 74,
-        "free": 92,
-        "total": 358,
+        "checkedAt": "2026-12-25T02:26:19.778Z",
+        "occupancy": 75,
+        "free": 89,
+        "total": 356,
         "full": true,
         "best": [],
         "fromRow": "F",
         "runs": [
-          [
-            "G",
-            25,
-            25,
-            0.68
-          ],
           [
             "F",
             9,
