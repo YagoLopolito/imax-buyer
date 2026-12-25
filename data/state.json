@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T04:16:22.260Z",
+    "at": "2026-12-25T04:21:22.334Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 27788,
-    "requests": 30
+    "durationMs": 34649,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T04:16:22.260Z"
+      "lastSeen": "2026-12-25T04:21:22.334Z"
     }
   },
   "showtimes": {
@@ -180,7 +180,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T02:16:26.984Z",
+        "checkedAt": "2026-12-25T04:21:27.875Z",
         "occupancy": 86,
         "free": 50,
         "total": 358,
@@ -206,9 +206,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T02:21:01.699Z",
+        "checkedAt": "2026-12-25T04:21:35.207Z",
         "occupancy": 82,
-        "free": 64,
+        "free": 63,
         "total": 358,
         "full": true,
         "best": [],
@@ -232,7 +232,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T02:21:08.892Z",
+        "checkedAt": "2026-12-25T04:21:40.675Z",
         "occupancy": 88,
         "free": 44,
         "total": 358,
@@ -258,7 +258,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T02:21:14.344Z",
+        "checkedAt": "2026-12-25T04:21:46.112Z",
         "occupancy": 91,
         "free": 34,
         "total": 358,
@@ -284,9 +284,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T02:21:19.787Z",
-        "occupancy": 81,
-        "free": 69,
+        "checkedAt": "2026-12-25T04:21:51.556Z",
+        "occupancy": 82,
+        "free": 66,
         "total": 358,
         "full": true,
         "best": [],
