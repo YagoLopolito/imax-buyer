@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T22:38:57.373Z",
+    "at": "2026-12-25T22:43:57.492Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 38077,
-    "requests": 34
+    "durationMs": 21656,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-25T22:18:56.421Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T22:38:57.373Z"
+      "lastSeen": "2026-12-25T22:43:57.492Z"
     }
   },
   "showtimes": {
@@ -3489,9 +3489,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T20:39:07.369Z",
+        "checkedAt": "2026-12-25T22:44:02.426Z",
         "occupancy": 25,
-        "free": 270,
+        "free": 268,
         "total": 358,
         "full": false,
         "best": [
@@ -3529,12 +3529,6 @@
             24,
             24,
             0.39
-          ],
-          [
-            "F",
-            18,
-            17,
-            0.49
           ],
           [
             "G",
@@ -3687,7 +3681,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T20:39:14.011Z",
+        "checkedAt": "2026-12-25T22:44:09.605Z",
         "occupancy": 48,
         "free": 187,
         "total": 358,
@@ -3825,9 +3819,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T20:39:18.938Z",
-        "occupancy": 39,
-        "free": 220,
+        "checkedAt": "2026-12-25T22:44:14.381Z",
+        "occupancy": 41,
+        "free": 213,
         "total": 358,
         "full": false,
         "best": [
@@ -3903,16 +3897,16 @@
             0.91
           ],
           [
-            "J",
-            34,
-            27,
-            0.94
-          ],
-          [
             "F",
             28,
             24,
             0.95
+          ],
+          [
+            "J",
+            34,
+            30,
+            1.01
           ],
           [
             "L",
@@ -3929,8 +3923,8 @@
           [
             "K",
             34,
-            29,
-            1.17
+            33,
+            1.26
           ],
           [
             "M",
