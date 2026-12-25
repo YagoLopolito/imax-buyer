@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T00:10:55.711Z",
+    "at": "2026-12-25T00:15:54.938Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 33968,
-    "requests": 34
+    "durationMs": 28961,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T00:10:55.711Z"
+      "lastSeen": "2026-12-25T00:15:54.938Z"
     }
   },
   "showtimes": {
@@ -216,7 +216,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-24T22:10:59.428Z",
+        "checkedAt": "2026-12-25T00:15:59.396Z",
         "occupancy": 82,
         "free": 64,
         "total": 358,
@@ -242,9 +242,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-24T22:11:06.662Z",
+        "checkedAt": "2026-12-25T00:16:06.824Z",
         "occupancy": 88,
-        "free": 43,
+        "free": 44,
         "total": 358,
         "full": true,
         "best": [],
@@ -268,7 +268,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-24T22:11:12.087Z",
+        "checkedAt": "2026-12-25T00:16:12.540Z",
         "occupancy": 91,
         "free": 34,
         "total": 358,
@@ -294,21 +294,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-24T22:11:17.583Z",
-        "occupancy": 80,
-        "free": 72,
+        "checkedAt": "2026-12-25T00:16:18.179Z",
+        "occupancy": 81,
+        "free": 69,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
-        "runs": [
-          [
-            "I",
-            33,
-            33,
-            0.87
-          ]
-        ]
+        "runs": []
       }
     },
     "576628": {
