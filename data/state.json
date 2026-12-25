@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T14:12:05.229Z",
+    "at": "2026-12-25T14:17:04.659Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 20200,
-    "requests": 26
+    "durationMs": 31084,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T14:12:05.229Z"
+      "lastSeen": "2026-12-25T14:17:04.659Z"
     }
   },
   "showtimes": {
@@ -1587,7 +1587,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T12:12:15.420Z",
+        "checkedAt": "2026-12-25T14:17:09.243Z",
         "occupancy": 50,
         "free": 178,
         "total": 358,
@@ -1719,7 +1719,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T12:12:21.767Z",
+        "checkedAt": "2026-12-25T14:17:15.627Z",
         "occupancy": 62,
         "free": 137,
         "total": 358,
@@ -1839,9 +1839,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T12:12:26.571Z",
-        "occupancy": 45,
-        "free": 196,
+        "checkedAt": "2026-12-25T14:17:20.480Z",
+        "occupancy": 46,
+        "free": 194,
         "total": 358,
         "full": false,
         "best": [
@@ -1936,9 +1936,9 @@
           ],
           [
             "K",
-            9,
+            7,
             4,
-            1.13
+            1.17
           ],
           [
             "K",
@@ -1977,7 +1977,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T12:12:31.367Z",
+        "checkedAt": "2026-12-25T14:17:25.347Z",
         "occupancy": 37,
         "free": 226,
         "total": 358,
@@ -2127,7 +2127,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T12:12:36.235Z",
+        "checkedAt": "2026-12-25T14:17:30.161Z",
         "occupancy": 42,
         "free": 208,
         "total": 358,
