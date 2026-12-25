@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T06:21:22.574Z",
+    "at": "2026-12-25T06:26:21.899Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 28082,
-    "requests": 30
+    "durationMs": 33871,
+    "requests": 34
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T06:21:22.574Z"
+      "lastSeen": "2026-12-25T06:26:21.899Z"
     }
   },
   "showtimes": {
@@ -180,7 +180,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T04:21:27.875Z",
+        "checkedAt": "2026-12-25T06:26:27.038Z",
         "occupancy": 86,
         "free": 50,
         "total": 358,
@@ -206,7 +206,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T04:21:35.207Z",
+        "checkedAt": "2026-12-25T06:26:34.076Z",
         "occupancy": 82,
         "free": 63,
         "total": 358,
@@ -232,9 +232,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T04:21:40.675Z",
+        "checkedAt": "2026-12-25T06:26:39.513Z",
         "occupancy": 88,
-        "free": 44,
+        "free": 43,
         "total": 358,
         "full": true,
         "best": [],
@@ -258,7 +258,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T04:21:46.112Z",
+        "checkedAt": "2026-12-25T06:26:44.954Z",
         "occupancy": 91,
         "free": 34,
         "total": 358,
@@ -284,7 +284,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T04:21:51.556Z",
+        "checkedAt": "2026-12-25T06:26:50.374Z",
         "occupancy": 82,
         "free": 66,
         "total": 358,
