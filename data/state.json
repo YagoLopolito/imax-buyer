@@ -1,15 +1,15 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T22:03:56.081Z",
+    "at": "2026-12-25T22:18:56.421Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 4715,
-    "requests": 11
+    "durationMs": 18224,
+    "requests": 22
   },
-  "lastChangeAt": "2026-12-24T01:38:37.124Z",
+  "lastChangeAt": "2026-12-25T22:18:56.421Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -23,36 +23,10 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T22:03:56.081Z"
+      "lastSeen": "2026-12-25T22:18:56.421Z"
     }
   },
   "showtimes": {
-    "576618": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-25",
-      "billboardDate": "2026-12-25",
-      "time": "19:10",
-      "lateNight": false,
-      "performanceId": 576618,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576618&cinema=18&date=2026-12-25&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-09T15:45:43.825Z",
-      "seats": {
-        "checkedAt": "2026-12-25T20:39:23.872Z",
-        "occupancy": 96,
-        "free": 13,
-        "total": 358,
-        "full": true,
-        "best": [],
-        "fromRow": "F",
-        "runs": []
-      }
-    },
     "576619": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -320,9 +294,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T20:18:09.691Z",
-        "occupancy": 34,
-        "free": 236,
+        "checkedAt": "2026-12-25T22:19:01.759Z",
+        "occupancy": 36,
+        "free": 229,
         "total": 358,
         "full": false,
         "best": [
@@ -356,16 +330,16 @@
             0.58
           ],
           [
-            "F",
-            12,
-            9,
-            0.62
-          ],
-          [
             "H",
             32,
             28,
             0.67
+          ],
+          [
+            "F",
+            9,
+            9,
+            0.69
           ],
           [
             "F",
@@ -388,8 +362,8 @@
           [
             "I",
             34,
-            27,
-            0.76
+            29,
+            0.8
           ],
           [
             "I",
@@ -410,12 +384,6 @@
             0.87
           ],
           [
-            "J",
-            11,
-            4,
-            0.9
-          ],
-          [
             "L",
             10,
             10,
@@ -426,6 +394,12 @@
             8,
             4,
             0.91
+          ],
+          [
+            "J",
+            9,
+            4,
+            0.94
           ],
           [
             "L",
@@ -583,9 +557,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T20:18:16.882Z",
-        "occupancy": 20,
-        "free": 285,
+        "checkedAt": "2026-12-25T22:19:09.065Z",
+        "occupancy": 23,
+        "free": 276,
         "total": 358,
         "full": false,
         "best": [
@@ -605,12 +579,6 @@
             19,
             19,
             0.33
-          ],
-          [
-            "J",
-            18,
-            18,
-            0.35
           ],
           [
             "I",
@@ -635,12 +603,6 @@
             17,
             17,
             0.47
-          ],
-          [
-            "G",
-            24,
-            21,
-            0.48
           ],
           [
             "J",
@@ -703,6 +665,12 @@
             0.8
           ],
           [
+            "L",
+            18,
+            18,
+            0.85
+          ],
+          [
             "J",
             11,
             4,
@@ -715,21 +683,9 @@
             0.91
           ],
           [
-            "L",
-            11,
-            8,
-            0.92
-          ],
-          [
             "J",
             34,
             27,
-            0.94
-          ],
-          [
-            "L",
-            22,
-            18,
             0.94
           ],
           [
@@ -739,10 +695,22 @@
             0.95
           ],
           [
+            "L",
+            9,
+            8,
+            0.96
+          ],
+          [
             "M",
             18,
             18,
             0.99
+          ],
+          [
+            "L",
+            22,
+            21,
+            1.01
           ],
           [
             "K",
