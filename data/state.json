@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-25T16:28:02.959Z",
+    "at": "2026-12-25T16:33:02.634Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 28188,
-    "requests": 34
+    "durationMs": 26774,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-24T01:38:37.124Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-25T16:28:02.959Z"
+      "lastSeen": "2026-12-25T16:33:02.634Z"
     }
   },
   "showtimes": {
@@ -43,9 +43,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-25T14:32:26.056Z",
-        "occupancy": 92,
-        "free": 27,
+        "checkedAt": "2026-12-25T16:33:24.455Z",
+        "occupancy": 93,
+        "free": 25,
         "total": 358,
         "full": true,
         "best": [],
@@ -3603,7 +3603,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T14:32:09.754Z",
+        "checkedAt": "2026-12-25T16:33:08.030Z",
         "occupancy": 23,
         "free": 277,
         "total": 358,
@@ -3801,9 +3801,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T14:32:16.442Z",
-        "occupancy": 47,
-        "free": 191,
+        "checkedAt": "2026-12-25T16:33:14.603Z",
+        "occupancy": 46,
+        "free": 192,
         "total": 358,
         "full": false,
         "best": [
@@ -3859,6 +3859,12 @@
             34,
             30,
             0.82
+          ],
+          [
+            "K",
+            26,
+            26,
+            0.84
           ],
           [
             "G",
@@ -3933,9 +3939,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T14:32:21.012Z",
-        "occupancy": 37,
-        "free": 224,
+        "checkedAt": "2026-12-25T16:33:19.525Z",
+        "occupancy": 39,
+        "free": 218,
         "total": 358,
         "full": false,
         "best": [
@@ -4009,12 +4015,6 @@
             8,
             4,
             0.91
-          ],
-          [
-            "J",
-            9,
-            4,
-            0.94
           ],
           [
             "F",
