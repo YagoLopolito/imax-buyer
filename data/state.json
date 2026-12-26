@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-26T00:33:57.483Z",
+    "at": "2026-12-26T00:38:57.444Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 32990,
-    "requests": 34
+    "durationMs": 30442,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-25T22:18:56.421Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-26T00:33:57.483Z"
+      "lastSeen": "2026-12-26T00:38:57.444Z"
     }
   },
   "showtimes": {
@@ -2169,9 +2169,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T22:34:06.656Z",
-        "occupancy": 55,
-        "free": 161,
+        "checkedAt": "2026-12-26T00:39:05.902Z",
+        "occupancy": 56,
+        "free": 157,
         "total": 358,
         "full": false,
         "best": [
@@ -2259,12 +2259,6 @@
             1.15
           ],
           [
-            "K",
-            5,
-            4,
-            1.21
-          ],
-          [
             "M",
             4,
             4,
@@ -2289,10 +2283,10 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T22:34:13.307Z",
-        "occupancy": 34,
-        "free": 236,
-        "total": 356,
+        "checkedAt": "2026-12-26T00:39:12.485Z",
+        "occupancy": 35,
+        "free": 232,
+        "total": 358,
         "full": false,
         "best": [
           "H-10",
@@ -2433,9 +2427,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T22:34:18.216Z",
-        "occupancy": 27,
-        "free": 261,
+        "checkedAt": "2026-12-26T00:39:17.410Z",
+        "occupancy": 28,
+        "free": 259,
         "total": 358,
         "full": false,
         "best": [
@@ -2451,16 +2445,16 @@
             0.3
           ],
           [
+            "G",
+            12,
+            12,
+            0.42
+          ],
+          [
             "I",
             12,
             12,
             0.43
-          ],
-          [
-            "G",
-            12,
-            10,
-            0.46
           ],
           [
             "F",
@@ -2631,14 +2625,14 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-25T22:34:23.434Z",
-        "occupancy": 48,
-        "free": 187,
+        "checkedAt": "2026-12-26T00:39:22.344Z",
+        "occupancy": 49,
+        "free": 183,
         "total": 358,
         "full": false,
         "best": [
-          "I-28",
-          "I-27"
+          "H-6",
+          "H-5"
         ],
         "fromRow": "F",
         "runs": [
@@ -2647,12 +2641,6 @@
             12,
             12,
             0.61
-          ],
-          [
-            "I",
-            29,
-            27,
-            0.65
           ],
           [
             "J",
@@ -2670,6 +2658,12 @@
             "F",
             9,
             9,
+            0.69
+          ],
+          [
+            "I",
+            29,
+            29,
             0.69
           ],
           [
@@ -2691,16 +2685,16 @@
             0.76
           ],
           [
+            "G",
+            30,
+            27,
+            0.83
+          ],
+          [
             "I",
             5,
             4,
             0.84
-          ],
-          [
-            "G",
-            30,
-            29,
-            0.87
           ],
           [
             "J",
@@ -2746,15 +2740,15 @@
           ],
           [
             "M",
-            8,
-            4,
-            1.39
-          ],
-          [
-            "M",
             30,
             25,
             1.45
+          ],
+          [
+            "M",
+            4,
+            4,
+            1.47
           ]
         ]
       }
