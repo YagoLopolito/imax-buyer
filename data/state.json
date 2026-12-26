@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-26T08:50:05.406Z",
+    "at": "2026-12-26T08:55:05.203Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 31585,
+    "durationMs": 31835,
     "requests": 34
   },
   "lastChangeAt": "2026-12-26T01:23:57.164Z",
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-26T08:50:05.406Z"
+      "lastSeen": "2026-12-26T08:55:05.203Z"
     }
   },
   "showtimes": {
@@ -827,7 +827,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-26T06:54:39.945Z",
+        "checkedAt": "2026-12-26T08:55:18.597Z",
         "occupancy": 32,
         "free": 244,
         "total": 358,
@@ -2664,7 +2664,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-26T06:54:33.158Z",
+        "checkedAt": "2026-12-26T08:55:12.114Z",
         "occupancy": 33,
         "free": 239,
         "total": 358,
@@ -2832,7 +2832,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-26T06:54:45.556Z",
+        "checkedAt": "2026-12-26T08:55:24.006Z",
         "occupancy": 26,
         "free": 266,
         "total": 358,
@@ -3042,7 +3042,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-26T06:54:50.442Z",
+        "checkedAt": "2026-12-26T08:55:28.402Z",
         "occupancy": 48,
         "free": 187,
         "total": 358,
@@ -3186,9 +3186,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-26T06:54:55.671Z",
-        "occupancy": 34,
-        "free": 238,
+        "checkedAt": "2026-12-26T08:55:32.716Z",
+        "occupancy": 35,
+        "free": 233,
         "total": 358,
         "full": false,
         "best": [
@@ -3264,16 +3264,16 @@
             0.74
           ],
           [
-            "I",
-            34,
-            27,
-            0.76
-          ],
-          [
             "G",
             30,
             25,
             0.79
+          ],
+          [
+            "I",
+            34,
+            32,
+            0.87
           ],
           [
             "J",
