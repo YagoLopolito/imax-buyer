@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-26T14:46:00.374Z",
+    "at": "2026-12-26T14:50:59.866Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 16103,
-    "requests": 22
+    "durationMs": 26282,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-26T01:23:57.164Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-26T14:46:00.374Z"
+      "lastSeen": "2026-12-26T14:50:59.866Z"
     }
   },
   "showtimes": {
@@ -1034,7 +1034,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-26T12:50:09.475Z",
+        "checkedAt": "2026-12-26T14:51:10.168Z",
         "occupancy": 49,
         "free": 181,
         "total": 354,
@@ -1154,7 +1154,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-26T12:50:15.672Z",
+        "checkedAt": "2026-12-26T14:51:16.691Z",
         "occupancy": 37,
         "free": 224,
         "total": 358,
@@ -1304,9 +1304,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-26T12:50:20.251Z",
-        "occupancy": 44,
-        "free": 202,
+        "checkedAt": "2026-12-26T14:51:21.487Z",
+        "occupancy": 45,
+        "free": 198,
         "total": 358,
         "full": false,
         "best": [
@@ -1359,14 +1359,14 @@
           ],
           [
             "I",
-            9,
-            4,
-            0.76
+            34,
+            29,
+            0.8
           ],
           [
             "I",
-            34,
-            29,
+            7,
+            4,
             0.8
           ],
           [
@@ -1414,8 +1414,8 @@
           [
             "M",
             30,
-            28,
-            1.52
+            30,
+            1.56
           ]
         ]
       }
