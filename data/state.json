@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-27T05:21:49.882Z",
+    "at": "2026-12-27T05:26:50.487Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 15745,
-    "requests": 22
+    "durationMs": 43982,
+    "requests": 31
   },
   "lastChangeAt": "2026-12-27T01:36:48.783Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-27T05:21:49.882Z"
+      "lastSeen": "2026-12-27T05:26:50.487Z"
     }
   },
   "showtimes": {
@@ -1422,9 +1422,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T03:21:54.487Z",
-        "occupancy": 54,
-        "free": 164,
+        "checkedAt": "2026-12-27T05:26:58.056Z",
+        "occupancy": 56,
+        "free": 156,
         "total": 358,
         "full": false,
         "best": [
@@ -1548,7 +1548,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T03:22:05.022Z",
+        "checkedAt": "2026-12-27T05:27:09.457Z",
         "occupancy": 46,
         "free": 193,
         "total": 358,
@@ -1692,9 +1692,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T03:22:00.475Z",
-        "occupancy": 55,
-        "free": 160,
+        "checkedAt": "2026-12-27T05:27:04.565Z",
+        "occupancy": 56,
+        "free": 156,
         "total": 358,
         "full": false,
         "best": [
@@ -1770,12 +1770,6 @@
             1.03
           ],
           [
-            "J",
-            34,
-            33,
-            1.07
-          ],
-          [
             "M",
             20,
             20,
@@ -1818,7 +1812,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T03:22:09.544Z",
+        "checkedAt": "2026-12-27T05:27:14.322Z",
         "occupancy": 58,
         "free": 151,
         "total": 358,
@@ -2057,7 +2051,8 @@
             27,
             1.49
           ]
-        ]
+        ],
+        "error": "Error de red en /showcase/pelicula.aspx: The operation was aborted due to timeout"
       }
     },
     "576867": {
