@@ -1,15 +1,15 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-27T01:26:49.331Z",
+    "at": "2026-12-27T01:36:48.783Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 31920,
-    "requests": 34
+    "durationMs": 17237,
+    "requests": 22
   },
-  "lastChangeAt": "2026-12-26T22:26:28.821Z",
+  "lastChangeAt": "2026-12-27T01:36:48.783Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -23,36 +23,10 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-27T01:26:49.331Z"
+      "lastSeen": "2026-12-27T01:36:48.783Z"
     }
   },
   "showtimes": {
-    "576623": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-26",
-      "billboardDate": "2026-12-26",
-      "time": "22:35",
-      "lateNight": false,
-      "performanceId": 576623,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576623&cinema=18&date=2026-12-26&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-09T15:45:43.825Z",
-      "seats": {
-        "checkedAt": "2026-12-26T23:36:35.838Z",
-        "occupancy": 93,
-        "free": 24,
-        "total": 358,
-        "full": true,
-        "best": [],
-        "fromRow": "F",
-        "runs": []
-      }
-    },
     "576624": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -69,9 +43,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-26T23:36:42.193Z",
+        "checkedAt": "2026-12-27T01:36:53.633Z",
         "occupancy": 87,
-        "free": 47,
+        "free": 46,
         "total": 358,
         "full": true,
         "best": [],
@@ -95,9 +69,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-26T23:36:47.457Z",
-        "occupancy": 91,
-        "free": 33,
+        "checkedAt": "2026-12-27T01:37:00.548Z",
+        "occupancy": 92,
+        "free": 29,
         "total": 358,
         "full": true,
         "best": [],
