@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-27T15:18:20.175Z",
+    "at": "2026-12-27T15:28:20.618Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 5830,
-    "requests": 11
+    "durationMs": 18465,
+    "requests": 22
   },
   "lastChangeAt": "2026-12-27T01:36:48.783Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-27T15:18:20.175Z"
+      "lastSeen": "2026-12-27T15:28:20.618Z"
     }
   },
   "showtimes": {
@@ -147,9 +147,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T13:23:30.589Z",
-        "occupancy": 50,
-        "free": 176,
+        "checkedAt": "2026-12-27T15:28:28.073Z",
+        "occupancy": 51,
+        "free": 174,
         "total": 355,
         "full": false,
         "best": [
@@ -217,12 +217,6 @@
             8,
             4,
             0.91
-          ],
-          [
-            "L",
-            20,
-            20,
-            0.94
           ],
           [
             "F",
@@ -370,9 +364,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T13:23:37.855Z",
+        "checkedAt": "2026-12-27T15:28:34.471Z",
         "occupancy": 35,
-        "free": 234,
+        "free": 231,
         "total": 358,
         "full": false,
         "best": [
@@ -472,6 +466,12 @@
             0.91
           ],
           [
+            "K",
+            11,
+            11,
+            0.93
+          ],
+          [
             "F",
             28,
             24,
@@ -484,16 +484,10 @@
             0.98
           ],
           [
-            "M",
-            18,
-            18,
-            0.99
-          ],
-          [
             "K",
-            11,
+            8,
             4,
-            1.08
+            1.15
           ],
           [
             "K",
