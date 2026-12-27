@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-27T23:39:16.520Z",
+    "at": "2026-12-27T23:44:16.271Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 16433,
-    "requests": 22
+    "durationMs": 20040,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-27T22:28:45.488Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-27T23:39:16.520Z"
+      "lastSeen": "2026-12-27T23:44:16.271Z"
     }
   },
   "showtimes": {
@@ -746,7 +746,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T21:43:50.003Z",
+        "checkedAt": "2026-12-27T23:44:21.051Z",
         "occupancy": 56,
         "free": 157,
         "total": 354,
@@ -854,9 +854,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T21:43:56.325Z",
-        "occupancy": 46,
-        "free": 195,
+        "checkedAt": "2026-12-27T23:44:27.258Z",
+        "occupancy": 47,
+        "free": 191,
         "total": 358,
         "full": false,
         "best": [
@@ -957,14 +957,14 @@
           ],
           [
             "K",
-            9,
-            4,
-            1.13
+            34,
+            31,
+            1.21
           ],
           [
             "K",
-            34,
-            31,
+            5,
+            4,
             1.21
           ],
           [
@@ -992,14 +992,14 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T21:44:00.777Z",
-        "occupancy": 53,
-        "free": 167,
+        "checkedAt": "2026-12-27T23:44:31.772Z",
+        "occupancy": 54,
+        "free": 163,
         "total": 358,
         "full": false,
         "best": [
-          "F-11",
-          "F-10"
+          "G-7",
+          "G-6"
         ],
         "fromRow": "F",
         "runs": [
@@ -1012,8 +1012,8 @@
           [
             "F",
             11,
-            9,
-            0.65
+            11,
+            0.6
           ],
           [
             "H",
@@ -1028,16 +1028,16 @@
             0.79
           ],
           [
-            "I",
-            7,
-            4,
-            0.8
-          ],
-          [
             "G",
             30,
             27,
             0.83
+          ],
+          [
+            "I",
+            5,
+            4,
+            0.84
           ],
           [
             "I",
