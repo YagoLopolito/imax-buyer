@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-27T19:13:45.288Z",
+    "at": "2026-12-27T19:33:45.651Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 5469,
-    "requests": 11
+    "durationMs": 23170,
+    "requests": 22
   },
   "lastChangeAt": "2026-12-27T19:13:45.288Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-27T19:13:45.288Z"
+      "lastSeen": "2026-12-27T19:33:45.651Z"
     }
   },
   "showtimes": {
@@ -95,9 +95,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T17:28:55.331Z",
-        "occupancy": 53,
-        "free": 168,
+        "checkedAt": "2026-12-27T19:33:55.640Z",
+        "occupancy": 54,
+        "free": 163,
         "total": 355,
         "full": false,
         "best": [
@@ -155,12 +155,6 @@
             0.87
           ],
           [
-            "L",
-            10,
-            10,
-            0.9
-          ],
-          [
             "F",
             8,
             4,
@@ -186,14 +180,14 @@
           ],
           [
             "K",
-            6,
-            4,
-            1.19
+            34,
+            32,
+            1.23
           ],
           [
             "K",
-            34,
-            32,
+            4,
+            4,
             1.23
           ],
           [
@@ -312,9 +306,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-27T17:29:02.708Z",
+        "checkedAt": "2026-12-27T19:34:03.060Z",
         "occupancy": 37,
-        "free": 227,
+        "free": 226,
         "total": 358,
         "full": false,
         "best": [
@@ -334,12 +328,6 @@
             17,
             17,
             0.47
-          ],
-          [
-            "J",
-            14,
-            14,
-            0.53
           ],
           [
             "H",
