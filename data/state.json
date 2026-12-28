@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-28T20:30:48.724Z",
+    "at": "2026-12-28T20:35:49.477Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 24555,
-    "requests": 30
+    "durationMs": 20386,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-28T19:15:49.640Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-28T20:30:48.724Z"
+      "lastSeen": "2026-12-28T20:35:49.477Z"
     }
   },
   "showtimes": {
@@ -1368,7 +1368,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-28T18:30:52.890Z",
+        "checkedAt": "2026-12-28T20:35:54.195Z",
         "occupancy": 48,
         "free": 186,
         "total": 358,
@@ -1500,14 +1500,14 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-28T18:30:59.249Z",
-        "occupancy": 35,
-        "free": 232,
+        "checkedAt": "2026-12-28T20:36:00.291Z",
+        "occupancy": 36,
+        "free": 230,
         "total": 358,
         "full": false,
         "best": [
-          "H-10",
-          "H-9"
+          "H-27",
+          "H-26"
         ],
         "fromRow": "F",
         "runs": [
@@ -1531,14 +1531,14 @@
           ],
           [
             "H",
-            10,
-            4,
-            0.58
+            32,
+            26,
+            0.62
           ],
           [
             "H",
-            32,
-            26,
+            8,
+            4,
             0.62
           ],
           [
@@ -1668,7 +1668,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-28T18:31:04.102Z",
+        "checkedAt": "2026-12-28T20:36:05.098Z",
         "occupancy": 57,
         "free": 154,
         "total": 358,
