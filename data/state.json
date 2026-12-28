@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-28T16:05:48.828Z",
+    "at": "2026-12-28T16:10:49.269Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 10431,
-    "requests": 18
+    "durationMs": 13845,
+    "requests": 22
   },
   "lastChangeAt": "2026-12-28T15:50:48.743Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-28T16:05:48.828Z"
+      "lastSeen": "2026-12-28T16:10:49.269Z"
     }
   },
   "showtimes": {
@@ -604,9 +604,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-28T14:10:29.695Z",
+        "checkedAt": "2026-12-28T16:10:53.118Z",
         "occupancy": 58,
-        "free": 150,
+        "free": 147,
         "total": 354,
         "full": false,
         "best": [
@@ -615,12 +615,6 @@
         ],
         "fromRow": "F",
         "runs": [
-          [
-            "I",
-            26,
-            26,
-            0.47
-          ],
           [
             "G",
             24,
@@ -665,9 +659,9 @@
           ],
           [
             "F",
-            8,
+            6,
             4,
-            0.91
+            0.95
           ],
           [
             "J",
@@ -706,9 +700,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-28T14:10:35.549Z",
-        "occupancy": 49,
-        "free": 181,
+        "checkedAt": "2026-12-28T16:10:58.841Z",
+        "occupancy": 50,
+        "free": 178,
         "total": 358,
         "full": false,
         "best": [
@@ -809,15 +803,15 @@
           ],
           [
             "K",
-            34,
-            31,
+            5,
+            4,
             1.21
           ],
           [
             "K",
-            5,
-            4,
-            1.21
+            34,
+            34,
+            1.28
           ]
         ]
       }
