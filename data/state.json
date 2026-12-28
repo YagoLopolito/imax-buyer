@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-28T16:50:48.813Z",
+    "at": "2026-12-28T16:55:49.595Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 21695,
-    "requests": 26
+    "durationMs": 26291,
+    "requests": 30
   },
   "lastChangeAt": "2026-12-28T15:50:48.743Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-28T16:50:48.813Z"
+      "lastSeen": "2026-12-28T16:55:49.595Z"
     }
   },
   "showtimes": {
@@ -310,9 +310,9 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-28T14:55:30.079Z",
-        "occupancy": 85,
-        "free": 55,
+        "checkedAt": "2026-12-28T16:55:53.336Z",
+        "occupancy": 87,
+        "free": 47,
         "total": 358,
         "full": true,
         "best": [],
@@ -343,7 +343,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-28T14:55:37.163Z",
+        "checkedAt": "2026-12-28T16:56:00.045Z",
         "occupancy": 84,
         "free": 57,
         "total": 358,
@@ -508,7 +508,7 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-28T14:55:42.557Z",
+        "checkedAt": "2026-12-28T16:56:05.316Z",
         "occupancy": 79,
         "free": 74,
         "total": 358,
@@ -534,21 +534,14 @@
       "onSale": true,
       "firstSeen": "2026-12-09T15:45:43.825Z",
       "seats": {
-        "checkedAt": "2026-12-28T14:55:47.969Z",
-        "occupancy": 86,
-        "free": 49,
+        "checkedAt": "2026-12-28T16:56:10.609Z",
+        "occupancy": 87,
+        "free": 47,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
-        "runs": [
-          [
-            "J",
-            26,
-            26,
-            0.66
-          ]
-        ]
+        "runs": []
       }
     },
     "576639": {
