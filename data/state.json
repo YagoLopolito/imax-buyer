@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-29T20:49:22.555Z",
+    "at": "2026-12-29T20:59:22.032Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 5128,
-    "requests": 15
+    "durationMs": 17666,
+    "requests": 26
   },
   "lastChangeAt": "2026-12-29T19:13:29.914Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-29T20:49:22.555Z"
+      "lastSeen": "2026-12-29T20:59:22.032Z"
     }
   },
   "showtimes": {
@@ -287,9 +287,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-29T18:58:37.815Z",
-        "occupancy": 67,
-        "free": 116,
+        "checkedAt": "2026-12-29T20:59:29.544Z",
+        "occupancy": 68,
+        "free": 114,
         "total": 352,
         "full": false,
         "best": [
@@ -299,28 +299,10 @@
         "fromRow": "F",
         "runs": [
           [
-            "G",
-            24,
-            24,
-            0.55
-          ],
-          [
             "H",
             5,
             4,
             0.69
-          ],
-          [
-            "F",
-            23,
-            23,
-            0.73
-          ],
-          [
-            "H",
-            32,
-            32,
-            0.75
           ],
           [
             "G",
@@ -353,9 +335,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-29T18:58:44.286Z",
-        "occupancy": 55,
-        "free": 160,
+        "checkedAt": "2026-12-29T20:59:35.305Z",
+        "occupancy": 57,
+        "free": 153,
         "total": 358,
         "full": false,
         "best": [
@@ -451,8 +433,8 @@
           [
             "J",
             34,
-            32,
-            1.05
+            34,
+            1.09
           ],
           [
             "K",
