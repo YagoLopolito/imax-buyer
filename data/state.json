@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-29T04:52:16.827Z",
+    "at": "2026-12-29T04:57:17.396Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 26574,
+    "durationMs": 27731,
     "requests": 33
   },
   "lastChangeAt": "2026-12-29T01:41:32.393Z",
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-29T04:52:16.827Z"
+      "lastSeen": "2026-12-29T04:57:17.396Z"
     }
   },
   "showtimes": {
@@ -2041,7 +2041,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-29T02:52:24.926Z",
+        "checkedAt": "2026-12-29T04:57:22.594Z",
         "occupancy": 46,
         "free": 192,
         "total": 358,
@@ -2185,7 +2185,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-29T02:52:31.267Z",
+        "checkedAt": "2026-12-29T04:57:29.404Z",
         "occupancy": 39,
         "free": 219,
         "total": 358,
@@ -2329,9 +2329,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-29T02:52:36.122Z",
+        "checkedAt": "2026-12-29T04:57:34.733Z",
         "occupancy": 59,
-        "free": 147,
+        "free": 146,
         "total": 358,
         "full": false,
         "best": [
@@ -2340,12 +2340,6 @@
         ],
         "fromRow": "F",
         "runs": [
-          [
-            "H",
-            11,
-            11,
-            0.32
-          ],
           [
             "H",
             26,
@@ -2437,7 +2431,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-29T02:52:40.932Z",
+        "checkedAt": "2026-12-29T04:57:39.910Z",
         "occupancy": 47,
         "free": 189,
         "total": 358,
