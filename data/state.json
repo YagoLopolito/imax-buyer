@@ -1,15 +1,15 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-30T18:21:56.509Z",
+    "at": "2026-12-30T19:16:55.813Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 12573,
-    "requests": 21
+    "durationMs": 23673,
+    "requests": 29
   },
-  "lastChangeAt": "2026-12-30T17:16:10.067Z",
+  "lastChangeAt": "2026-12-30T19:16:55.813Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -23,36 +23,10 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-30T18:21:56.509Z"
+      "lastSeen": "2026-12-30T19:16:55.813Z"
     }
   },
   "showtimes": {
-    "576637": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2026-12-30",
-      "billboardDate": "2026-12-30",
-      "time": "16:10",
-      "lateNight": false,
-      "performanceId": 576637,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576637&cinema=18&date=2026-12-30&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-09T15:45:43.825Z",
-      "seats": {
-        "checkedAt": "2026-12-30T18:17:03.671Z",
-        "occupancy": 84,
-        "free": 56,
-        "total": 358,
-        "full": true,
-        "best": [],
-        "fromRow": "F",
-        "runs": []
-      }
-    },
     "576638": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -862,9 +836,9 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-30T17:16:16.173Z",
-        "occupancy": 0,
-        "free": 358,
+        "checkedAt": "2026-12-30T19:17:04.431Z",
+        "occupancy": 1,
+        "free": 355,
         "total": 358,
         "full": false,
         "best": [
@@ -886,16 +860,22 @@
             0.17
           ],
           [
-            "G",
-            24,
-            10,
-            0.24
-          ],
-          [
             "J",
             26,
             12,
             0.35
+          ],
+          [
+            "G",
+            24,
+            17,
+            0.4
+          ],
+          [
+            "G",
+            15,
+            10,
+            0.4
           ],
           [
             "F",
@@ -928,12 +908,6 @@
             0.71
           ],
           [
-            "L",
-            22,
-            8,
-            0.72
-          ],
-          [
             "G",
             9,
             4,
@@ -952,6 +926,12 @@
             0.79
           ],
           [
+            "L",
+            14,
+            8,
+            0.85
+          ],
+          [
             "J",
             11,
             4,
@@ -962,6 +942,12 @@
             8,
             4,
             0.91
+          ],
+          [
+            "L",
+            22,
+            17,
+            0.92
           ],
           [
             "M",
@@ -1402,7 +1388,7 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-30T17:16:24.214Z",
+        "checkedAt": "2026-12-30T19:17:10.426Z",
         "occupancy": 0,
         "free": 358,
         "total": 358,
@@ -1924,7 +1910,7 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-30T17:16:29.170Z",
+        "checkedAt": "2026-12-30T19:17:14.920Z",
         "occupancy": 0,
         "free": 358,
         "total": 358,
