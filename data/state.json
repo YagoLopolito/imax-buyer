@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-30T17:51:56.541Z",
+    "at": "2026-12-30T17:56:56.288Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 24729,
+    "durationMs": 21741,
     "requests": 30
   },
   "lastChangeAt": "2026-12-30T17:16:10.067Z",
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-30T17:51:56.541Z"
+      "lastSeen": "2026-12-30T17:56:56.288Z"
     }
   },
   "showtimes": {
@@ -1810,9 +1810,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T15:56:16.142Z",
-        "occupancy": 53,
-        "free": 168,
+        "checkedAt": "2026-12-30T17:57:01.813Z",
+        "occupancy": 55,
+        "free": 162,
         "total": 358,
         "full": false,
         "best": [
@@ -1898,12 +1898,6 @@
             5,
             4,
             1.21
-          ],
-          [
-            "K",
-            34,
-            33,
-            1.26
           ],
           [
             "M",
@@ -2092,7 +2086,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T15:56:22.865Z",
+        "checkedAt": "2026-12-30T17:57:08.287Z",
         "occupancy": 45,
         "free": 196,
         "total": 358,
@@ -2242,9 +2236,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T15:56:27.935Z",
-        "occupancy": 63,
-        "free": 132,
+        "checkedAt": "2026-12-30T17:57:13.160Z",
+        "occupancy": 64,
+        "free": 129,
         "total": 358,
         "full": false,
         "best": [
@@ -2276,12 +2270,6 @@
             30,
             28,
             0.85
-          ],
-          [
-            "F",
-            6,
-            4,
-            0.95
           ],
           [
             "F",
