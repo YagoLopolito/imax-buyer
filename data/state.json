@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-30T05:35:00.967Z",
+    "at": "2026-12-30T05:40:01.362Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 29096,
+    "durationMs": 30737,
     "requests": 34
   },
   "lastChangeAt": "2026-12-30T01:40:00.714Z",
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-30T05:35:00.967Z"
+      "lastSeen": "2026-12-30T05:40:01.362Z"
     }
   },
   "showtimes": {
@@ -1636,7 +1636,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T03:35:09.273Z",
+        "checkedAt": "2026-12-30T05:40:10.359Z",
         "occupancy": 51,
         "free": 177,
         "total": 358,
@@ -1762,7 +1762,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T03:35:15.381Z",
+        "checkedAt": "2026-12-30T05:40:17.046Z",
         "occupancy": 44,
         "free": 201,
         "total": 358,
@@ -1906,9 +1906,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T03:35:20.005Z",
-        "occupancy": 61,
-        "free": 138,
+        "checkedAt": "2026-12-30T05:40:22.099Z",
+        "occupancy": 63,
+        "free": 134,
         "total": 358,
         "full": false,
         "best": [
@@ -1938,8 +1938,8 @@
           [
             "G",
             5,
-            4,
-            0.83
+            5,
+            0.81
           ],
           [
             "G",
@@ -1996,7 +1996,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T03:35:24.504Z",
+        "checkedAt": "2026-12-30T05:40:27.141Z",
         "occupancy": 51,
         "free": 174,
         "total": 358,
