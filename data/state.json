@@ -1,15 +1,15 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-30T16:21:10.252Z",
+    "at": "2026-12-30T17:16:10.067Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 14533,
-    "requests": 22
+    "durationMs": 25122,
+    "requests": 30
   },
-  "lastChangeAt": "2026-12-30T15:51:09.816Z",
+  "lastChangeAt": "2026-12-30T17:16:10.067Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-30T16:21:10.252Z"
+      "lastSeen": "2026-12-30T17:16:10.067Z"
     }
   },
   "showtimes": {
@@ -852,6 +852,168 @@
         ]
       }
     },
+    "576866": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2027-01-04",
+      "billboardDate": "2027-01-04",
+      "time": "12:45",
+      "lateNight": false,
+      "performanceId": 576866,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576866&cinema=18&date=2027-01-04&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-30T17:16:10.067Z",
+      "seats": {
+        "checkedAt": "2026-12-30T17:16:16.173Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
     "576867": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -1230,6 +1392,168 @@
         ]
       }
     },
+    "576870": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2027-01-05",
+      "billboardDate": "2027-01-05",
+      "time": "12:45",
+      "lateNight": false,
+      "performanceId": 576870,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576870&cinema=18&date=2027-01-05&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-30T17:16:10.067Z",
+      "seats": {
+        "checkedAt": "2026-12-30T17:16:24.214Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
+          ]
+        ]
+      }
+    },
     "576871": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -1598,6 +1922,168 @@
             30,
             29,
             1.54
+          ]
+        ]
+      }
+    },
+    "576874": {
+      "movieId": 6079,
+      "title": "Duna: parte tres",
+      "format": "IMAX-Subtitulado",
+      "cinema": "IMAX Theatre (Norcenter)",
+      "date": "2027-01-06",
+      "billboardDate": "2027-01-06",
+      "time": "12:45",
+      "lateNight": false,
+      "performanceId": 576874,
+      "showId": "87491A",
+      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576874&cinema=18&date=2027-01-06&show=87491A",
+      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
+      "onSale": true,
+      "firstSeen": "2026-12-30T17:16:10.067Z",
+      "seats": {
+        "checkedAt": "2026-12-30T17:16:29.170Z",
+        "occupancy": 0,
+        "free": 358,
+        "total": 358,
+        "full": false,
+        "best": [
+          "H-18",
+          "H-17"
+        ],
+        "fromRow": "F",
+        "runs": [
+          [
+            "H",
+            25,
+            11,
+            0.06
+          ],
+          [
+            "I",
+            26,
+            12,
+            0.17
+          ],
+          [
+            "G",
+            24,
+            10,
+            0.24
+          ],
+          [
+            "J",
+            26,
+            12,
+            0.35
+          ],
+          [
+            "F",
+            23,
+            9,
+            0.43
+          ],
+          [
+            "K",
+            26,
+            12,
+            0.54
+          ],
+          [
+            "H",
+            10,
+            4,
+            0.58
+          ],
+          [
+            "H",
+            32,
+            26,
+            0.62
+          ],
+          [
+            "I",
+            11,
+            4,
+            0.71
+          ],
+          [
+            "L",
+            22,
+            8,
+            0.72
+          ],
+          [
+            "G",
+            9,
+            4,
+            0.74
+          ],
+          [
+            "I",
+            34,
+            27,
+            0.76
+          ],
+          [
+            "G",
+            30,
+            25,
+            0.79
+          ],
+          [
+            "J",
+            11,
+            4,
+            0.9
+          ],
+          [
+            "F",
+            8,
+            4,
+            0.91
+          ],
+          [
+            "M",
+            20,
+            9,
+            0.93
+          ],
+          [
+            "J",
+            34,
+            27,
+            0.94
+          ],
+          [
+            "F",
+            28,
+            24,
+            0.95
+          ],
+          [
+            "K",
+            11,
+            4,
+            1.08
+          ],
+          [
+            "K",
+            34,
+            27,
+            1.13
+          ],
+          [
+            "M",
+            30,
+            21,
+            1.36
+          ],
+          [
+            "M",
+            8,
+            4,
+            1.39
           ]
         ]
       }
@@ -2003,6 +2489,7 @@
     "576863": "2027-01-03",
     "576864": "2027-01-03",
     "576865": "2027-01-03",
+    "576866": "2027-01-04",
     "576867": "2027-01-04",
     "576868": "2027-01-04",
     "576869": "2027-01-04",
@@ -2027,7 +2514,8 @@
     "NEW_SHOWTIMES:6362:7643638d087d",
     "NEW_SHOWTIMES:6363:b77c9310c6d0",
     "NEW_SHOWTIMES:6079:6e8079f618d2",
-    "NEW_SHOWTIMES:6079:2cfc886add93"
+    "NEW_SHOWTIMES:6079:2cfc886add93",
+    "NEW_SHOWTIMES:6079:4045dc6982b8"
   ],
   "pending": [],
   "muted": {},
