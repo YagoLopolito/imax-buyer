@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-31T18:23:52.764Z",
+    "at": "2026-12-31T18:28:53.205Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 20530,
-    "requests": 29
+    "durationMs": 24361,
+    "requests": 33
   },
   "lastChangeAt": "2026-12-31T01:42:20.477Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-31T18:23:52.764Z"
+      "lastSeen": "2026-12-31T18:28:53.205Z"
     }
   },
   "showtimes": {
@@ -466,7 +466,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-31T16:24:07.546Z",
+        "checkedAt": "2026-12-31T18:28:58.092Z",
         "occupancy": 69,
         "free": 111,
         "total": 358,
@@ -532,9 +532,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-31T16:24:13.679Z",
-        "occupancy": 53,
-        "free": 170,
+        "checkedAt": "2026-12-31T18:29:04.053Z",
+        "occupancy": 55,
+        "free": 162,
         "total": 358,
         "full": false,
         "best": [
@@ -548,12 +548,6 @@
             7,
             4,
             0.65
-          ],
-          [
-            "G",
-            30,
-            25,
-            0.79
           ],
           [
             "G",
@@ -862,7 +856,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-31T16:24:18.357Z",
+        "checkedAt": "2026-12-31T18:29:08.570Z",
         "occupancy": 41,
         "free": 213,
         "total": 358,
@@ -1012,7 +1006,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-31T16:24:23.016Z",
+        "checkedAt": "2026-12-31T18:29:13.069Z",
         "occupancy": 63,
         "free": 134,
         "total": 358,
