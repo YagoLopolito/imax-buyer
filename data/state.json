@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-31T05:22:44.260Z",
+    "at": "2026-12-31T05:32:44.087Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 8932,
-    "requests": 14
+    "durationMs": 21997,
+    "requests": 29
   },
   "lastChangeAt": "2026-12-31T01:42:20.477Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-31T05:22:44.260Z"
+      "lastSeen": "2026-12-31T05:32:44.087Z"
     }
   },
   "showtimes": {
@@ -694,7 +694,7 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-31T03:32:24.983Z",
+        "checkedAt": "2026-12-31T05:32:50.081Z",
         "occupancy": 3,
         "free": 348,
         "total": 358,
@@ -1258,7 +1258,7 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-31T03:32:30.959Z",
+        "checkedAt": "2026-12-31T05:32:56.401Z",
         "occupancy": 1,
         "free": 354,
         "total": 358,
@@ -1780,9 +1780,9 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-31T03:32:35.421Z",
-        "occupancy": 3,
-        "free": 346,
+        "checkedAt": "2026-12-31T05:33:01.167Z",
+        "occupancy": 4,
+        "free": 344,
         "total": 358,
         "full": false,
         "best": [
@@ -1859,12 +1859,6 @@
           ],
           [
             "K",
-            26,
-            19,
-            0.69
-          ],
-          [
-            "K",
             17,
             12,
             0.69
@@ -1880,6 +1874,12 @@
             22,
             8,
             0.72
+          ],
+          [
+            "K",
+            26,
+            21,
+            0.73
           ],
           [
             "G",
