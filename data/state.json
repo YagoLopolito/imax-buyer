@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-31T17:38:52.621Z",
+    "at": "2026-12-31T17:53:53.168Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 6884,
-    "requests": 14
+    "durationMs": 24498,
+    "requests": 29
   },
   "lastChangeAt": "2026-12-31T01:42:20.477Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-31T17:38:52.621Z"
+      "lastSeen": "2026-12-31T17:53:53.168Z"
     }
   },
   "showtimes": {
@@ -667,10 +667,10 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-31T15:53:36.128Z",
+        "checkedAt": "2026-12-31T17:54:01.835Z",
         "occupancy": 4,
-        "free": 344,
-        "total": 358,
+        "free": 343,
+        "total": 357,
         "full": false,
         "best": [
           "H-19",
@@ -763,6 +763,12 @@
             0.71
           ],
           [
+            "L",
+            14,
+            14,
+            0.72
+          ],
+          [
             "G",
             9,
             4,
@@ -781,15 +787,15 @@
             0.79
           ],
           [
-            "L",
-            14,
-            8,
-            0.85
-          ],
-          [
             "J",
             11,
             4,
+            0.9
+          ],
+          [
+            "L",
+            12,
+            8,
             0.9
           ],
           [
@@ -1237,7 +1243,7 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-31T15:53:42.231Z",
+        "checkedAt": "2026-12-31T17:54:08.153Z",
         "occupancy": 1,
         "free": 354,
         "total": 358,
@@ -1759,7 +1765,7 @@
       "onSale": true,
       "firstSeen": "2026-12-30T17:16:10.067Z",
       "seats": {
-        "checkedAt": "2026-12-31T15:53:46.883Z",
+        "checkedAt": "2026-12-31T17:54:12.914Z",
         "occupancy": 4,
         "free": 342,
         "total": 358,
