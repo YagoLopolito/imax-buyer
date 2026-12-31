@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2026-12-30T23:57:20.370Z",
+    "at": "2026-12-31T00:02:20.577Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 25951,
-    "requests": 33
+    "durationMs": 21476,
+    "requests": 29
   },
   "lastChangeAt": "2026-12-30T22:31:55.891Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2026-12-30T23:57:20.370Z"
+      "lastSeen": "2026-12-31T00:02:20.577Z"
     }
   },
   "showtimes": {
@@ -1179,9 +1179,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T22:02:06.179Z",
+        "checkedAt": "2026-12-31T00:02:25.632Z",
         "occupancy": 53,
-        "free": 169,
+        "free": 167,
         "total": 358,
         "full": false,
         "best": [
@@ -1467,9 +1467,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T22:02:12.056Z",
-        "occupancy": 40,
-        "free": 214,
+        "checkedAt": "2026-12-31T00:02:32.061Z",
+        "occupancy": 41,
+        "free": 211,
         "total": 358,
         "full": false,
         "best": [
@@ -1557,12 +1557,6 @@
             0.91
           ],
           [
-            "J",
-            9,
-            4,
-            0.94
-          ],
-          [
             "F",
             28,
             24,
@@ -1579,6 +1573,12 @@
             34,
             29,
             0.98
+          ],
+          [
+            "J",
+            6,
+            4,
+            1.01
           ],
           [
             "L",
@@ -1629,7 +1629,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-30T22:02:16.532Z",
+        "checkedAt": "2026-12-31T00:02:37.059Z",
         "occupancy": 62,
         "free": 136,
         "total": 358,
@@ -2311,9 +2311,6 @@
     }
   },
   "seenPerformances": {
-    "575060": "2026-12-16",
-    "575061": "2026-12-16",
-    "575062": "2026-12-16",
     "575063": "2026-12-17",
     "575064": "2026-12-17",
     "575065": "2026-12-17",
@@ -2336,7 +2333,6 @@
     "575083": "2026-12-23",
     "575254": "2026-12-19",
     "575255": "2026-12-20",
-    "575749": "2026-12-16",
     "575750": "2026-12-17",
     "575751": "2026-12-18",
     "575752": "2026-12-21",
