@@ -1,12 +1,12 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2027-01-01T00:34:14.050Z",
+    "at": "2027-01-01T00:39:13.629Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 24662,
+    "durationMs": 25347,
     "requests": 33
   },
   "lastChangeAt": "2026-12-31T01:42:20.477Z",
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2027-01-01T00:34:14.050Z"
+      "lastSeen": "2027-01-01T00:39:13.629Z"
     }
   },
   "showtimes": {
@@ -433,7 +433,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-31T22:34:19.420Z",
+        "checkedAt": "2027-01-01T00:39:19.132Z",
         "occupancy": 71,
         "free": 104,
         "total": 358,
@@ -487,7 +487,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-31T22:34:25.523Z",
+        "checkedAt": "2027-01-01T00:39:25.226Z",
         "occupancy": 55,
         "free": 162,
         "total": 358,
@@ -817,7 +817,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-31T22:34:30.258Z",
+        "checkedAt": "2027-01-01T00:39:29.779Z",
         "occupancy": 41,
         "free": 213,
         "total": 358,
@@ -967,9 +967,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2026-12-31T22:34:35.094Z",
+        "checkedAt": "2027-01-01T00:39:34.423Z",
         "occupancy": 64,
-        "free": 129,
+        "free": 128,
         "total": 358,
         "full": false,
         "best": [
@@ -1019,12 +1019,6 @@
             6,
             4,
             0.95
-          ],
-          [
-            "L",
-            8,
-            8,
-            0.98
           ],
           [
             "F",
