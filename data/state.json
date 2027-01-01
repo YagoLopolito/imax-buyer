@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2027-01-01T14:55:59.088Z",
+    "at": "2027-01-01T15:00:59.459Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 20421,
-    "requests": 29
+    "durationMs": 32450,
+    "requests": 37
   },
   "lastChangeAt": "2026-12-31T01:42:20.477Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2027-01-01T14:55:59.088Z"
+      "lastSeen": "2027-01-01T15:00:59.459Z"
     }
   },
   "showtimes": {
@@ -328,9 +328,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T13:00:28.933Z",
+        "checkedAt": "2027-01-01T15:01:04.555Z",
         "occupancy": 70,
-        "free": 108,
+        "free": 106,
         "total": 358,
         "full": false,
         "best": [
@@ -421,7 +421,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T13:00:34.982Z",
+        "checkedAt": "2027-01-01T15:01:12.322Z",
         "occupancy": 72,
         "free": 101,
         "total": 358,
@@ -466,7 +466,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T13:00:39.678Z",
+        "checkedAt": "2027-01-01T15:01:17.156Z",
         "occupancy": 55,
         "free": 162,
         "total": 358,
@@ -796,7 +796,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T13:00:44.376Z",
+        "checkedAt": "2027-01-01T15:01:22.252Z",
         "occupancy": 41,
         "free": 213,
         "total": 358,
@@ -946,7 +946,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T13:00:49.019Z",
+        "checkedAt": "2027-01-01T15:01:27.068Z",
         "occupancy": 65,
         "free": 126,
         "total": 358,
