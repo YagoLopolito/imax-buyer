@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2027-01-01T17:00:59.173Z",
+    "at": "2027-01-01T17:05:58.790Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 20685,
-    "requests": 29
+    "durationMs": 31330,
+    "requests": 37
   },
   "lastChangeAt": "2026-12-31T01:42:20.477Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2027-01-01T17:00:59.173Z"
+      "lastSeen": "2027-01-01T17:05:58.790Z"
     }
   },
   "showtimes": {
@@ -309,9 +309,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T15:01:04.555Z",
-        "occupancy": 70,
-        "free": 106,
+        "checkedAt": "2027-01-01T17:06:04.275Z",
+        "occupancy": 71,
+        "free": 103,
         "total": 358,
         "full": false,
         "best": [
@@ -402,26 +402,14 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T15:01:12.322Z",
-        "occupancy": 72,
-        "free": 101,
+        "checkedAt": "2027-01-01T17:06:10.468Z",
+        "occupancy": 73,
+        "free": 95,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
         "runs": [
-          [
-            "I",
-            9,
-            9,
-            0.65
-          ],
-          [
-            "F",
-            23,
-            23,
-            0.73
-          ],
           [
             "J",
             31,
@@ -447,9 +435,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T15:01:17.156Z",
-        "occupancy": 55,
-        "free": 162,
+        "checkedAt": "2027-01-01T17:06:15.279Z",
+        "occupancy": 56,
+        "free": 156,
         "total": 358,
         "full": false,
         "best": [
@@ -472,14 +460,14 @@
           ],
           [
             "I",
-            7,
-            4,
-            0.8
+            34,
+            31,
+            0.84
           ],
           [
             "I",
-            34,
-            31,
+            5,
+            4,
             0.84
           ],
           [
@@ -487,12 +475,6 @@
             8,
             4,
             0.91
-          ],
-          [
-            "F",
-            28,
-            24,
-            0.95
           ],
           [
             "K",
@@ -505,6 +487,12 @@
             5,
             4,
             1.03
+          ],
+          [
+            "F",
+            28,
+            28,
+            1.04
           ],
           [
             "J",
@@ -783,9 +771,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T15:01:22.252Z",
+        "checkedAt": "2027-01-01T17:06:20.084Z",
         "occupancy": 41,
-        "free": 213,
+        "free": 211,
         "total": 358,
         "full": false,
         "best": [
@@ -843,16 +831,16 @@
             0.79
           ],
           [
-            "I",
-            34,
-            29,
-            0.8
-          ],
-          [
             "K",
             12,
             12,
             0.8
+          ],
+          [
+            "I",
+            34,
+            31,
+            0.84
           ],
           [
             "F",
@@ -933,9 +921,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T15:01:27.068Z",
-        "occupancy": 65,
-        "free": 126,
+        "checkedAt": "2027-01-01T17:06:24.909Z",
+        "occupancy": 66,
+        "free": 122,
         "total": 358,
         "full": false,
         "best": [
@@ -991,12 +979,6 @@
             28,
             26,
             0.99
-          ],
-          [
-            "J",
-            5,
-            4,
-            1.03
           ]
         ]
       }
