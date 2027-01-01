@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2027-01-01T23:06:22.368Z",
+    "at": "2027-01-01T23:11:22.487Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 16840,
-    "requests": 25
+    "durationMs": 21481,
+    "requests": 29
   },
   "lastChangeAt": "2027-01-01T22:31:22.379Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2027-01-01T23:06:22.368Z"
+      "lastSeen": "2027-01-01T23:11:22.487Z"
     }
   },
   "showtimes": {
@@ -168,7 +168,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T21:06:29.861Z",
+        "checkedAt": "2027-01-01T23:11:28.897Z",
         "occupancy": 83,
         "free": 61,
         "total": 358,
@@ -194,10 +194,10 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T21:06:36.556Z",
-        "occupancy": 76,
-        "free": 86,
-        "total": 358,
+        "checkedAt": "2027-01-01T23:11:35.299Z",
+        "occupancy": 78,
+        "free": 77,
+        "total": 357,
         "full": true,
         "best": [],
         "fromRow": "F",
@@ -207,18 +207,6 @@
             23,
             23,
             0.73
-          ],
-          [
-            "F",
-            4,
-            4,
-            0.99
-          ],
-          [
-            "F",
-            28,
-            28,
-            1.04
           ],
           [
             "M",
@@ -293,9 +281,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T21:06:41.689Z",
-        "occupancy": 70,
-        "free": 106,
+        "checkedAt": "2027-01-01T23:11:39.648Z",
+        "occupancy": 72,
+        "free": 101,
         "total": 358,
         "full": true,
         "best": [],
