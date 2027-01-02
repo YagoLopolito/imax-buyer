@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2027-01-02T01:16:22.213Z",
+    "at": "2027-01-02T01:21:22.508Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 22995,
-    "requests": 29
+    "durationMs": 27015,
+    "requests": 33
   },
   "lastChangeAt": "2027-01-01T22:31:22.379Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2027-01-02T01:16:22.213Z"
+      "lastSeen": "2027-01-02T01:21:22.508Z"
     }
   },
   "showtimes": {
@@ -243,9 +243,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T23:16:29.433Z",
+        "checkedAt": "2027-01-02T01:21:29.976Z",
         "occupancy": 73,
-        "free": 97,
+        "free": 95,
         "total": 358,
         "full": true,
         "best": [],
@@ -321,9 +321,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T23:16:36.130Z",
-        "occupancy": 76,
-        "free": 87,
+        "checkedAt": "2027-01-02T01:21:36.259Z",
+        "occupancy": 77,
+        "free": 83,
         "total": 358,
         "full": true,
         "best": [],
@@ -354,7 +354,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T23:16:40.947Z",
+        "checkedAt": "2027-01-02T01:21:40.654Z",
         "occupancy": 58,
         "free": 150,
         "total": 358,
@@ -690,9 +690,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T23:16:45.758Z",
-        "occupancy": 42,
-        "free": 208,
+        "checkedAt": "2027-01-02T01:21:45.119Z",
+        "occupancy": 44,
+        "free": 201,
         "total": 358,
         "full": false,
         "best": [
@@ -738,12 +738,6 @@
             0.76
           ],
           [
-            "G",
-            30,
-            25,
-            0.79
-          ],
-          [
             "K",
             12,
             12,
@@ -754,6 +748,12 @@
             34,
             31,
             0.84
+          ],
+          [
+            "G",
+            30,
+            28,
+            0.85
           ],
           [
             "F",
@@ -769,12 +769,6 @@
           ],
           [
             "J",
-            34,
-            29,
-            0.98
-          ],
-          [
-            "J",
             7,
             4,
             0.98
@@ -784,6 +778,12 @@
             22,
             22,
             1.03
+          ],
+          [
+            "J",
+            34,
+            33,
+            1.07
           ],
           [
             "K",
