@@ -1,15 +1,15 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2027-01-02T15:42:27.597Z",
+    "at": "2027-01-02T15:47:26.859Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 25265,
-    "requests": 29
+    "durationMs": 17839,
+    "requests": 25
   },
-  "lastChangeAt": "2027-01-02T01:41:22.274Z",
+  "lastChangeAt": "2027-01-02T15:47:26.859Z",
   "monitor": {
     "broken": false,
     "brokenSince": null,
@@ -23,49 +23,10 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2027-01-02T15:42:27.597Z"
+      "lastSeen": "2027-01-02T15:47:26.859Z"
     }
   },
   "showtimes": {
-    "576858": {
-      "movieId": 6079,
-      "title": "Duna: parte tres",
-      "format": "IMAX-Subtitulado",
-      "cinema": "IMAX Theatre (Norcenter)",
-      "date": "2027-01-02",
-      "billboardDate": "2027-01-02",
-      "time": "12:45",
-      "lateNight": false,
-      "performanceId": 576858,
-      "showId": "87491A",
-      "url": "https://entradas.todoshowcase.com/showcase/pelicula.aspx?filmid=6079&perf=576858&cinema=18&date=2027-01-02&show=87491A",
-      "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
-      "onSale": true,
-      "firstSeen": "2026-12-21T17:27:36.198Z",
-      "seats": {
-        "checkedAt": "2027-01-02T15:32:37.590Z",
-        "occupancy": 75,
-        "free": 88,
-        "total": 358,
-        "full": true,
-        "best": [],
-        "fromRow": "F",
-        "runs": [
-          [
-            "F",
-            6,
-            6,
-            0.91
-          ],
-          [
-            "M",
-            30,
-            30,
-            1.56
-          ]
-        ]
-      }
-    },
     "576859": {
       "movieId": 6079,
       "title": "Duna: parte tres",
@@ -265,9 +226,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-02T13:42:33.768Z",
-        "occupancy": 58,
-        "free": 150,
+        "checkedAt": "2027-01-02T15:47:33.509Z",
+        "occupancy": 59,
+        "free": 146,
         "total": 358,
         "full": false,
         "best": [
@@ -325,12 +286,6 @@
             1.04
           ],
           [
-            "J",
-            34,
-            33,
-            1.07
-          ],
-          [
             "M",
             9,
             9,
@@ -347,12 +302,6 @@
             34,
             34,
             1.28
-          ],
-          [
-            "M",
-            4,
-            4,
-            1.47
           ],
           [
             "M",
@@ -601,7 +550,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-02T13:42:39.851Z",
+        "checkedAt": "2027-01-02T15:47:39.774Z",
         "occupancy": 45,
         "free": 198,
         "total": 358,
