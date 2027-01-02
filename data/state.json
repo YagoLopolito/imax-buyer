@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2027-01-02T03:11:46.494Z",
+    "at": "2027-01-02T03:16:46.072Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 20159,
-    "requests": 25
+    "durationMs": 22851,
+    "requests": 29
   },
   "lastChangeAt": "2027-01-02T01:41:22.274Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2027-01-02T03:11:46.494Z"
+      "lastSeen": "2027-01-02T03:16:46.072Z"
     }
   },
   "showtimes": {
@@ -108,24 +108,14 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-02T01:16:28.496Z",
-        "occupancy": 83,
-        "free": 61,
+        "checkedAt": "2027-01-02T03:16:52.217Z",
+        "occupancy": 84,
+        "free": 58,
         "total": 358,
-        "full": false,
-        "best": [
-          "J-24",
-          "J-23"
-        ],
+        "full": true,
+        "best": [],
         "fromRow": "F",
-        "runs": [
-          [
-            "J",
-            24,
-            23,
-            0.55
-          ]
-        ]
+        "runs": []
       }
     },
     "576861": {
@@ -144,7 +134,7 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-02T01:16:35.283Z",
+        "checkedAt": "2027-01-02T03:16:58.809Z",
         "occupancy": 80,
         "free": 70,
         "total": 358,
@@ -222,20 +212,14 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-02T01:16:40.281Z",
-        "occupancy": 72,
-        "free": 99,
+        "checkedAt": "2027-01-02T03:17:04.005Z",
+        "occupancy": 73,
+        "free": 97,
         "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
         "runs": [
-          [
-            "F",
-            4,
-            4,
-            0.99
-          ],
           [
             "F",
             28,
