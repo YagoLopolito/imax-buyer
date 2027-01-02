@@ -1,13 +1,13 @@
 {
   "version": 1,
   "lastRun": {
-    "at": "2027-01-02T01:11:22.088Z",
+    "at": "2027-01-02T01:16:22.213Z",
     "ok": true,
     "warnings": [
       "La home no tiene el bloque IMAX (#cartelera_cine_40219)"
     ],
-    "durationMs": 17619,
-    "requests": 25
+    "durationMs": 22995,
+    "requests": 29
   },
   "lastChangeAt": "2027-01-01T22:31:22.379Z",
   "monitor": {
@@ -23,7 +23,7 @@
       "presale": false,
       "movieUrl": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079&house_id=3250",
       "firstSeen": "",
-      "lastSeen": "2027-01-02T01:11:22.088Z"
+      "lastSeen": "2027-01-02T01:16:22.213Z"
     }
   },
   "showtimes": {
@@ -168,14 +168,24 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T23:11:28.897Z",
+        "checkedAt": "2027-01-02T01:16:28.496Z",
         "occupancy": 83,
         "free": 61,
         "total": 358,
-        "full": true,
-        "best": [],
+        "full": false,
+        "best": [
+          "J-24",
+          "J-23"
+        ],
         "fromRow": "F",
-        "runs": []
+        "runs": [
+          [
+            "J",
+            24,
+            23,
+            0.55
+          ]
+        ]
       }
     },
     "576861": {
@@ -194,10 +204,10 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T23:11:35.299Z",
-        "occupancy": 78,
-        "free": 77,
-        "total": 357,
+        "checkedAt": "2027-01-02T01:16:35.283Z",
+        "occupancy": 80,
+        "free": 70,
+        "total": 358,
         "full": true,
         "best": [],
         "fromRow": "F",
@@ -272,9 +282,9 @@
       "onSale": true,
       "firstSeen": "2026-12-21T17:27:36.198Z",
       "seats": {
-        "checkedAt": "2027-01-01T23:11:39.648Z",
+        "checkedAt": "2027-01-02T01:16:40.281Z",
         "occupancy": 72,
-        "free": 101,
+        "free": 99,
         "total": 358,
         "full": true,
         "best": [],
